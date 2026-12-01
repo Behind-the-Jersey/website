@@ -1,17 +1,18 @@
 # data/live
 
-Release `data-2026-11-26-21528ce4` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `21528ce4`, data updated 2026-11-26. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
+Release `data-2026-12-01-3e48ca9f` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `3e48ca9f`, data updated 2026-12-01. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
 
-Compared with the data it replaces (`8b70c5f8`, updated 2026-11-23):
+Compared with the data it replaces (`21528ce4`, updated 2026-11-26):
 
 | | clubs | kits | sponsors | owners | claims | deals | contacts |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | before | 594 | 569 | 1808 | 1418 | 1398 | 1188 | 230 |
-| after | 594 | 569 | 1808 | 1418 | 1398 | 1188 | 230 |
+| after | 594 | 571 | 1808 | 1418 | 1398 | 1188 | 230 |
 
-## Clubs whose kits change (1)
+## Clubs whose kits change (2)
 
-- [Sacramento Kings](https://behind-the-jersey.org/clubs/sacramento-kings/)
+- [DS Penske](https://behind-the-jersey.org/clubs/ds-penske/)
+- [Nissan Formula E Team](https://behind-the-jersey.org/clubs/nissan-formula-e/)
 
 ## Warnings (70)
 
