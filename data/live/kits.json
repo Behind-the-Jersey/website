@@ -12093,6 +12093,201 @@
     "change": null
   },
   {
+    "id": "ds-penske-2026-27-home",
+    "clubId": "ds-penske",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "Season 13 (2026/27)",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "ds-automobiles",
+        "placement": "front",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section (title partner)",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "DS Automobiles is at the forefront of electrification by already selling each of its models with an electrified version.",
+          "note": "DS Automobiles is the team's naming partner: the entry is 'DS PENSKE'.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "totalenergies",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "TotalEnergies is a global multi-energy company that produces and markets energies",
+          "note": "Partner profile in the Partners section of the team site.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "penske-media-corporation",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "Penske Media Corporation (PMC) is a leading global media and information services company whose award-winning content attracts a passionate audience",
+          "note": "Partner profile in the Partners section of the team site.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "mouser-electronics",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "Mouser Electronics, a Berkshire Hathaway company, is an authorized semiconductor and electronic component distributor",
+          "note": "Partner profile in the Partners section of the team site.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "molex",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "Molex Inc. is a manufacturer of electronic, electrical and fiber optic interconnection systems",
+          "note": "Partner profile in the Partners section of the team site.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "kyocera-avx",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "KYOCERA AVX Corporation is an American technology leader in the manufacture of passive electronic components",
+          "note": "Partner profile in the Partners section of the team site.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "tti-inc",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "TTI, Inc., a Berkshire Hathaway company based in Fort Worth, Texas, USA, is an authorized, specialty distributor",
+          "note": "Partner profile in the Partners section of the team site.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "syensqo",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "Syensqo is a science company developing groundbreaking solutions",
+          "note": "Partner profile in the Partners section of the team site.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "yahoo",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "With apps and sites like Yahoo Sports, Yahoo Finance, Yahoo Fantasy, Yahoo Mail and more",
+          "note": "'YAHOO!' partner profile in the Partners section of the team site.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "neom",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section ('NEOM-SRMG' partner block)",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "Since Season 4, the continued partnership with our racing team underscores NEOM’s commitment to innovation, teamwork and sustainability.",
+          "note": "Team site presents a joint 'NEOM-SRMG' partner block; the NEOM paragraph is quoted.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "srmg",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section ('NEOM-SRMG' partner block)",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "SRMG aims to be at the forefront of a new media landscape.",
+          "note": "Team site presents a joint 'NEOM-SRMG' partner block; the SRMG paragraph is quoted.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      },
+      {
+        "sponsorId": "lockton",
+        "placement": "partner",
+        "source": {
+          "name": "DS PENSKE: team website, Partners section",
+          "date": "2026",
+          "url": "https://dspenske.com/",
+          "quote": "Lockton is the world’s largest privately held insurance brokerage firm",
+          "note": "Partner profile in the Partners section of the team site.",
+          "checked": {
+            "on": "2026-11-27",
+            "by": "BigBossRabbit"
+          }
+        }
+      }
+    ],
+    "sponsorsComplete": true,
+    "summary": "Stellantis marque DS Automobiles is the title partner (team name); eleven further partners are on the club's own current partner roster on dspenske.com: TotalEnergies, Penske Media Corporation, Mouser, Molex, KYOCERA AVX, TTI, Syensqo, Yahoo, NEOM-SRMG and Lockton. Car placements are not modelled by the kit schema, so these are recorded as front (title partner) and partner.",
+    "change": null
+  },
+  {
     "id": "dubai-basketball-2026-27-home",
     "clubId": "dubai-basketball",
     "season": "2026-27",
@@ -24213,6 +24408,36 @@
     ],
     "sponsorsComplete": true,
     "summary": "Season 12 (2025/26) Nissan e-4ORCE 05 works team. Nissan owns the team and gives it its name (front); the Season 12 press kit's Partners section names six partners - Electromin (Petromin), Coral, Marelli, Reflo (teamwear), Dynisma (simulator) and Alpinestars (race suits) - recorded as partner. Car-livery placements (side, rear wing) do not fit the schema yet.",
+    "change": null
+  },
+  {
+    "id": "nissan-formula-e-2026-27-home",
+    "clubId": "nissan-formula-e",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "Season 13 (2026/27, GEN4)",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "nissan",
+        "placement": "front",
+        "source": {
+          "name": "NISMO: Nissan Formula E Team confirms Zane Maloney alongside Oliver Rowland for Season 13",
+          "date": "2026-08-26",
+          "url": "https://www.nismo.com/news/nissan-formula-e-team-confirms-zane-maloney-alongside-oliver-rowland-for-season-13",
+          "note": "Opened 2026-11-28. Confirms the team races in 2026/27 at all and that the manufacturer's name carries the entry; the team-title brand is mapped to the front per the league note. The Season 13 livery itself is not publicly revealed until 2026-12-06, so other placements are unconfirmed.",
+          "quote": "Nissan Formula E Team will field Oliver Rowland and Zane Maloney as its driver line-up for the 2026/27 ABB FIA Formula E World Championship, which marks the first season of the new GEN4 era.",
+          "checked": {
+            "on": "2026-11-28",
+            "by": "BigBossRabbit"
+          }
+        }
+      }
+    ],
+    "sponsorsComplete": false,
+    "summary": "Season 13 (2026/27) GEN4 entry. Only the manufacturer's own name is confirmed for the car: the GEN4-era driver line-up was announced on 2026-08-26 and the team ran a testing livery at Madrid pre-season testing, but the race livery and its partner set are not revealed until 2026-12-06, so the Season 12 partner list (Electromin, Coral, Marelli, Reflo, Dynisma, Alpinestars) is not carried forward here. sponsorsComplete is false for that reason.",
     "change": null
   },
   {
