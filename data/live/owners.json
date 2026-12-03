@@ -514,6 +514,22 @@
     "parentId": null
   },
   {
+    "id": "altrad-babcock",
+    "name": "Altrad Babcock",
+    "type": "private-company",
+    "country": "United Kingdom",
+    "parentId": "altrad-group",
+    "note": "UK engineering services company, formerly Doosan Babcock Limited; renamed Altrad Babcock Limited after Altrad's acquisition completed in September 2022."
+  },
+  {
+    "id": "altrad-group",
+    "name": "Altrad Group",
+    "type": "private-company",
+    "country": "France",
+    "parentId": "mohed-altrad",
+    "note": "Industrial services and construction-equipment group headquartered in the Montpellier area; its 2025 annual report describes it as family-owned, led by founder Mohed Altrad, and lists him with 96.95% of the shares."
+  },
+  {
     "id": "am-green",
     "name": "AM Green",
     "type": "private-company",
@@ -772,6 +788,14 @@
     "type": "listed-company",
     "parentId": null,
     "country": "United States"
+  },
+  {
+    "id": "arthur-j-gallagher-co",
+    "name": "Arthur J. Gallagher & Co.",
+    "type": "listed-company",
+    "country": "United States",
+    "parentId": null,
+    "note": "US insurance brokerage and risk-management services company; common stock listed on the New York Stock Exchange under the symbol AJG."
   },
   {
     "id": "artur-movsesyan",
@@ -1662,6 +1686,14 @@
     "parentId": null,
     "country": "Belgium",
     "note": "West Flanders (Gullegem/Kortrijk) solar-shading and pergola maker, founded as a tarpaulin business by Louis Brutsaert in 1965; 'Brustor is a Belgian family business' (brustor.com)."
+  },
+  {
+    "id": "bupa-group",
+    "name": "Bupa",
+    "type": "private-company",
+    "country": "United Kingdom",
+    "parentId": null,
+    "note": "The British United Provident Association: a company limited by guarantee with no shareholders; profits are reinvested (bupa.com, Our story)."
   },
   {
     "id": "burjeel-holdings",
@@ -5061,6 +5093,23 @@
     "via": "member of the JFE Group, whose wholly-owning parent company is JFE Holdings (jfe-holdings.co.jp/en/g-about)"
   },
   {
+    "id": "jinan-culture-tourism-group",
+    "name": "Jinan Culture & Tourism Development Group Co., Ltd. (济南文旅发展集团有限公司)",
+    "type": "state",
+    "parentId": "jinan-municipal-government",
+    "country": "China",
+    "via": "first-level municipal state-owned enterprise established by the Jinan municipal government in June 2017; per a single July 2026 company profile (Shandong Business Report via Sohu/JRJ and The Paper), the Jinan SASAC holds 93.19% and is the largest shareholder and actual controller (Shandong Caixin Asset Operation 6.81%)",
+    "note": "Established by the Jinan municipal government in June 2017. Manages and operates the First Spring Under Heaven (天下第一泉) 5A scenic area and Jinan Wildlife World, and is an investor in Shandong Taishan FC Co., Ltd., per the group's 2026 recruitment notice and press citing the national enterprise credit information system. The 93.19% SASAC stake rests on one report carried by two platforms, so the rating claims state only the municipal-SOE ownership."
+  },
+  {
+    "id": "jinan-municipal-government",
+    "name": "Jinan Municipal People's Government (Jinan SASAC)",
+    "type": "state",
+    "parentId": "government-of-china",
+    "country": "China",
+    "via": "city-level government of Jinan, Shandong, China; its State-owned Assets Supervision and Administration Commission (Jinan SASAC) exercises the state's ownership rights in the city's state-owned enterprises"
+  },
+  {
     "id": "jj-ugland-companies",
     "name": "The J.J. Ugland Companies",
     "type": "private-company",
@@ -6445,6 +6494,14 @@
     "parentId": null,
     "country": "Iran",
     "note": "Tabriz-based Iranian businessman; founder, owner and chairman of the Daric Investment Group (per the group's own website) and owner of Tractor SC (per Varzesh3 and Tractor's club site). Personal ownership, treated as a private owner, not a state."
+  },
+  {
+    "id": "mohed-altrad",
+    "name": "Mohed Altrad",
+    "type": "private-company",
+    "country": "France",
+    "parentId": null,
+    "note": "Founder, president and chairman of the Altrad group; its 2025 annual report lists him with 96.95% of the shares. Personal ownership, treated as a private owner, not a state."
   },
   {
     "id": "molinel-sas",
@@ -10859,6 +10916,14 @@
     "type": "private-company",
     "parentId": null,
     "country": "Germany"
+  },
+  {
+    "id": "xero-limited",
+    "name": "Xero Limited",
+    "type": "listed-company",
+    "country": "New Zealand",
+    "parentId": null,
+    "note": "New Zealand-incorporated accounting-software company listed on the Australian Securities Exchange (ASX: XRO)."
   },
   {
     "id": "xfinity-mobile-comcast-owner",

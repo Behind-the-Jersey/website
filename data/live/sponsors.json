@@ -1571,14 +1571,31 @@
   {
     "id": "altrad",
     "name": "Altrad",
-    "ownerId": null,
-    "ownership": null,
+    "ownerId": "altrad-group",
+    "ownership": "owned",
     "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
-    "claimIds": [],
-    "aliases": [],
-    "note": "Major Global Partner of New Zealand Rugby (allblacks.com/partners)."
+    "status": "being-rated",
+    "verdict": "The Altrad group is a family-owned French industrial group led by its founder Mohed Altrad, who holds 96.95% of the shares. Its UK engineering subsidiary Altrad Babcock admitted health and safety failures and was fined £967,500 at Kirkcaldy Sheriff Court in November 2025 after a metal coil fell on a rigger, leaving him with three skull fractures and a broken shoulder.",
+    "claimIds": [
+      "altrad-babcock-mossmorran-injury-2025",
+      "altrad-babcock-ownership",
+      "altrad-group-ownership"
+    ],
+    "aliases": [
+      "altrad group",
+      "altrad babcock"
+    ],
+    "why": {
+      "text": "Altrad's money on the All Blacks shirt belongs to the Altrad group, a family-owned company led by its founder Mohed Altrad, who holds 96.95% of the shares. The group's UK engineering subsidiary Altrad Babcock admitted health and safety failures after a 130kg metal coil fell on rigger Darren Spagnoletta at the Mossmorran plant in Fife, leaving him with three skull fractures and a broken shoulder; in November 2025 Kirkcaldy Sheriff Court fined the firm £900,000 plus a £67,500 victim surcharge, with the sheriff rating its culpability 'high'.",
+      "claimIds": [
+        "altrad-babcock-mossmorran-injury-2025",
+        "altrad-babcock-ownership",
+        "altrad-group-ownership"
+      ],
+      "messageLine": "Altrad's UK subsidiary Altrad Babcock admitted health and safety failures that left a rigger with three skull fractures, and was fined £967,500 by a Scottish court in November 2025.",
+      "status": "draft"
+    },
+    "note": "Rating note: propose 'concern' (the company itself has a human-rights finding: a court conviction over serious worker injuries, METHOD.md 'by the company itself'). The link: the group is family-owned, Mohed Altrad 96.95% (Altrad Annual Report 2025; Forbes 2015 profile: 'he owns 80% of the company'), and Altrad Babcock has been part of the group since the September 2022 Doosan Babcock acquisition (Altrad announcement; ScaffMag). The record: Altrad Babcock's guilty plea to health and safety breaches and the £967,500 Kirkcaldy Sheriff Court fine over the Mossmorran incident, two independent publishers (BBC, 5 Nov 2025; The National, 4 Nov 2025). Front of jersey: ALTRAD has been the Official Front of Jersey Sponsor of NZR's Teams in Black since the 2022 six-year deal, and the white ALTRAD mark sits centred on the 2026 'Greatest Rivalry' home jersey. Not counted under METHOD.md: Mohed Altrad's December 2022 French conviction in the FFR/rugby sponsorship case (bribery/misuse of corporate assets — financial) and the June 2026 French tax-fraud investigation (financial); Le Monde's 2020 investigation into migrant workers on Altrad projects in the Gulf is named press, not a court, regulator, UN or NGO finding. ON HOLD: proposed 'concern' in PR for issue #722, pending maintainer review."
   },
   {
     "id": "alula",
@@ -4603,14 +4620,16 @@
   {
     "id": "bupa",
     "name": "Bupa",
-    "ownerId": null,
-    "ownership": null,
+    "ownerId": "bupa-group",
+    "ownership": "owned",
     "tier": "unrated",
-    "status": "unrated",
+    "status": "being-rated",
     "verdict": null,
-    "claimIds": [],
+    "claimIds": [
+      "bupa-ownership"
+    ],
     "aliases": [],
-    "note": "Global Partner of New Zealand Rugby (allblacks.com/partners)."
+    "note": "Global Partner of New Zealand Rugby (allblacks.com/partners, checked 2026-10-04). ON HOLD: Australia's Aged Care Quality and Safety Commission found in 2019 that 45 of Bupa's 72 Australian nursing homes failed health and safety standards, that residents' health and safety was at 'serious risk' in 22 homes and sanctioned 13 homes (The Conversation, 13 Sep 2019, https://theconversation.com/bupas-nursing-home-scandal-is-more-evidence-of-a-deep-crisis-in-regulation-123442). A regulator finding of this kind may count under METHOD.md's company test, so the tier needs a maintainer's review. Not counted: the 2021 Federal Court $6m penalty (consumer law, ACCC) and a 2025 class action that is allegations only."
   },
   {
     "id": "burjeel-holdings",
@@ -9174,6 +9193,36 @@
     "note": "The UAE's largest bank, listed on the Abu Dhabi Securities Exchange; on the chest, sleeves and side panels of the 2026 UAE Team Emirates XRG kit. Rating note: on hold for a maintainer. Mubadala, wholly owned by the Emirate of Abu Dhabi, holds 37.9% (30 June 2026); FAB's share profile also lists the 'Abu Dhabi ruling family' with 17.7%, each holder below 5%. The UAE's record is on main (uae-mass-trial-2024, mubadala-uae-convictions-upheld)."
   },
   {
+    "id": "first-spring-under-heaven",
+    "name": "First Spring Under Heaven (天下第一泉)",
+    "ownerId": "jinan-culture-tourism-group",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "being-rated",
+    "verdict": "'First Spring Under Heaven' (Baotu Spring) scenic-area brand promoted on the shirt front; the scenic area is managed and operated by Jinan Culture & Tourism Development Group, a first-level municipal state-owned enterprise of Jinan. New front sponsor of Shandong Taishan for the 2026 CSL season.",
+    "claimIds": [
+      "china-xinjiang-un-assessment",
+      "first-spring-scenic-area-jctg-operations",
+      "jctg-jinan-sasac-ownership"
+    ],
+    "aliases": [
+      "天下第一泉",
+      "Baotu Spring",
+      "Jinan First Spring scenic area"
+    ],
+    "why": {
+      "text": "The 'First Spring Under Heaven' scenic area advertised on the shirt front is managed and operated by Jinan Culture & Tourism Development Group, a first-level municipal state-owned enterprise established by the Jinan municipal government. The UN human rights office found in 2022 that serious human rights violations were committed against Uyghurs and other mostly Muslim communities in Xinjiang, including large-scale arbitrary detention that may amount to crimes against humanity. So the money behind the shirt front is the Chinese state's.",
+      "claimIds": [
+        "china-xinjiang-un-assessment",
+        "first-spring-scenic-area-jctg-operations",
+        "jctg-jinan-sasac-ownership"
+      ],
+      "messageLine": "The UN human rights office found that China’s large-scale arbitrary detention of Uyghurs in Xinjiang may amount to crimes against humanity.",
+      "status": "draft"
+    },
+    "note": "Front-of-shirt sponsor of Shandong Taishan in the 2026 Chinese Super League season (named press: Tencent News / 九五体育, 2026-03-17; the shirt advertises the club owner's 'First Spring Under Heaven' scenic area — Baotu Spring). Rating note: proposed 'serious' — the Chinese state controls the sponsor (the link, claims first-spring-scenic-area-jctg-operations + jctg-jinan-sasac-ownership: the brand is a scenic area managed and operated by Jinan Culture & Tourism Development Group, a first-level municipal state-owned enterprise established by the Jinan municipal government; METHOD.md counts control), and the record (claim china-xinjiang-un-assessment: UN OHCHR 2022 Xinjiang assessment plus Human Rights Watch 2026) is documented for that state. ON HOLD: awaits a maintainer's review (tier set by maintainers). Further detail, kept out of the rating claims: a single report (山东财经报道, carried 2026-07-21 by Sohu/金融界 and The Paper) states the Jinan municipal SASAC holds 93.19% of the group and is its largest shareholder and actual controller (Shandong Caixin Asset Operation 6.81%); no second independent publisher for that sentence was found, so the tier rests on the municipal-SOE ownership claim instead."
+  },
+  {
     "id": "fiserv",
     "name": "Fiserv",
     "ownerId": "fiserv-owner",
@@ -9833,16 +9882,19 @@
   {
     "id": "gallagher-insurance",
     "name": "Gallagher Insurance",
-    "ownerId": null,
-    "ownership": null,
-    "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
-    "claimIds": [],
-    "aliases": [
-      "arthur j. gallagher"
+    "ownerId": "arthur-j-gallagher-co",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Gallagher is the brand of Arthur J. Gallagher & Co., a US insurance broker listed on the New York Stock Exchange whose largest holders are the asset managers Vanguard (9.9%), JP Morgan Chase (7.8%), BlackRock (6.9%) and Capital World Investors (5.0%). Nothing found.",
+    "claimIds": [
+      "arthur-j-gallagher-ownership"
     ],
-    "note": "Official Platinum Partner of New Zealand Rugby (allblacks.com/partners)."
+    "aliases": [
+      "arthur j. gallagher",
+      "gallagher"
+    ],
+    "note": "Official Platinum Partner of New Zealand Rugby (allblacks.com/partners, checked 2026-10-04; the partner tile links to ajg.com, Arthur J. Gallagher & Co.'s site)."
   },
   {
     "id": "gan",
@@ -9889,6 +9941,24 @@
       "Baisuishan"
     ],
     "note": "Chinese bottled-water brand (Baisuishan); FIBA Partner. Ownership not checked in this pass."
+  },
+  {
+    "id": "garanti-bbva",
+    "name": "Garanti BBVA",
+    "ownerId": "bbva-sa",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Majority owned by BBVA (85.97%), a listed Spanish bank with no controlling shareholder. Nothing found.",
+    "claimIds": [
+      "garanti-bbva-bbva-ownership",
+      "bbva-ownership-record"
+    ],
+    "aliases": [
+      "Garanti Bankası",
+      "Türkiye Garanti Bankası A.Ş."
+    ],
+    "note": "Main sponsor of the Turkish Basketball Federation's national teams since 2001; the sponsorship was extended five years at a signing ceremony on 27 January 2026 (BBVA press release, 2026-01-29), and its logo is on the front of the national team shirt, visible in the press release's photo. Owner chain: BBVA holds 85.97% (garanti-bbva-bbva-ownership); BBVA is a listed Spanish bank with no shareholder with significant influence (bbva-ownership-record). No state in the chain and no human-rights finding against the company that passes METHOD.md, so rated none."
   },
   {
     "id": "garudafood",
@@ -13016,6 +13086,35 @@
       "suntory-holdings-record"
     ],
     "aliases": []
+  },
+  {
+    "id": "jinan-wildlife-world",
+    "name": "Jinan Wildlife World (济南野生动物世界)",
+    "ownerId": "jinan-culture-tourism-group",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "being-rated",
+    "verdict": "Jinan Wildlife World is a park managed and operated by Jinan Culture & Tourism Development Group, a first-level municipal state-owned enterprise of Jinan, which also lists Jinan Wildlife World Co., Ltd. among its investments. Back-of-shirt sponsor of Shandong Taishan for the 2026 CSL season.",
+    "claimIds": [
+      "china-xinjiang-un-assessment",
+      "jinan-wildlife-world-jctg-operations",
+      "jctg-jinan-sasac-ownership"
+    ],
+    "aliases": [
+      "济南野生动物世界",
+      "Jinan Wild Animal World"
+    ],
+    "why": {
+      "text": "Jinan Wildlife World, advertised on the back of the shirt, is managed and operated by Jinan Culture & Tourism Development Group, a first-level municipal state-owned enterprise established by the Jinan municipal government. The UN human rights office found in 2022 that serious human rights violations were committed against Uyghurs and other mostly Muslim communities in Xinjiang, including large-scale arbitrary detention that may amount to crimes against humanity. So the money behind the back of the shirt is the Chinese state's.",
+      "claimIds": [
+        "china-xinjiang-un-assessment",
+        "jinan-wildlife-world-jctg-operations",
+        "jctg-jinan-sasac-ownership"
+      ],
+      "messageLine": "The UN human rights office found that China’s large-scale arbitrary detention of Uyghurs in Xinjiang may amount to crimes against humanity.",
+      "status": "draft"
+    },
+    "note": "Back-of-shirt sponsor of Shandong Taishan in the 2026 Chinese Super League season (named press: Tencent News / 九五体育, 2026-03-17). Rating note: proposed 'serious' — the Chinese state controls the sponsor (the link, claims jinan-wildlife-world-jctg-operations + jctg-jinan-sasac-ownership: the park is managed and operated by Jinan Culture & Tourism Development Group, which lists Jinan Wildlife World Co., Ltd. among its investments, and the group is a first-level municipal state-owned enterprise established by the Jinan municipal government; METHOD.md counts control), and the record (claim china-xinjiang-un-assessment: UN OHCHR 2022 Xinjiang assessment plus Human Rights Watch 2026) is documented for that state. ON HOLD: awaits a maintainer's review (tier set by maintainers). Further detail, kept out of the rating claims: a single report (山东财经报道, carried 2026-07-21 by Sohu/金融界 and The Paper) states the Jinan municipal SASAC holds 93.19% of the group and is its largest shareholder and actual controller (Shandong Caixin Asset Operation 6.81%); no second independent publisher for that sentence was found, so the tier rests on the municipal-SOE ownership claim instead."
   },
   {
     "id": "jj-ugland",
@@ -17353,16 +17452,16 @@
     "name": "Nike",
     "ownerId": "nike-inc",
     "ownership": "owned",
-    "tier": "none",
-    "status": "rated",
-    "verdict": "Listed company (NYSE: NKE) controlled by the Knight family via Swoosh LLC. Nothing found.",
+    "tier": "unrated",
+    "status": "being-rated",
+    "verdict": "Being rated: a maintainer decides whether a published investigation of a supplier factory counts as a finding.",
     "claimIds": [
       "nike-inc-ownership"
     ],
     "aliases": [
       "Nike, Inc."
     ],
-    "note": "Kit supplier to SV Elversberg (2026/27, SVE-Nike hologram on the hem), Chelsea (2026/27 kit maker), Angers SCO (2026/27) and to Al-Ittihad and Al-Qadsiah. Re-rated from unrated to none in the sv-elversberg rating sweep (PR for issue #327); ownership claim cites NIKE, Inc.'s SEC filings."
+    "note": "Kit supplier to SV Elversberg (2026/27, SVE-Nike hologram on the hem), Chelsea (2026/27 kit maker), Angers SCO (2026/27) and to Al-Ittihad and Al-Qadsiah. Ownership claim cites NIKE, Inc.'s SEC filings. Rating note: on hold for a maintainer; moved from none to being-rated on 2026-10-03 in the review of PR #1236 (company test). ASPI's February 2020 investigation 'Uyghurs for sale' examined factories outside Xinjiang using Uyghur workers transferred under a government labour-transfer scheme; its first case study is a factory in eastern China that manufactures shoes for Nike, 'equipped with watchtowers, barbed-wire fences and police guard boxes', and it lists Nike among 83 companies 'directly or indirectly benefiting from the use of Uyghur workers outside Xinjiang through potentially abusive labour transfer programs as recently as 2019' (summary at business-humanrights.org/en/latest-news/major-brands-implicated-in-report-on-forced-labour-beyond-xinjiang, opened 2026-10-03). In July 2023 the Canadian Ombudsperson for Responsible Enterprise opened a formal examination into Nike Canada over alleged Uyghur forced-labour supply-chain links (same BHRRC timeline, 12 Jul 2023). The reported abuse is at a supplier factory, not by Nike itself, and Nike disputed the links; no court or regulator finding against Nike was found. A maintainer decides whether this passes the company test."
   },
   {
     "id": "nike-je-tipovanie",
@@ -25108,6 +25207,23 @@
     "note": "Host of the Supercopa de España 2027 (Istanbul, 2-6 February 2027); the RFEF president signed the hosting agreement in Istanbul. Ownership not traced; Turkish sports and culture/tourism ministers attended the presentation (El Español, 17 Sep 2026)."
   },
   {
+    "id": "turkiye-sigorta",
+    "name": "Türkiye Sigorta",
+    "ownerId": "turkiye-wealth-fund",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [
+      "turkiye-sigorta-ownership"
+    ],
+    "aliases": [
+      "Türkiye Sigorta A.Ş.",
+      "Turkey Sigorta"
+    ],
+    "note": "Main sponsor of the Turkish Basketball Federation's national teams since 2025; the sponsorship was renewed on 16 February 2026 and its logo is on the back of the women's and men's national teams' jerseys (Sabah, 2026-02-16). The Türkiye Wealth Fund owns 76.1% (turkiye-sigorta-ownership). Tier proposal in the pull request: serious — the state fund controls the sponsor and the fund's parent state (Turkey) has a documented record (turkey-kavala-detention)."
+  },
+  {
     "id": "tvi",
     "name": "TVI",
     "ownerId": "media-capital",
@@ -26884,14 +27000,18 @@
   {
     "id": "xero",
     "name": "Xero",
-    "ownerId": null,
-    "ownership": null,
-    "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
-    "claimIds": [],
-    "aliases": [],
-    "note": "Global Partner of New Zealand Rugby (allblacks.com/partners)."
+    "ownerId": "xero-limited",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Xero Limited is listed on the Australian Securities Exchange; its FY26 annual report's Top 20 holders list (as at 9 April 2026) is headed by custody nominees — HSBC Custody Nominees (Australia) Limited (29.44%), J P Morgan Nominees Australia (23.20%) and Citicorp Nominees (16.43%). Nothing found.",
+    "claimIds": [
+      "xero-ownership"
+    ],
+    "aliases": [
+      "xero limited"
+    ],
+    "note": "Global Partner of New Zealand Rugby (allblacks.com/partners, checked 2026-10-04)."
   },
   {
     "id": "xerox",

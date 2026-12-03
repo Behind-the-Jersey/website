@@ -9662,35 +9662,63 @@
         "sponsorId": "circle-usdc",
         "placement": "front",
         "source": {
-          "name": "Chelsea FC, Circle partner page",
-          "date": "2026-09-25",
-          "url": "https://www.chelseafc.com/en/circle",
-          "note": "Circle Internet Group is a Principal Partner and official front-of-shirt partner beginning with the 2026/27 season; in 2026/27 the Circle and USDC brands appear on the front of Chelsea's Men's, Women's and Academy shirts."
+          "name": "Circle Pressroom: 'Chelsea FC and Circle Bring USDC Brand to the Global Game'",
+          "date": "2026-08-28",
+          "url": "https://www.circle.com/pressroom/chelsea-fc-and-circle-bring-usdc-brand-to-the-global-game",
+          "quote": "In the 2026/27 season, Circle and USDC brands will appear on the front of Chelsea's Men's, Women's and Academy shirts",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
         }
       },
       {
         "sponsorId": "skoda",
         "placement": "back",
         "source": {
-          "name": "Chelsea FC, Škoda partner page",
-          "date": "2026-09-25",
-          "url": "https://www.chelseafc.com/en/skoda",
-          "note": "Chelsea FC Women first teamed up with Škoda UK at the start of 2024 as Official Car Partner; the May 2025 extension established Škoda as Chelsea Women's first Official Back of Shirt Partner."
+          "name": "Škoda UK: 'First-ever Back of Shirt Partner of Chelsea Women'",
+          "date": "2025-05-08",
+          "url": "https://www.skoda.co.uk/news/details/first-ever-back-of-shirt-partner-of-chelsea-women",
+          "quote": "will see the back of shirt branding launch at the final game of the 2024/25 season and continue to feature on all match kit for the 2025/26 season and beyond",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
         }
       },
       {
         "sponsorId": "here-we-flo",
         "placement": "shorts",
         "source": {
-          "name": "Chelsea FC, Here We Flo partner page",
-          "date": "2026-09-25",
-          "url": "https://www.chelseafc.com/en/partner-page-flo",
-          "note": "Here We Flo is Chelsea FC Women's Official Back of Short partner."
+          "name": "Here We Flo: 'Flo is the Official Partner of Chelsea FC Women' (partner page)",
+          "date": "2025",
+          "url": "https://www.hereweflo.co/pages/chelsea-fc-women-x-here-we-flo",
+          "note": "Page live as of 2026-10-03 and still describes the partnership in the present tense.",
+          "quote": "The Flo logo will be on the back of shorts for all Chelsea FC Women.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "nike",
+        "placement": "partner",
+        "source": {
+          "name": "Footy Headlines: 'Chelsea 26-27 Home Kit Released'",
+          "date": "2026-06-02",
+          "url": "https://www.footyheadlines.com/2025/07/nike-chelsea-26-27-home-kit.html",
+          "note": "Club 2026/27 home kit is made by Nike and worn by Chelsea Women as well as the men's team (Circle's launch image shows both players in the same shirt). No sleeve sponsor on the women's home shirt (launch imagery; the men's team still has none).",
+          "quote": "The Nike Chelsea FC 26-27 home jersey combines Bright Blue with Midwest Gold",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
         }
       }
     ],
-    "sponsorsComplete": false,
-    "summary": "Circle's USDC stablecoin takes the front of the Chelsea Women shirt, with Škoda on the back and Here We Flo on the shorts.",
+    "sponsorsComplete": true,
+    "summary": "Circle's USDC stablecoin takes the front of the Chelsea Women shirt, with Škoda on the back and Here We Flo on the shorts; no sleeve sponsor, and Nike makes the kit.",
     "change": null
   },
   {
@@ -29789,6 +29817,52 @@
     "shortLine": "Lipovitan D on the front"
   },
   {
+    "id": "rugby-new-zealand-2026-27-home",
+    "clubId": "rugby-new-zealand",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "2026/27",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "altrad",
+        "placement": "front",
+        "source": {
+          "name": "Boutique Rugby: All Blacks 2026 adidas Black Home Replica Jersey (KX2020)",
+          "date": "2026-07-15",
+          "url": "https://en.boutique-rugby.com/all-blacks-2026-adidas-black-home-replica-jersey.html",
+          "quote": "the white centered ALTRAD sponsor and white adidas logo complete the authenticity of the match-day look",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "Retailer product page for the current home replica jersey (reference KX2020, 'release 15/07/2026' — the date shown on the page). Same page: 'Regular fit, piqué collar, set-in sleeves, ALTRAD sponsor, release 15/07/2026.' New Zealand Rugby's kit announcement names ALTRAD 'the Official Front of Jersey Sponsor' of the Teams in Black under the six-year partnership (nzrugby.co.nz, 'Teams in Black kick off the year with new playing and training kit', 27 January 2022), and Altrad is still listed as Major Global Partner on allblacks.com/partners (checked 2026-10-04)."
+        }
+      },
+      {
+        "sponsorId": "adidas",
+        "placement": "partner",
+        "source": {
+          "name": "Boutique Rugby: All Blacks 2026 adidas Black Home Replica Jersey (KX2020)",
+          "date": "2026-07-15",
+          "url": "https://en.boutique-rugby.com/all-blacks-2026-adidas-black-home-replica-jersey.html",
+          "quote": "Equipment supplier to the All Blacks since 1997, adidas combines sporting heritage with textile innovation",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "Kit maker, listed as partner per the convention for kit suppliers. adidas is listed as an Official Partner on allblacks.com/partners (https://www.allblacks.com/partners/, opened 2026-10-04); NZR's 2022 announcement says the kit is 'Designed and tested by NZR's Principal Partner adidas' (https://www.nzrugby.co.nz/news-and-events/latest-news/teams-in-black-kick-off-the-year-with-new-playing-and-training-kit, 27 January 2022). The 2026/27 home shorts carry only the Silver Fern crest and the adidas logo — Pro:Direct's 26/27 Home Shorts features list 'All Blacks Silver Fern crest and adidas logo' (https://www.prodirectsport.com/products/adidas-new-zealand-all-blacks-26-27-home-shorts-all-black-mens-replica-4001027, KF1389) and World Rugby Shop's replica home shorts list 'All Blacks and adidas logos' in the features, with 'the silver fern above the hem' (https://www.worldrugbyshop.com/products/all-blacks-25-26-replica-home-shorts-by-adidas) — all four pages opened 2026-10-04."
+        }
+      }
+    ],
+    "sponsorsComplete": true,
+    "summary": "Altrad's white logo sits centred on the front of the black 'Greatest Rivalry' 2026/27 home shirt, with adidas as kit maker (product pages: 'the white centered ALTRAD sponsor and white adidas logo complete the authenticity of the match-day look'). The 2026/27 home shorts carry only the All Blacks Silver Fern crest and the adidas logo (Pro:Direct 26/27 Home Shorts features: 'All Blacks Silver Fern crest and adidas logo'; World Rugby Shop replica shorts features: 'All Blacks and adidas logos') — no other commercial mark is named on any placement. The 2022 launch also placed a faded ALTRAD mark under the back collar; current product descriptions do not mention it for 2026/27.",
+    "change": null,
+    "shortLine": "Altrad on the front"
+  },
+  {
     "id": "rugby-portugal-2026-27-home",
     "clubId": "rugby-portugal",
     "season": "2026-27",
@@ -31134,6 +31208,66 @@
     "sponsorsComplete": true,
     "change": null,
     "summary": "Puma home shirt: SCM on the front of the orange-and-black striped jersey; the club shop names no other sponsor on the shirt and the kit-launch photos show none on the back or sleeves. Beton is the club's title sponsor off the pitch, with its logo placed 'on part of Shakhtar's kit' per the May announcement. SCM is solely owned by Rinat Akhmetov, Beton is a private Ukrainian gambling operator, Puma is a listed company."
+  },
+  {
+    "id": "shandong-taishan-2026-home",
+    "clubId": "shandong-taishan",
+    "season": "2026",
+    "kitType": "home",
+    "periodLabel": "2026",
+    "periodFrom": "2026",
+    "periodTo": "2026",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "first-spring-under-heaven",
+        "placement": "front",
+        "source": {
+          "name": "腾讯新闻·九五体育：三大行业，成为中超球队胸前广告的赞助商 (Tencent News: the three industries behind CSL clubs' chest sponsors)",
+          "date": "2026-03-17",
+          "url": "https://view.inews.qq.com/a/20260317A0862Q00",
+          "note": "Named press reports Shandong Taishan's 2026 chest (front-of-shirt) advert is '天下第一泉' (First Spring Under Heaven) — Baotu Spring — promoted by the club controlled by Jinan Culture & Tourism Development Group.",
+          "quote": "山东泰山足球俱乐部的胸前广告是“天下第一泉”",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "jinan-wildlife-world",
+        "placement": "back",
+        "source": {
+          "name": "腾讯新闻·九五体育：三大行业，成为中超球队胸前广告的赞助商 (Tencent News: the three industries behind CSL clubs' chest sponsors)",
+          "date": "2026-03-17",
+          "url": "https://view.inews.qq.com/a/20260317A0862Q00",
+          "note": "Same named-press article: the back-of-shirt advert is also from the culture-and-tourism side — Jinan Wildlife World.",
+          "quote": "甚至球衣的背后广告也同样来自文旅方面——济南野生动物世界",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "nike",
+        "placement": "partner",
+        "source": {
+          "name": "Footy Headlines: 2026 Chinese Super League Kits - All Releases So Far",
+          "date": "2026-01-28",
+          "url": "https://www.footyheadlines.com/2026/01/2026-csl-kits.html",
+          "note": "Kit supplier for all 16 CSL clubs in 2026, including Shandong Taishan (bespoke home design; the launch render carries no printed sponsors).",
+          "quote": "Nike has officially unveiled the 2026 Home Kits for all 16 teams competing in the Chinese Super League (CSL).",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      }
+    ],
+    "sponsorsComplete": false,
+    "summary": "2026 CSL home kit by Nike (orange, bespoke design). Front sponsor 'First Spring Under Heaven' (天下第一泉, the Jinan scenic-area brand) and back sponsor Jinan Wildlife World, both culture-and-tourism brands tied to club owner Jinan Culture & Tourism Development Group, per named press two rounds into the 2026 season. Not complete: the official launch render shows no printed sponsors, and no openable source names sleeve, shorts or league-patch placements; the club's December 2025 sponsor roster (State Grid, Shandong Energy Group, China Green Development, the Yingda trio, Jinan Rail Transit, Jinan Culture & Tourism, Qingdao Bank, FAW-Volkswagen, Baotu Spring Liquor — Sohu, 2025-12-11) gives no shirt placements.",
+    "change": null
   },
   {
     "id": "shanghai-dragons-2026-27-home",
@@ -34116,6 +34250,53 @@
     "change": null,
     "headline": "The shirt is {level}: it carries no commercial sponsors. Kappa makes the kit.",
     "shortLine": "No shirt sponsors. Kappa made."
+  },
+  {
+    "id": "turkiye-basketball-2026-27-home",
+    "clubId": "turkiye-basketball",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "2026/27",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "garanti-bbva",
+        "placement": "front",
+        "source": {
+          "name": "BBVA.com: Garanti BBVA Renews Its Long-Standing Sponsorship of the Turkish Basketball Federation",
+          "date": "2026-01-29",
+          "url": "https://www.bbva.com/en/garanti-bbva-renews-its-long-standing-sponsorship-of-the-turkish-basketball-federation/",
+          "quote": "Garanti BBVA will remain the main sponsor of all national teams over the next five years, which includes the men’s national basketball team, ‘12 Dev Adam,’",
+          "note": "The article's photo (bbva-patrocinio-baloncesto-garanti-1.jpg) shows the white home jersey with the Garanti BBVA logo on the chest, below the TÜRKİYE wordmark.",
+          "short": "BBVA",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "turkiye-sigorta",
+        "placement": "back",
+        "source": {
+          "name": "Sabah: Türkiye Sigorta, Tüm Gücüyle Basketbol Millî Takımlarının Arkasında",
+          "date": "2026-02-16",
+          "url": "https://www.sabah.com.tr/ekonomi/turkiye-sigorta-tum-gucuyle-basketbol-milli-takimlarinin-arkasinda-7525516",
+          "quote": "Anlaşma kapsamında, Türkiye Sigorta logosu Kadın ve Erkek Millî Takımlarımızın forma sırtlarında yer alacak.",
+          "note": "English: under the agreement, the Türkiye Sigorta logo appears on the backs of the women's and men's national teams' jerseys. Renewal announced at a press event with Türkiye Sigorta CEO Taha Çakmak and TBF president Hidayet Türkoğlu.",
+          "short": "Sabah",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      }
+    ],
+    "sponsorsComplete": false,
+    "summary": "Garanti BBVA sits on the front of the white home shirt (chest, below the TÜRKİYE wordmark — visible in the BBVA press photos from the 27 January 2026 renewal signing, where the deal is described as the national teams' main sponsorship) and Türkiye Sigorta is on the back (renewed as back-of-jersey sponsor on 16 February 2026). Not marked complete: no openable source lists every 2026/27 placement, and the sleeve and shorts placements are unchecked. The FIBA competition patch and the PUMA maker mark visible on the shirt are not sponsors.",
+    "change": null
   },
   {
     "id": "uae-team-emirates-xrg-2026-home",

@@ -1730,6 +1730,110 @@
     "reviewed": false
   },
   {
+    "id": "altrad-babcock-mossmorran-injury-2025",
+    "kind": "record",
+    "ownerIds": [
+      "altrad-babcock"
+    ],
+    "text": "Altrad Babcock admitted health and safety breaches after a metal coil fell on rigger Darren Spagnoletta during furnace refurbishment at the Mossmorran petrochemical plant in Fife, leaving him with three skull fractures and a broken shoulder; the firm was fined £900,000 plus a £67,500 victim surcharge at Kirkcaldy Sheriff Court in November 2025.",
+    "short": "Altrad Babcock fined £967,500 over rigger's skull fractures",
+    "source": {
+      "name": "BBC News: 'Firm fined nearly £1m after plant worker struck by falling metal'",
+      "date": "2025-11-05",
+      "url": "https://www.bbc.co.uk/news/articles/ce3xg1z0neqo",
+      "quote": "Contractors Altrad Babcock admitted health and safety breaches by failing to carry out an adequate risk assessment after being forced to change their plans for the operation.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Same article: 'The firm was fined £900,000 plus a £67,500 victim surcharge, used to support victims of crime, at Kirkcaldy Sheriff Court on Tuesday.' and 'He was struck on the back and head, causing three skull fractures and severe cuts... His shoulder was also broken and he was off work for 15 months.'"
+    },
+    "additionalSources": [
+      {
+        "name": "The National (Newsquest): 'Altrad Babcock fined £967k after worker suffered three fractures to his skull'",
+        "date": "2025-11-04",
+        "url": "https://www.thenational.scot/news/25596801.babcock-fined-967k-worker-suffered-three-fractures-skull/",
+        "quote": "The contractor carrying out the project, Babcock, was today fined £967,500 for health and safety failings at Kirkcaldy Sheriff Court.",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        },
+        "note": "Same article: 'Now known as Altrad Babcock... the company admitted that... it failed to ensure the health, safety and welfare at work of its employees', and Sheriff Robert More 'said the firm's culpability was \"high\"'."
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "altrad-babcock-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "altrad-babcock",
+      "altrad-group"
+    ],
+    "text": "Altrad completed its acquisition of Doosan Babcock Limited on 25 September 2022; to reflect the new ownership structure the UK engineering company was renamed Altrad Babcock Limited, making it part of the Altrad group.",
+    "short": "Altrad Babcock is part of the Altrad group",
+    "source": {
+      "name": "Altrad: 'Altrad completes the acquisition of Doosan Babcock Limited'",
+      "date": "2022-09-26",
+      "url": "https://www.altrad.com/en/newsreader/altrad-completes-the-acquisition-of-doosan-babcock-limited.html",
+      "quote": "To reflect the new ownership structure, the business will now be renamed Altrad Babcock Limited",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Same announcement: 'Altrad are delighted to announce it reached financial close on its agreement to acquire Doosan Babcock Limited on Sunday 25th September 2022.'"
+    },
+    "additionalSources": [
+      {
+        "name": "ScaffMag: 'Altrad completes acquisition of Doosan Babcock'",
+        "date": "2022-09-26",
+        "url": "https://scaffmag.com/scaffolding-news/altrad-completes-acquisition-of-doosan-babcock/",
+        "quote": "Altrad has added 4,000 new staff after signing its financial agreement to acquire Doosan Babcock Limited.",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        },
+        "note": "Same article: 'Doosan Babcock which will now be renamed Altrad Babcock Limited is a specialist in delivering engineering, aftermarket and upgrade services to the nuclear, thermal, oil and gas, petrochemical and process sectors.'"
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "altrad-group-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "altrad-group",
+      "mohed-altrad"
+    ],
+    "text": "The Altrad group is a family-owned industrial group led by its founder and chairman Mohed Altrad, who holds 96.95% of the shares, with minority shareholders (3.05%) including Arkea and Tikehau.",
+    "short": "Mohed Altrad holds 96.95% of the Altrad group",
+    "source": {
+      "name": "Altrad Annual Report 2025 (PDF): 3.1 Board structure",
+      "date": "2025",
+      "url": "https://newsmanager.altrad.com/files/altrad-group/news/2025/12/17_annual-report-2025/altrad-annual-report-2025.pdf",
+      "quote": "The Board members have been nominated by the shareholders: Mohed Altrad (96.95%), alongside minority shareholders (3.05%) including Arkea and Tikehau.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Same report, 'Our model' section, lists 'Family-owned' among the group's value-creation points and says 'Altrad Group continues to be led by its founder, Mohed Altrad'."
+    },
+    "additionalSources": [
+      {
+        "name": "Forbes: 'Who Is Mohed Altrad, The Billionaire Scaffolding King Found Guilty Of Rugby Bribery?'",
+        "date": "2022-12-13",
+        "url": "https://www.forbes.com/sites/chasewithorn/2022/12/13/who-is-mohed-altrad-the-billionaire-scaffolding-king-found-guilty-of-rugby-bribery/",
+        "quote": "making his stake (he owns 80% of the company) worth an estimated $1 billion",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        },
+        "note": "Republishes Forbes' March 2015 profile 'From Bedouin To Billionaire', so the 80% figure is as of 2015; the annual report's 96.95% is the current figure."
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "amazon-com-inc-listing",
     "kind": "ownership",
     "ownerIds": [
@@ -2601,6 +2705,40 @@
         "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
       }
     },
+    "reviewed": false
+  },
+  {
+    "id": "arthur-j-gallagher-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "arthur-j-gallagher-co"
+    ],
+    "text": "Arthur J. Gallagher & Co. is an insurance brokerage and risk management company whose common stock trades on the New York Stock Exchange under the symbol AJG; its 2026 proxy statement names its 5% stockholders as The Vanguard Group (9.9%), JP Morgan Chase & Co. (7.8%), BlackRock, Inc. (6.9%) and Capital World Investors (5.0%).",
+    "short": "Arthur J. Gallagher & Co. is NYSE-listed; largest holders are asset managers",
+    "source": {
+      "name": "Arthur J. Gallagher & Co. Form 10-K for fiscal year 2025 (SEC EDGAR), cover page",
+      "date": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/ajg-20251231.htm",
+      "quote": "Common Stock, par value $1.00 per share AJG New York Stock Exchange",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Securities registered pursuant to Section 12(b) of the Act, as shown on the 10-K cover page; 2026-02-17 is the EDGAR filing date."
+    },
+    "additionalSources": [
+      {
+        "name": "Arthur J. Gallagher & Co. 2026 Notice of Annual Meeting & Proxy Statement (SEC EDGAR), Security Ownership by Certain Beneficial Owners and Management",
+        "date": "2026-03-23",
+        "url": "https://www.sec.gov/Archives/edgar/data/354190/000035419026000101/ajg-20260323.htm",
+        "quote": "5% Stockholders The Vanguard Group (3) 100 Vanguard Blvd. Malvern, PA 19355 25,553,064 — — 25,553,064 9.9%",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        },
+        "note": "Same table: 'JP Morgan Chase & Co. (4) 383 Madison Ave, New York, NY 10179 20,155,017 — — 20,155,017 7.8%' 'BlackRock, Inc. (5) 50 Hudson Yards New York, NY 10001 17,725,659 — — 17,725,659 6.9%' and 'Capital World Investors (6) 333 South Hope St, 55th Floor, Los Angeles, CA 90071 12,951,790 — — 12,951,790 5.0%'. 2026-03-23 is the EDGAR filing date."
+      }
+    ],
     "reviewed": false
   },
   {
@@ -5878,6 +6016,27 @@
         "on": "2026-09-28",
         "by": "Schnitzel"
       }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "bupa-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "bupa-group"
+    ],
+    "text": "Bupa, originally the British United Provident Association, is a company limited by guarantee with no shareholders; it reinvests profits into providing more and better healthcare.",
+    "short": "Bupa has no shareholders",
+    "source": {
+      "name": "Bupa Group: 'Our story'",
+      "date": "2026",
+      "url": "https://www.bupa.com/company/about-us/our-story",
+      "quote": "they created Bupa as a company limited by guarantee. With no shareholders, we reinvest profits into providing more and better healthcare",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "The page carries no publication date; 2026 is the year the page was read. Bupa has been a Global Partner of New Zealand Rugby per allblacks.com/partners."
     },
     "reviewed": false
   },
@@ -12002,6 +12161,40 @@
     "reviewed": false
   },
   {
+    "id": "first-spring-scenic-area-jctg-operations",
+    "kind": "ownership",
+    "ownerIds": [
+      "jinan-culture-tourism-group"
+    ],
+    "text": "The 'First Spring Under Heaven' (天下第一泉) 5A scenic area is among the core assets that Jinan Culture & Tourism Development Group manages and operates.",
+    "short": "Jinan Culture & Tourism Group operates the 'First Spring Under Heaven' scenic area.",
+    "source": {
+      "name": "山东人才就业网 (Shandong Talent Employment Network): 2026年济南文旅发展集团有限公司校园招聘公告（20人）",
+      "date": "2026-04-03",
+      "url": "https://www.sdrcjy.com.cn/index.php?g=Wap&a=shows&catid=66&id=53204",
+      "quote": "现管理运营天下第一泉风景区(5A)、济南奥体中心、济南野生动物世界、济南鲜花港等核心资源资产",
+      "note": "Translation: 'It currently manages and operates core assets including the First Spring Under Heaven scenic area (5A), Jinan Olympic Sports Center, Jinan Wildlife World and Jinan Flower Port.' The group's own 2026 campus recruitment announcement.",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "澎湃新闻/大众日报客户端 (The Paper / Dazhong Daily): 济南\"天下第一泉景区\"由政府主管变为济南文旅发展集团代管",
+        "date": "2019-12-02",
+        "url": "https://m.thepaper.cn/newsDetail_forward_5119468",
+        "quote": "这意味着，济南天下第一泉景区开始由济南文旅发展集团代管。",
+        "note": "Translation: 'This means the Jinan First Spring Under Heaven scenic area is now managed on behalf of the city by Jinan Culture & Tourism Development Group.' Reports the December 2019 transfer from the municipal gardens and forestry bureau to the group.",
+        "checked": {
+          "on": "2026-10-03",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "fiserv-owner-record",
     "kind": "ownership",
     "ownerIds": [
@@ -13048,6 +13241,26 @@
       "checked": {
         "on": "2026-09-28",
         "by": "Schnitzel"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "garanti-bbva-bbva-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "bbva-sa"
+    ],
+    "text": "Garanti BBVA's majority shareholder is Banco Bilbao Vizcaya Argentaria S.A. (BBVA), which holds 85.97% of its shares.",
+    "source": {
+      "name": "Garanti BBVA: Investor Relations (undated page, read October 2026)",
+      "date": "2026-10",
+      "url": "https://www.garantibbva.com.tr/en/investor-relations",
+      "quote": "Garanti BBVA’s majority shareholder is Banco Bilbao Vizcaya Argentaria S.A. (BBVA), which holds 85.97% of its shares.",
+      "short": "Garanti BBVA IR",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
       }
     },
     "reviewed": false
@@ -17040,6 +17253,41 @@
     "reviewed": false
   },
   {
+    "id": "jctg-jinan-sasac-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "jinan-culture-tourism-group",
+      "jinan-municipal-government"
+    ],
+    "text": "Jinan Culture & Tourism Development Group Co., Ltd. is a first-level municipal state-owned enterprise established by the Jinan municipal government in June 2017.",
+    "short": "Jinan Culture & Tourism Group is a Jinan municipal state-owned enterprise.",
+    "source": {
+      "name": "山东人才就业网 (Shandong Talent Employment Network): 2026年济南文旅发展集团有限公司校园招聘公告（20人）",
+      "date": "2026-04-03",
+      "url": "https://www.sdrcjy.com.cn/index.php?g=Wap&a=shows&catid=66&id=53204",
+      "quote": "济南文旅发展集团有限公司(以下简称集团)是济南市政府2017年6月批准设立的市属一级国有企业",
+      "note": "Translation: 'Jinan Culture & Tourism Development Group Co., Ltd. (the Group) is a first-level municipal state-owned enterprise established with the approval of the Jinan municipal government in June 2017.' The group's own 2026 campus recruitment announcement.",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "搜狐/金融界 (Sohu / JRJ.com, via 经济导报 Economic Herald): 济南文旅集团换帅！总经理王学军接任法定代表人，白冰退出董事长岗位",
+        "date": "2026-07-21",
+        "url": "https://www.sohu.com/a/1052927235_114984",
+        "quote": "济南文旅发展集团有限公司是济南市政府于2017年6月批准设立的市属一级国有企业，注册资本为30亿元",
+        "note": "Translation: 'Jinan Culture & Tourism Development Group Co., Ltd. is a first-level municipal state-owned enterprise established with the approval of the Jinan municipal government in June 2017, with registered capital of RMB 3 billion.' The same page's shareholding sentence (Jinan SASAC 93.19%, largest shareholder and actual controller; Shandong Caixin 6.81%) was checked too, but no second independent publisher for that sentence was found, so the rating rests on this municipal-SOE statement.",
+        "checked": {
+          "on": "2026-10-03",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "jean-floch-groupe-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -17199,6 +17447,40 @@
         "checked": {
           "on": "2026-10-03",
           "by": "btj-reviewer (OpenCode, model kimi-k3, run by @Schnitzel)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "jinan-wildlife-world-jctg-operations",
+    "kind": "ownership",
+    "ownerIds": [
+      "jinan-culture-tourism-group"
+    ],
+    "text": "Jinan Culture & Tourism Development Group manages and operates Jinan Wildlife World, and lists Jinan Wildlife World Co., Ltd. among its outward investments.",
+    "short": "Jinan Culture & Tourism Group operates Jinan Wildlife World.",
+    "source": {
+      "name": "山东人才就业网 (Shandong Talent Employment Network): 2026年济南文旅发展集团有限公司校园招聘公告（20人）",
+      "date": "2026-04-03",
+      "url": "https://www.sdrcjy.com.cn/index.php?g=Wap&a=shows&catid=66&id=53204",
+      "quote": "现管理运营天下第一泉风景区(5A)、济南奥体中心、济南野生动物世界、济南鲜花港等核心资源资产",
+      "note": "Translation: 'It currently manages and operates core assets including the First Spring Under Heaven scenic area (5A), Jinan Olympic Sports Center, Jinan Wildlife World and Jinan Flower Port.' The group's own 2026 campus recruitment announcement.",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "澎湃新闻·澎湃号·媒体/山东财经报道 (The Paper / Shandong Business Report): 济南文旅集团换帅！总经理王学军接任法定代表人",
+        "date": "2026-07-21",
+        "url": "https://www.thepaper.cn/newsDetail_forward_33628569",
+        "quote": "企查查显示，济南文旅发展集团有限公司对外投资中国绿发投资集团有限公司、山东泰山足球俱乐部股份有限公司、济南野生动物世界有限公司等23家企业",
+        "note": "Translation: 'Qichacha shows that Jinan Culture & Tourism Development Group has outward investments in 23 companies including China Green Development Investment Group, Shandong Taishan Football Club Co., Ltd. and Jinan Wildlife World Co., Ltd.'",
+        "checked": {
+          "on": "2026-10-03",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
         }
       }
     ],
@@ -32995,6 +33277,53 @@
     "reviewed": false
   },
   {
+    "id": "turkiye-sigorta-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "turkiye-wealth-fund"
+    ],
+    "text": "Türkiye Wealth Fund owns 76.1% of Türkiye Sigorta through TWF Finansal Yatırımlar A.Ş., in which the fund holds 100% of the shares; the remaining 23.9% of the shares trade on Borsa Istanbul.",
+    "source": {
+      "name": "Türkiye Sigorta Investor Relations: Ownership Structure (undated page, read October 2026)",
+      "date": "2026-10",
+      "url": "https://www.turkiyesigorta.com.tr/en/investor-relations/insurance/about-turkiye-sigorta/company-information/ownership-structure",
+      "quote": "Türkiye Wealth Fund owns 76.1% of the company's shares and the remaining 23.9% of the shares are traded on Borsa Istanbul.",
+      "note": "The same page's shareholder table lists TWF Finansal Yatırımlar Anonim Şirketi at 76.1%, with the footnote 'Türkiye Wealth Fund holds 100% of the shares in TWF Finansal Yatırımlar Anonim Şirketi.'",
+      "short": "Türkiye Sigorta IR",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "Türkiye Today: Türkiye Wealth Fund divests $150M stake in top insurer to foreign investors",
+        "date": "2026-05-15",
+        "url": "https://www.turkiyetoday.com/business/turkiye-wealth-fund-divests-150m-stake-in-top-insurer-to-foreign-investors-3220030",
+        "quote": "Following the sale, TWF’s ownership in Türkiye Sigorta fell to 76.1%, while the portion of shares publicly traded on the stock market rose to 23.9%.",
+        "note": "The same article says the Türkiye Wealth Fund is owned entirely by the Turkish government and that the 5% stake sale was announced by the fund.",
+        "short": "Türkiye Today",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      },
+      {
+        "name": "GKC Partners (with White & Case) press release: GKC Partners and White & Case advise TVF Finansal Yatırımlar on sale of strategic stake in Türkiye Sigorta",
+        "date": "2026-06-03",
+        "url": "https://www.gkcpartners.com/press-releases/gkc-partners-advises-tvf-finansal-yatirimlar-sale-strategic-stake-turkiye-sigorta",
+        "quote": "Following completion of the transaction, TVF Finansal Yatırımlar’s direct shareholding in Türkiye Sigorta is 76.10% and the Türkiye Wealth Fund continues to be Türkiye Sigorta’s principal shareholder.",
+        "note": "The same release says the Türkiye Wealth Fund is the strategic investment arm of the Republic of Türkiye and wholly owns TVF Finansal Yatırımlar A.Ş.",
+        "short": "GKC Partners",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "twg-global-record",
     "kind": "ownership",
     "ownerIds": [
@@ -35310,6 +35639,27 @@
         "on": "2026-09-28",
         "by": "Schnitzel"
       }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "xero-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "xero-limited"
+    ],
+    "text": "Xero Limited is listed on the Australian Securities Exchange and is a New Zealand incorporated and domiciled company; its FY26 annual report's Top 20 holders list as at 9 April 2026 is headed by custody nominees — HSBC Custody Nominees (Australia) Limited (29.44%), J P Morgan Nominees Australia Pty Limited (23.20%) and Citicorp Nominees Pty Limited (16.43%).",
+    "short": "Xero is ASX-listed; register headed by custody nominees",
+    "source": {
+      "name": "Xero Limited Annual Report 2026 (PDF), Company and reporting information / Top 20 holders",
+      "date": "2026",
+      "url": "https://brandfolder.xero.com/NE531UQB/as/xqkt6qjxpxcc3mgstvkfh676/Xero_FY26_Annual_Report",
+      "quote": "Xero is listed on the Australian Securities Exchange (ASX) and is a New Zealand incorporated and domiciled company.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Same report, 'Top 20 holders' (p.86): 'The names of the 20 largest holders of Xero shares as at 9 April 2026 are listed below', headed by HSBC Custody Nominees (Australia) Limited 50,226,280 shares, 29.44% of issued capital. All of the top three entries are custody nominees; the largest entry in the table that is not a custody nominee is 'MR RODNEY KENNETH DRURY & MR SCOTT MORAN' at 2.16%."
     },
     "reviewed": false
   },
