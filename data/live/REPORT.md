@@ -1,84 +1,73 @@
 # data/live
 
-Release `data-2026-12-03-4e3bfc46` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `4e3bfc46`, data updated 2026-12-03. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
+Release `data-2026-12-04-07c8911d` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `07c8911d`, data updated 2026-12-04. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
 
-Compared with the data it replaces (`3e48ca9f`, updated 2026-12-01):
+Compared with the data it replaces (`4e3bfc46`, updated 2026-12-03):
 
 | | clubs | kits | sponsors | owners | claims | deals | contacts |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| before | 594 | 571 | 1808 | 1418 | 1398 | 1188 | 230 |
-| after | 594 | 574 | 1812 | 1426 | 1409 | 1188 | 230 |
+| before | 594 | 574 | 1812 | 1426 | 1409 | 1188 | 230 |
+| after | 594 | 574 | 1818 | 1433 | 1424 | 1189 | 230 |
 
-## Club levels that change (16)
+## Sponsor ratings that change (3)
 
-- [Arizona Diamondbacks](https://behind-the-jersey.org/clubs/arizona-diamondbacks/) (MLB): Clean → **Not rated yet**
-- [Australia](https://behind-the-jersey.org/clubs/australia/) (FIFA World Cups): Clean → **Not rated yet**
-- [Brazil](https://behind-the-jersey.org/clubs/brazil/) (FIFA World Cups): Clean → **Not rated yet**
-- [Canada](https://behind-the-jersey.org/clubs/canada/) (FIFA World Cups): Clean → **Not rated yet**
-- [Chelsea](https://behind-the-jersey.org/clubs/chelsea/) (Premier League): Clean → **Not rated yet**
-- [Elche CF](https://behind-the-jersey.org/clubs/elche/) (La Liga): Clean → **Not rated yet**
-- [France](https://behind-the-jersey.org/clubs/france/) (FIFA World Cups): Clean → **Not rated yet**
-- [London City Lionesses](https://behind-the-jersey.org/clubs/london-city-lionesses/) (Women's Super League): Clean → **Not rated yet**
-- [Netherlands](https://behind-the-jersey.org/clubs/netherlands/) (FIFA World Cups): Clean → **Not rated yet**
-- [Norway](https://behind-the-jersey.org/clubs/norway/) (FIFA World Cups): Clean → **Not rated yet**
-- [South Korea](https://behind-the-jersey.org/clubs/south-korea/) (FIFA World Cups): Clean → **Not rated yet**
-- [SV Elversberg](https://behind-the-jersey.org/clubs/sv-elversberg/) (Bundesliga): Clean → **Not rated yet**
-- [Tottenham Hotspur](https://behind-the-jersey.org/clubs/tottenham-hotspur/) (Premier League): Clean → **Not rated yet**
-- [Tottenham Hotspur Women](https://behind-the-jersey.org/clubs/tottenham-hotspur-w/) (Women's Super League): Clean → **Not rated yet**
-- [Toulouse FC](https://behind-the-jersey.org/clubs/toulouse-fc/) (Ligue 1): Clean → **Not rated yet**
-- [Uruguay](https://behind-the-jersey.org/clubs/uruguay/) (FIFA World Cups): Clean → **Not rated yet**
+- AlUla: unrated (unrated) → **unrated** (being-rated)
+- Giant: unrated (unrated) → **unrated** (being-rated)
+- Jayco: unrated (unrated) → **none** (rated)
 
-## Sponsor ratings that change (5)
+## Sponsors added (6)
 
-- Altrad: unrated (unrated) → **unrated** (being-rated)
-- Bupa: unrated (unrated) → **unrated** (being-rated)
-- Gallagher Insurance: unrated (unrated) → **none** (rated)
-- Nike: none (rated) → **unrated** (being-rated)
-- Xero: unrated (unrated) → **none** (rated)
+- Banco di Sardegna: unrated
+- CADEX: unrated
+- Doppio Malto: unrated
+- EYE Sport: unrated
+- Let's Go Motorhomes: none
+- MAAP: none
 
-## Sponsors added (4)
+## Owners added (7)
 
-- First Spring Under Heaven (天下第一泉): unrated
-- Garanti BBVA: none
-- Jinan Wildlife World (济南野生动物世界): unrated
-- Türkiye Sigorta: unrated
+- BPER Banca S.p.A. (bper-banca)
+- FoodBrand S.p.A. (foodbrand-spa)
+- Giant Manufacturing Co., Ltd. (Giant Group) (giant-manufacturing)
+- Giovanni Porcu (giovanni-porcu)
+- Italian Republic (state) (italian-republic)
+- Jayco Corporation (jayco-corporation)
+- MAAP (maap-apparel)
 
-## Owners added (8)
+## Claims added (15)
 
-- Altrad Babcock (altrad-babcock)
-- Altrad Group (altrad-group)
-- Arthur J. Gallagher & Co. (arthur-j-gallagher-co)
-- Bupa (bupa-group)
-- Jinan Culture & Tourism Development Group Co., Ltd. (济南文旅发展集团有限公司) (jinan-culture-tourism-group)
-- Jinan Municipal People's Government (Jinan SASAC) (jinan-municipal-government)
-- Mohed Altrad (mohed-altrad)
-- Xero Limited (xero-limited)
+- alula-rcu-ownership: Experience AlUla is published by the Royal Commission for AlUla (RCU): the brand's website footer carries RCU's copyright, and the Experience AlUla mobile app lists RCU as its developer.
+- banco-di-sardegna-bper: Banco di Sardegna is part of the BPER Banca group.
+- bper-banca-shareholders: BPER Banca's shareholders page lists Unipol Assicurazioni S.p.A. (20.0%) and Fondazione di Sardegna (7.4%) among its shareholders.
+- cadex-group-brand-ownership: The CADEX cycling component brand is a product brand of Giant Group.
+- doppio-malto-foodbrand: Doppio Malto is a brand of FoodBrand S.p.A.
+- foodbrand-porcu: Giovanni Porcu is the sole shareholder, president and CEO of the Doppio Malto chain.
+- giant-group-brand-ownership: The Giant bicycle brand is a product brand of Giant Group.
+- giant-group-tpe-listing: Giant Manufacturing Co., Ltd. trades on the Taiwan Stock Exchange under ticker symbol 9921.
+- giant-manufacturing-forced-labour-wro-2025: On 24 September 2025 US Customs and Border Protection issued a Withhold Release Order detaining bicycles, bicycle parts and accessories manufactured in Taiwan by Giant Manufacturing Co. Ltd, based on information that reasonably indicates forced-labour use; CBP said its investigation identified ILO forced-labour indicators including abuse of vulnerability, abusive working and living conditions, debt bondage, withholding of wages and excessive overtime.
+- italy-migration-abuse-record: Italy's migration-control model unlawfully detained migrants and asylum seekers in punitive conditions and obstructed humanitarian rescues at sea.
+- jayco-family-owned-ownership: Jayco Corporation is Australian owned and operated, and continues to operate as a locally owned family business.
+- letsgo-jayco-acquisition-ownership: Jayco acquired the motorhome rental company Around Australia Motorhomes and rebranded it as Let's Go Motorhomes, a 2017 press release announced; Let's Go Motorhomes' own site still says it is proudly backed by Jayco, Australia's largest manufacturer of recreational vehicles.
+- maap-private-ownership: MAAP is an Australian cycling-apparel brand founded by Jarrad Smith and Oliver Cousins; co-founder Oliver Cousins said it is a private company with no stock price and no venture capital.
+- rcu-royal-decree-ownership: The Royal Commission for AlUla was established by royal decree in July 2017 to preserve and develop AlUla, in north-west Saudi Arabia; its website is an official government website of the Kingdom of Saudi Arabia.
+- regione-sardegna-italian-republic: The Autonomous Region of Sardinia has special autonomy under article 116 of the Italian Constitution.
 
-## Claims added (11)
+## Claims edited (2)
 
-- altrad-babcock-mossmorran-injury-2025: Altrad Babcock admitted health and safety breaches after a metal coil fell on rigger Darren Spagnoletta during furnace refurbishment at the Mossmorran petrochemical plant in Fife, leaving him with three skull fractures and a broken shoulder; the firm was fined £900,000 plus a £67,500 victim surcharge at Kirkcaldy Sheriff Court in November 2025.
-- altrad-babcock-ownership: Altrad completed its acquisition of Doosan Babcock Limited on 25 September 2022; to reflect the new ownership structure the UK engineering company was renamed Altrad Babcock Limited, making it part of the Altrad group.
-- altrad-group-ownership: The Altrad group is a family-owned industrial group led by its founder and chairman Mohed Altrad, who holds 96.95% of the shares, with minority shareholders (3.05%) including Arkea and Tikehau.
-- arthur-j-gallagher-ownership: Arthur J. Gallagher & Co. is an insurance brokerage and risk management company whose common stock trades on the New York Stock Exchange under the symbol AJG; its 2026 proxy statement names its 5% stockholders as The Vanguard Group (9.9%), JP Morgan Chase & Co. (7.8%), BlackRock, Inc. (6.9%) and Capital World Investors (5.0%).
-- bupa-ownership: Bupa, originally the British United Provident Association, is a company limited by guarantee with no shareholders; it reinvests profits into providing more and better healthcare.
-- first-spring-scenic-area-jctg-operations: The 'First Spring Under Heaven' (天下第一泉) 5A scenic area is among the core assets that Jinan Culture & Tourism Development Group manages and operates.
-- garanti-bbva-bbva-ownership: Garanti BBVA's majority shareholder is Banco Bilbao Vizcaya Argentaria S.A. (BBVA), which holds 85.97% of its shares.
-- jctg-jinan-sasac-ownership: Jinan Culture & Tourism Development Group Co., Ltd. is a first-level municipal state-owned enterprise established by the Jinan municipal government in June 2017.
-- jinan-wildlife-world-jctg-operations: Jinan Culture & Tourism Development Group manages and operates Jinan Wildlife World, and lists Jinan Wildlife World Co., Ltd. among its outward investments.
-- turkiye-sigorta-ownership: Türkiye Wealth Fund owns 76.1% of Türkiye Sigorta through TWF Finansal Yatırımlar A.Ş., in which the fund holds 100% of the shares; the remaining 23.9% of the shares trade on Borsa Istanbul.
-- xero-ownership: Xero Limited is listed on the Australian Securities Exchange and is a New Zealand incorporated and domiciled company; its FY26 annual report's Top 20 holders list as at 9 April 2026 is headed by custody nominees — HSBC Custody Nominees (Australia) Limited (29.44%), J P Morgan Nominees Australia Pty Limited (23.20%) and Citicorp Nominees Pty Limited (16.43%).
+- loves-travel-stops-owner-record: Love's Travel Stops is the nation's leading travel stop network, family-owned and operated since 1964.
+- regione-autonoma-della-sardegna-record: The 'Sardegna' front brand on the Cagliari shirt is the tourism promotion of the Autonomous Region of Sardinia, run by its regional tourism department (Assessorato del Turismo).
 
-## Clubs whose kits change (4)
+## Clubs whose kits change (3)
 
-- [New Zealand](https://behind-the-jersey.org/clubs/rugby-new-zealand/)
-- [Shandong Taishan](https://behind-the-jersey.org/clubs/shandong-taishan/)
-- [Turkiye men's national basketball team](https://behind-the-jersey.org/clubs/turkiye-basketball/)
-- [Chelsea Women](https://behind-the-jersey.org/clubs/chelsea-w/)
+- [Cagliari Calcio](https://behind-the-jersey.org/clubs/cagliari/)
+- [Oklahoma City Thunder](https://behind-the-jersey.org/clubs/oklahoma-city-thunder/)
+- [Team Jayco AlUla](https://behind-the-jersey.org/clubs/team-jayco-alula/)
 
-## Warnings (73)
+## Warnings (77)
 
 - sponsors/aeroflot: why text is a draft
 - sponsors/altrad: why text is a draft
+- sponsors/alula: why text is a draft
 - sponsors/aramco: why text is a draft
 - sponsors/atvos: why text is a draft
 - sponsors/audi: why text is a draft
@@ -88,6 +77,7 @@ Compared with the data it replaces (`3e48ca9f`, updated 2026-12-01):
 - sponsors/bank-of-shanghai: why text is a draft
 - sponsors/boeing: why text is a draft
 - sponsors/bp: why text is a draft
+- sponsors/cadex: why text is a draft
 - sponsors/castrol: why text is a draft
 - sponsors/chengdu-jian-gong: why text is a draft
 - sponsors/chengdu-rongcheng: why text is a draft
@@ -105,6 +95,7 @@ Compared with the data it replaces (`3e48ca9f`, updated 2026-12-01):
 - sponsors/gac: why text is a draft
 - sponsors/gain: why text is a draft
 - sponsors/gazprom: why text is a draft
+- sponsors/giant: why text is a draft
 - sponsors/gillette: why text is a draft
 - sponsors/government-of-nizhny-novgorod-oblast: why text is a draft
 - sponsors/greentown: why text is a draft
@@ -114,7 +105,4 @@ Compared with the data it replaces (`3e48ca9f`, updated 2026-12-01):
 - sponsors/kroger: why text is a draft
 - sponsors/laoshan-beer: why text is a draft
 - sponsors/laoshan-cola: why text is a draft
-- sponsors/lenovo: why text is a draft
-- sponsors/maaden: why text is a draft
-- sponsors/man: why text is a draft
-- … and 33 more
+- … and 37 more

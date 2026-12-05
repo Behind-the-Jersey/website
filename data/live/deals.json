@@ -4884,6 +4884,35 @@
     "note": "TodayTix back-of-shirt deal runs from 2026/27, its first on a football shirt."
   },
   {
+    "id": "cagliari-regione-sardegna-doppio-malto-front",
+    "clubId": "cagliari",
+    "orgName": "Regione Sardegna e Doppio Malto",
+    "sponsorId": "sardegna-turismo",
+    "placement": "front",
+    "from": null,
+    "to": null,
+    "value": {
+      "amount": 3.6,
+      "currency": "EUR",
+      "unit": "m",
+      "per": "season",
+      "upTo": false,
+      "usdApprox": null
+    },
+    "source": {
+      "name": "Calcio e Finanza, 'I ricavi da sponsor di maglia in Serie A: il Napoli vola al quinto posto, Milan in vetta'",
+      "date": "2026-07-07",
+      "url": "https://www.calcioefinanza.it/2026/07/07/ricavi-sponsor-maglia-serie-a-2026-2027-la-classifica/",
+      "quote": "10 – Cagliari – Regione Sardegna e Doppio Malto: 3,6 milioni di euro a stagione",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "note": "Press estimate for the combined front-of-shirt deal ('main sponsor' ranking for 2026/27). The two front brands are reported together, so the value is booked on one deal with both named in orgName. Start date not reported. Calcio Casteddu (2026-03-11) gives the same EUR 3.6m a season and calls Cagliari ninth in Serie A.",
+    "leagueId": "serie-a"
+  },
+  {
     "id": "carolina-panthers-atrium-health-patch",
     "clubId": "carolina-panthers",
     "orgName": "Atrium Health",
@@ -15876,9 +15905,15 @@
     "to": null,
     "value": null,
     "source": {
-      "name": "ESPN",
+      "name": "Oklahoma City Thunder (nba.com): The Heart of OKC: Thunder, Love's Expand Partnership to Include Prominent Placement on Thunder Jersey",
       "date": "2019-03-15",
-      "url": "https://www.espn.com/espn/print?id=26262269"
+      "url": "https://www.nba.com/thunder/news/release-loves-190315",
+      "quote": "a significant multi-year expansion of their partnership to include the placement of the Love's heart logo on the Thunder jersey for all games",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "The page body is JavaScript-rendered, so scripts/check_sources.py cannot read the quote."
     },
     "note": "Jersey patch."
   },
@@ -15892,9 +15927,15 @@
     "to": null,
     "value": null,
     "source": {
-      "name": "Oklahoma City Thunder (nba.com)",
+      "name": "Oklahoma City Thunder (nba.com): Thunder, Paycom Announce 15-Year Arena Naming Rights Agreement",
       "date": "2021-07-27",
-      "url": "https://www.nba.com/thunder/news/release-paycom-210727"
+      "url": "https://www.nba.com/thunder/news/release-paycom-210727",
+      "quote": "The Oklahoma City Thunder and Paycom (NYSE: PAYC) today jointly announced an exclusive, 15-year naming rights partnership that will transform the downtown home of the Thunder into Paycom Center.",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "The page body is JavaScript-rendered, so scripts/check_sources.py cannot read the quote."
     },
     "note": "Arena naming rights: Paycom Center. Start date unknown: the record said 2026 (the season it was recorded), its source is from 2021-07-27."
   },

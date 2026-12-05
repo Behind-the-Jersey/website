@@ -1603,13 +1603,30 @@
     "ownerId": "royal-commission-for-alula",
     "ownership": "owned",
     "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
-    "claimIds": [],
+    "status": "being-rated",
+    "verdict": "Saudi state tourism brand: Experience AlUla is published by the Royal Commission for AlUla, a Saudi government commission established by royal decree, and Saudi Arabia's record includes widespread migrant-worker labour abuse and a record number of executions.",
+    "claimIds": [
+      "alula-rcu-ownership",
+      "rcu-royal-decree-ownership",
+      "saudi-migrant-worker-abuse-2025",
+      "saudi-executions-2025"
+    ],
     "aliases": [
       "experience alula"
     ],
-    "note": "Saudi destination brand run by the Royal Commission for AlUla; co-title sponsor of Team Jayco AlUla."
+    "note": "Rating note: proposed serious, on hold for a maintainer. The Royal Commission for AlUla is a Saudi government commission (royal decree, July 2017), so the state controls the brand — the same shape as Visit Saudi, which the maintainers rated serious. Its record claims are the existing checked claims saudi-migrant-worker-abuse-2025 and saudi-executions-2025. AlUla is the co-title/naming-rights partner of Team Jayco AlUla and hosts the AlUla Tour (formerly the Saudi Tour).",
+    "why": {
+      "text": "AlUla is the tourism brand of the Royal Commission for AlUla, a Saudi government commission established by royal decree. Human Rights Watch and Amnesty International report widespread labour abuse of migrant workers in Saudi Arabia, including wage theft and workers dying in avoidable workplace accidents, and the country executed a record 356 people in 2025. A state tourism brand on a WorldTour jersey promotes the country while that goes on.",
+      "claimIds": [
+        "saudi-migrant-worker-abuse-2025",
+        "saudi-executions-2025",
+        "alula-rcu-ownership",
+        "rcu-royal-decree-ownership"
+      ],
+      "messageLine": "Human Rights Watch reports that migrant workers in Saudi Arabia face widespread labour abuses, including wage theft and dying in avoidable workplace accidents.",
+      "status": "draft"
+    },
+    "ownerVerb": "paid for by"
   },
   {
     "id": "am-green",
@@ -3091,6 +3108,21 @@
       "Banca Popolare Pugliese S.C.p.A."
     ],
     "note": "Cooperative credit bank based in the province of Lecce (Parabita/Matino). Lecce's sleeve sponsor; its own site confirms the role for 2026/2027, and the club's 2023 release said the BPP mark appears on the sleeves of the match shirts."
+  },
+  {
+    "id": "banco-di-sardegna",
+    "name": "Banco di Sardegna",
+    "ownerId": "bper-banca",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [
+      "banco-di-sardegna-bper",
+      "bper-banca-shareholders"
+    ],
+    "aliases": [],
+    "note": "Proposed rating: none. Part of the BPER Banca group, a listed Italian bank whose shareholders page names Unipol Assicurazioni S.p.A. (20.0%) and Fondazione di Sardegna (7.4%) as its largest holders. Back-of-shirt sponsor of the first team since 2025."
   },
   {
     "id": "bang-and-olufsen",
@@ -4745,6 +4777,33 @@
       "Cadbury Australia"
     ],
     "note": "Ownership is sourced (Mondelēz International, cadbury-mondelez-ownership). The company test (findings on child labour in the cocoa supply chain) hasn't been done, so the sponsor stays unrated, like `mondelez`."
+  },
+  {
+    "id": "cadex",
+    "name": "CADEX",
+    "ownerId": "giant-manufacturing",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "being-rated",
+    "verdict": "Component brand of Giant Manufacturing (Giant Group, listed TPE: 9921); in September 2025 US Customs and Border Protection detained Giant's Taiwan-made bicycles and parts under a Withhold Release Order based on forced-labour indicators.",
+    "claimIds": [
+      "giant-manufacturing-forced-labour-wro-2025",
+      "cadex-group-brand-ownership",
+      "giant-group-tpe-listing"
+    ],
+    "aliases": [
+      "cadex cycling"
+    ],
+    "why": {
+      "text": "CADEX is a product brand of Giant Manufacturing Co., Ltd. (Giant Group). In September 2025 US Customs and Border Protection issued a Withhold Release Order against bicycles, parts and accessories made in Taiwan by Giant Manufacturing, based on information that reasonably indicates forced labour; CBP said its investigation identified ILO forced-labour indicators including abuse of vulnerability, abusive working and living conditions, debt bondage, withholding of wages and excessive overtime.",
+      "claimIds": [
+        "giant-manufacturing-forced-labour-wro-2025",
+        "cadex-group-brand-ownership"
+      ],
+      "messageLine": "In September 2025 US Customs ordered the detention of Giant's Taiwan-made bicycles and parts after finding ILO forced-labour indicators including debt bondage and withholding of wages.",
+      "status": "draft"
+    },
+    "note": "Rating note: on hold for a maintainer. This PR (btj-scout) had proposed 'none', but the company test in METHOD.md is not met as 'nothing found': US CBP issued a WRO against Giant Manufacturing Co. Ltd on 24 September 2025 citing forced-labour indicators (claim giant-manufacturing-forced-labour-wro-2025). Under METHOD's company test (a regulator's order finding forced labour at the company itself), this plausibly means 'concern'; only a maintainer sets the tier, so the rating is held as being-rated. Context: Giant says it adopted a zero-recruitment-fee policy in January 2025 and has repaid broker fees to migrant workers, and has petitioned CBP to modify or revoke the WRO (Bicycle Retailer, 24 Sep 2025; CommonWealth Magazine, 30 Sep 2026)."
   },
   {
     "id": "cadillac",
@@ -7489,6 +7548,21 @@
     "note": "Official Tournament Supporter."
   },
   {
+    "id": "doppio-malto",
+    "name": "Doppio Malto",
+    "ownerId": "foodbrand-spa",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [
+      "doppio-malto-foodbrand",
+      "foodbrand-porcu"
+    ],
+    "aliases": [],
+    "note": "Proposed rating: none. The doppiomalto.com footer attributes the brand to FoodBrand S.p.A.; Il Giorno (21 Nov 2023) calls Giovanni Porcu CEO of FoodBrand S.p.A., which includes Doppio Malto; retail&food (14 Dec 2023) states Doppio Malto belongs 100% to Porcu, and Tottus in Pari (18 Jan 2023) calls him sole shareholder, president and CEO of the chain. Front-of-shirt since 2025/26, under a four-year deal to 2027/28."
+  },
+  {
     "id": "dove-men-care",
     "name": "Dove Men+Care",
     "ownerId": "unilever",
@@ -8825,6 +8899,18 @@
       "exxon mobil"
     ],
     "note": "Presenting/title sponsor of the Qatar Open ATP 500 in Doha (atpqataropen.com sponsors page); ExxonMobil Corporation is a US-listed oil major."
+  },
+  {
+    "id": "eye-sport",
+    "name": "EYE Sport",
+    "ownerId": null,
+    "ownership": null,
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [],
+    "aliases": [],
+    "note": "Kit maker: the club's kit launch says the 2026/27 home shirt is made by EYE Sport and its logo sits opposite the crest. No sourced owner found yet, so it stays unrated."
   },
   {
     "id": "factor-bikes",
@@ -10212,14 +10298,27 @@
   {
     "id": "giant",
     "name": "Giant",
-    "ownerId": null,
-    "ownership": null,
+    "ownerId": "giant-manufacturing",
+    "ownership": "owned",
     "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
-    "claimIds": [],
+    "status": "being-rated",
+    "verdict": "Bicycle brand of Giant Manufacturing (Giant Group, listed TPE: 9921); in September 2025 US Customs and Border Protection detained Giant's Taiwan-made bicycles under a Withhold Release Order based on forced-labour indicators.",
+    "claimIds": [
+      "giant-manufacturing-forced-labour-wro-2025",
+      "giant-group-brand-ownership",
+      "giant-group-tpe-listing"
+    ],
     "aliases": [],
-    "note": "Taiwanese bicycle manufacturer; bike supplier."
+    "why": {
+      "text": "Giant is a product brand of Giant Manufacturing Co., Ltd. (Giant Group). In September 2025 US Customs and Border Protection issued a Withhold Release Order against bicycles, parts and accessories made in Taiwan by Giant Manufacturing, based on information that reasonably indicates forced labour; CBP said its investigation identified ILO forced-labour indicators including abuse of vulnerability, abusive working and living conditions, debt bondage, withholding of wages and excessive overtime.",
+      "claimIds": [
+        "giant-manufacturing-forced-labour-wro-2025",
+        "giant-group-brand-ownership"
+      ],
+      "messageLine": "In September 2025 US Customs ordered the detention of Giant's Taiwan-made bicycles after finding ILO forced-labour indicators including debt bondage and withholding of wages.",
+      "status": "draft"
+    },
+    "note": "Rating note: on hold for a maintainer. This PR (btj-scout) had proposed 'none', but the company test in METHOD.md is not met as 'nothing found': US CBP issued a WRO against Giant Manufacturing Co. Ltd on 24 September 2025 citing forced-labour indicators (claim giant-manufacturing-forced-labour-wro-2025). Under METHOD's company test (a regulator's order finding forced labour at the company itself), this plausibly means 'concern'; only a maintainer sets the tier, so the rating is held as being-rated. Context: Giant says it adopted a zero-recruitment-fee policy in January 2025 and has repaid broker fees to migrant workers, and has petitioned CBP to modify or revoke the WRO (Bicycle Retailer, 24 Sep 2025; CommonWealth Magazine, 30 Sep 2026)."
   },
   {
     "id": "gilbert",
@@ -12930,14 +13029,16 @@
   {
     "id": "jayco",
     "name": "Jayco",
-    "ownerId": null,
-    "ownership": null,
-    "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
-    "claimIds": [],
+    "ownerId": "jayco-corporation",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Australian family-owned RV maker; nothing found.",
+    "claimIds": [
+      "jayco-family-owned-ownership"
+    ],
     "aliases": [],
-    "note": "Australian caravan/RV maker; team backer Gerry Ryan (private, not state-linked)."
+    "note": "Australian caravan and motorhome manufacturer (Jayco Corporation, Dandenong South, Victoria); title sponsor of Team Jayco AlUla, a team backed by Gerry Ryan (private, not state-linked). No state ownership and no human-rights finding found that passes the METHOD.md test."
   },
   {
     "id": "jcb",
@@ -14537,6 +14638,23 @@
     "note": "Rating note: No published shareholder register found; family control inferred from the CEO being the fourth generation of the owning family plus Italian press describing it as a family structure."
   },
   {
+    "id": "letsgo",
+    "name": "Let's Go Motorhomes",
+    "ownerId": "jayco-corporation",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Australian motorhome rental company owned by Jayco, the family-owned RV maker; nothing found.",
+    "claimIds": [
+      "letsgo-jayco-acquisition-ownership"
+    ],
+    "aliases": [
+      "lets go motorhomes",
+      "let's go motorhomes"
+    ],
+    "note": "Australian motorhome and campervan rental company; its 'letsgo' mark is on the collar and lower back of the 2026 Team Jayco AlUla jersey. A January 2017 press release says Jayco acquired the rental company Around Australia Motorhomes and rebranded it as Let's Go Motorhomes, and the company's own site still says it is 'proudly backed by Jayco' (claim letsgo-jayco-acquisition-ownership), so Jayco Corporation is the owner. No human-rights finding about Let's Go Motorhomes was found."
+  },
+  {
     "id": "levi-strauss-and-co",
     "name": "Levi Strauss & Co. (Levi's)",
     "ownerId": "levi-strauss-and-co-levi-s-owner",
@@ -15242,6 +15360,22 @@
       "messageLine": "Saudi Arabia carried out a record 345 executions in 2024.",
       "status": "draft"
     }
+  },
+  {
+    "id": "maap",
+    "name": "MAAP",
+    "ownerId": "maap-apparel",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Private Australian cycling-apparel company; nothing found.",
+    "claimIds": [
+      "maap-private-ownership"
+    ],
+    "aliases": [
+      "maap apparel"
+    ],
+    "note": "Melbourne-founded cycling-apparel maker; official technical supplier to GreenEDGE Cycling and its logo is on the 2026 Team Jayco AlUla jersey. Its co-founder told Cycling Weekly it is a private company with no stock price. Unchecked lead (see PR): a 2019 investment by L Catterton is suggested by aggregator pages, but no primary source could be opened."
   },
   {
     "id": "macron",
@@ -21578,15 +21712,31 @@
   },
   {
     "id": "sardegna-turismo",
-    "name": "Sardegna Turismo / Doppio Malto",
+    "name": "Sardegna Turismo",
     "ownerId": "regione-autonoma-della-sardegna",
     "ownership": "owned",
     "tier": "unrated",
     "status": "being-rated",
     "verdict": "The 'Sardegna' branding on the Cagliari front shirt is the tourism promotion of the Autonomous Region of Sardinia, run by its regional tourism department….",
-    "claimIds": [],
-    "aliases": [],
-    "note": "Rating note: Sponsor is a hybrid: regional state tourism body plus private brewery, and Cagliari has rotated sponsors (Banco di Sardegna, Moby). Call is driven by the state-side branding; if the exposure is judged to be Doppio Malto alone the tier would drop to 'none'. ON HOLD: public ownership, but no sourced claim of abuses by that owner, which serious needs."
+    "claimIds": [
+      "regione-autonoma-della-sardegna-record",
+      "regione-sardegna-italian-republic",
+      "italy-migration-abuse-record"
+    ],
+    "aliases": [
+      "Sardegna",
+      "SardegnaTurismo"
+    ],
+    "note": "Proposed rating: serious. The link is the region's tourism department (its own brand on the shirt); the region is a public body of the Italian state (parent link, sourced by regione-sardegna-italian-republic), whose migration-control abuses are the record. Needs a maintainer to set the tier and review the why. Doppio Malto was split out into its own record on the 2026-27 kit.",
+    "why": {
+      "text": "The 'Sardegna' front brand is the tourism promotion of the Autonomous Region of Sardinia, an Italian region with special autonomy under article 116 of the Constitution. Italy's migration-control model has unlawfully detained migrants and asylum seekers in punitive conditions and obstructed humanitarian rescues at sea.",
+      "claimIds": [
+        "italy-migration-abuse-record",
+        "regione-autonoma-della-sardegna-record",
+        "regione-sardegna-italian-republic"
+      ],
+      "status": "draft"
+    }
   },
   {
     "id": "saudi-investment-recycling-company",
