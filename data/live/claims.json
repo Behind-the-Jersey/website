@@ -1834,6 +1834,37 @@
     "reviewed": false
   },
   {
+    "id": "alula-rcu-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "royal-commission-for-alula"
+    ],
+    "text": "Experience AlUla is published by the Royal Commission for AlUla (RCU): the brand's website footer carries RCU's copyright, and the Experience AlUla mobile app lists RCU as its developer.",
+    "source": {
+      "name": "Experience AlUla (official AlUla destination website), site footer",
+      "date": "2026",
+      "url": "https://www.experiencealula.com/en",
+      "quote": "© All rights reserved to Royal Commission for AlUla, Saudi Arabia",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "Google Play: Experience AlUla app listing (About the developer)",
+        "date": "2026",
+        "url": "https://play.google.com/store/apps/details?id=com.discoverhegra&hl=en",
+        "quote": "About the developer Royal Commission for AlUla",
+        "checked": {
+          "on": "2026-10-01",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "amazon-com-inc-listing",
     "kind": "ownership",
     "ownerIds": [
@@ -3976,6 +4007,27 @@
     "reviewed": false
   },
   {
+    "id": "banco-di-sardegna-bper",
+    "kind": "ownership",
+    "ownerIds": [
+      "bper-banca"
+    ],
+    "text": "Banco di Sardegna is part of the BPER Banca group.",
+    "short": "Banco di Sardegna is part of the BPER Banca group.",
+    "source": {
+      "name": "Banco di Sardegna (istituzionale), 'Il Banco nel Gruppo BPER Banca'",
+      "date": "2026",
+      "url": "https://istituzionale.bancosardegna.it/chi-siamo/le-banche-del-gruppo-bper",
+      "quote": "Banco di Sardegna è parte del Gruppo BPER Banca",
+      "note": "Italian. The bank's own page on its place in the BPER group.",
+      "checked": {
+        "on": "2026-10-02",
+        "by": "btj-scout (review of PR #1017)"
+      }
+    },
+    "reviewed": false
+  },
+  {
     "id": "banco-santander-totta-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -5766,6 +5818,27 @@
     "reviewed": false
   },
   {
+    "id": "bper-banca-shareholders",
+    "kind": "ownership",
+    "ownerIds": [
+      "bper-banca"
+    ],
+    "text": "BPER Banca's shareholders page lists Unipol Assicurazioni S.p.A. (20.0%) and Fondazione di Sardegna (7.4%) among its shareholders.",
+    "short": "BPER Banca's shareholders page lists Unipol Assicurazioni S.p.A. (20.0%) and Fondazione di Sardegna (7.4%).",
+    "source": {
+      "name": "BPER Banca, 'Shareholders'",
+      "date": "2026-10-01",
+      "url": "https://group.bper.it/en/investor-relations/shareholders",
+      "quote": "20.0% Unipol Assicurazioni S.p.A. 7.4% Fondazione di Sardegna",
+      "note": "Italian names in English. The table is headed 'Data Updated: October 1st, 2026'; an earlier table on the same page (11 August 2026) shows Unipol at 19.9% and BlackRock at 5.0%.",
+      "checked": {
+        "on": "2026-10-02",
+        "by": "btj-scout (review of PR #1017)"
+      }
+    },
+    "reviewed": false
+  },
+  {
     "id": "brainport-eindhoven-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -6191,6 +6264,25 @@
         "note": "The live page rate-limits scripted access (HTTP 429); this Wayback capture of 16 Jan 2026 was opened."
       }
     ],
+    "reviewed": false
+  },
+  {
+    "id": "cadex-group-brand-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "giant-manufacturing"
+    ],
+    "text": "The CADEX cycling component brand is a product brand of Giant Group.",
+    "source": {
+      "name": "Giant Group corporate website: GIANT GROUP (footer, Product Brands)",
+      "date": "2026",
+      "url": "https://www.giantgroup-cycling.com/en-US",
+      "quote": "Product Brands GIANT LIV momentum CADEX",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
     "reviewed": false
   },
   {
@@ -9705,6 +9797,39 @@
     "reviewed": false
   },
   {
+    "id": "doppio-malto-foodbrand",
+    "kind": "ownership",
+    "ownerIds": [
+      "foodbrand-spa"
+    ],
+    "text": "Doppio Malto is a brand of FoodBrand S.p.A.",
+    "short": "Doppio Malto is a brand of FoodBrand S.p.A.",
+    "source": {
+      "name": "Doppio Malto, site footer",
+      "date": "2026",
+      "url": "https://www.doppiomalto.com/news/2024/07/",
+      "quote": "Doppio Malto - FoodBrand S.p.A.",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "Il Giorno, '\"La birra è un social\". Segreto di Doppio Malto'",
+        "date": "2023-11-21",
+        "url": "https://www.ilgiorno.it/speciali/trova-mi/la-birra-e-un-social-segreto-di-doppio-malto-5018c63c",
+        "quote": "Parola di Giovanni Porcu, ad di Foodbrand Spa, società all’interno della quale rientra Doppio Malto.",
+        "note": "Italian. Names Porcu CEO of FoodBrand S.p.A. and places Doppio Malto inside it.",
+        "checked": {
+          "on": "2026-10-02",
+          "by": "btj-scout (review of PR #1017)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "dow-bhopal-un-experts-2024",
     "kind": "record",
     "ownerIds": [
@@ -12479,6 +12604,41 @@
     "reviewed": false
   },
   {
+    "id": "foodbrand-porcu",
+    "kind": "ownership",
+    "ownerIds": [
+      "foodbrand-spa",
+      "giovanni-porcu"
+    ],
+    "text": "Giovanni Porcu is the sole shareholder, president and CEO of the Doppio Malto chain.",
+    "short": "Giovanni Porcu is the sole shareholder, president and CEO of the Doppio Malto chain.",
+    "source": {
+      "name": "Tottus in Pari, 'Ha fondato la catena Doppio Malto: Giovanni Porcu…'",
+      "date": "2023-01-18",
+      "url": "https://www.tottusinpari.it/2023/01/18/ha-fondato-la-catena-doppio-malto-giovanni-porcu-nuorese-di-42-anni-vive-a-milano-e-il-significato-di-leadership/",
+      "quote": "socio unico, presidente e amministratore delegato della catena Doppio Malto",
+      "note": "Italian. 'Socio unico' means sole shareholder.",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "retail&food, 'Intervista a Giovanni Porcu: “Doppio Malto sarà gigante. E resta indipendente”'",
+        "date": "2023-12-14",
+        "url": "https://www.retailfood.it/2023/12/14/intervista-a-giovanni-porcu-doppio-malto-sara-gigante-e-resta-indipendente",
+        "quote": "A proposito di rapporti, Doppio Malto appartiene al 100% a Giovanni Porcu.",
+        "note": "Italian. The trade magazine's own interview framing: Doppio Malto belongs 100% to Giovanni Porcu.",
+        "checked": {
+          "on": "2026-10-02",
+          "by": "btj-scout (review of PR #1017)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "ford-eeoc-buffalo-harassment",
     "kind": "record",
     "ownerIds": [
@@ -13540,6 +13700,76 @@
         "by": "Schnitzel"
       }
     },
+    "reviewed": false
+  },
+  {
+    "id": "giant-group-brand-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "giant-manufacturing"
+    ],
+    "text": "The Giant bicycle brand is a product brand of Giant Group.",
+    "source": {
+      "name": "Giant Group corporate website: GIANT GROUP (footer, Product Brands)",
+      "date": "2026",
+      "url": "https://www.giantgroup-cycling.com/en-US",
+      "quote": "Product Brands GIANT LIV momentum CADEX",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "giant-group-tpe-listing",
+    "kind": "ownership",
+    "ownerIds": [
+      "giant-manufacturing"
+    ],
+    "text": "Giant Manufacturing Co., Ltd. trades on the Taiwan Stock Exchange under ticker symbol 9921.",
+    "source": {
+      "name": "StockAnalysis.com: Giant Manufacturing (TPE:9921) company profile",
+      "date": "2026-09-26",
+      "url": "https://stockanalysis.com/quote/tpe/9921/company/",
+      "quote": "Ticker Symbol 9921 Exchange Taiwan Stock Exchange",
+      "checked": {
+        "on": "2026-10-02",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Giant Group's own site header shows the quoted ticker as 'Giant Group (TPE: 9921)' (https://www.giantgroup-cycling.com/en-US)."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "giant-manufacturing-forced-labour-wro-2025",
+    "kind": "record",
+    "ownerIds": [
+      "giant-manufacturing"
+    ],
+    "text": "On 24 September 2025 US Customs and Border Protection issued a Withhold Release Order detaining bicycles, bicycle parts and accessories manufactured in Taiwan by Giant Manufacturing Co. Ltd, based on information that reasonably indicates forced-labour use; CBP said its investigation identified ILO forced-labour indicators including abuse of vulnerability, abusive working and living conditions, debt bondage, withholding of wages and excessive overtime.",
+    "source": {
+      "name": "U.S. Customs and Border Protection: CBP issues Withhold Release Order on Giant Manufacturing Co. Ltd. (archived copy; cbp.gov returns 403 to automated fetches)",
+      "date": "2025-09-24",
+      "url": "https://web.archive.org/web/20251227172106/https://www.cbp.gov/newsroom/national-media-release/cbp-issues-withhold-release-order-giant-manufacturing-co-ltd",
+      "quote": "U.S. Customs and Border Protection issued a Withhold Release Order against bicycles, bicycle parts, and accessories manufactured in Taiwan by Giant Manufacturing Co. Ltd, based on information that reasonably indicates forced labor use.",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-scout (review agent)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "Bicycle Retailer and Industry News: US Customs will detain bikes made by Giant over forced-labor allegations",
+        "date": "2025-09-24",
+        "url": "https://www.bicycleretailer.com/international/2025/09/24/us-customs-detaining-bikes-made-giant-over-forced-labor-allegations",
+        "quote": "CBP issued a Withhold Release Order for Giant shipments from Taiwan, preventing the inventory from being released into the marketplace.",
+        "checked": {
+          "on": "2026-10-03",
+          "by": "btj-scout (review agent)"
+        }
+      }
+    ],
     "reviewed": false
   },
   {
@@ -17029,6 +17259,38 @@
     "reviewed": false
   },
   {
+    "id": "italy-migration-abuse-record",
+    "kind": "record",
+    "ownerIds": [
+      "italian-republic"
+    ],
+    "text": "Italy's migration-control model unlawfully detained migrants and asylum seekers in punitive conditions and obstructed humanitarian rescues at sea.",
+    "short": "Italy's migration-control model unlawfully detained migrants and asylum seekers and obstructed rescue at sea.",
+    "source": {
+      "name": "Human Rights Watch, 'World Report 2026: Italy'",
+      "date": "2026",
+      "url": "https://www.hrw.org/world-report/2026/country-chapters/italy",
+      "quote": "Italy pursued a repressive model of migration control including detaining people in Albania pending deportation and obstructing humanitarian rescues at sea.",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "Amnesty International, 'Italy: Abuse of migration-related detention in punitive conditions deprives people of liberty and dignity'",
+        "date": "2024-07-04",
+        "url": "https://www.amnesty.org/en/latest/news/2024/07/italy-abuse-of-migration-related-detention-in-punitive-conditions-deprives-people-of-liberty-and-dignity/",
+        "quote": "In Italy, migrants and people seeking asylum are being unlawfully deprived of their liberty in detention centres that fall below international standards",
+        "checked": {
+          "on": "2026-10-01",
+          "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "itm-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -17195,6 +17457,25 @@
       "checked": {
         "on": "2026-09-26",
         "by": "source-audit-2026-09-26"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "jayco-family-owned-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "jayco-corporation"
+    ],
+    "text": "Jayco Corporation is Australian owned and operated, and continues to operate as a locally owned family business.",
+    "source": {
+      "name": "Jayco Australia: About Us",
+      "date": "2026",
+      "url": "https://www.jayco.com.au/about",
+      "quote": "Australian owned and operated, Jayco continues to operate as a locally owned family business employing more than 1,100 employees.",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
       }
     },
     "reviewed": false
@@ -19290,6 +19571,38 @@
     "reviewed": false
   },
   {
+    "id": "letsgo-jayco-acquisition-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "jayco-corporation"
+    ],
+    "text": "Jayco acquired the motorhome rental company Around Australia Motorhomes and rebranded it as Let's Go Motorhomes, a 2017 press release announced; Let's Go Motorhomes' own site still says it is proudly backed by Jayco, Australia's largest manufacturer of recreational vehicles.",
+    "source": {
+      "name": "24-7PressRelease: Australian Recreational Vehicle Leader Jayco Announces Expansion Into RV Rental Market With Newly Acquired Let's Go Motorhomes",
+      "date": "2017-01-18",
+      "url": "https://www.24-7pressrelease.com/press-release/433376/australian-recreational-vehicle-leader-jayco-announces-expansion-into-rv-rental-market-with-newly-acquired-lets-go-motorhomes",
+      "quote": "they recently acquired Around Australia Motorhomes, who have a reputation as Australia's premium motorhome rental service. Jayco has rebranded Australia Motorhomes as Let's Go Motorhomes",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-scout (review agent)"
+      },
+      "note": "Press release distributed by Let's Go Motorhomes (its own contact details at the foot). The release spells the acquired company both 'Around Australia Motorhomes' and 'Australia Motorhomes'."
+    },
+    "additionalSources": [
+      {
+        "name": "Let's Go Motorhomes: About Us",
+        "date": "2026",
+        "url": "https://www.letsgomotorhomes.com.au/about-us/",
+        "quote": "We are proudly backed by Jayco, Australia’s largest manufacturer of recreational vehicles, giving us access to their extensive dealer network",
+        "checked": {
+          "on": "2026-10-01",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "levi-strauss-and-co-levi-s-owner-record",
     "kind": "ownership",
     "ownerIds": [
@@ -19642,8 +19955,8 @@
       "url": "https://www.loves.com/en/about-us",
       "quote": "Founded in 1964 and headquartered in Oklahoma City, the company remains family-owned and operated and employs more than 40,000 people.",
       "checked": {
-        "on": "2026-09-26",
-        "by": "source-audit-2026-09-26"
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
       }
     },
     "reviewed": false
@@ -19994,6 +20307,26 @@
         }
       }
     ],
+    "reviewed": false
+  },
+  {
+    "id": "maap-private-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "maap-apparel"
+    ],
+    "text": "MAAP is an Australian cycling-apparel brand founded by Jarrad Smith and Oliver Cousins; co-founder Oliver Cousins said it is a private company with no stock price and no venture capital.",
+    "source": {
+      "name": "Cycling Weekly: 'We're not just trying to build a cycling brand, we want to build a global brand' - meeting MAAP's founders, Jarrad Smith and Oliver Cousins",
+      "date": "2025-03-02",
+      "url": "https://www.cyclingweekly.com/news/were-not-just-trying-to-build-a-cycling-brand-we-want-to-build-a-global-brand-meeting-maaps-founders-jarrad-smith-and-oli-cousins",
+      "quote": "We're a private company, so we've got no one else to answer to, there's no stock price, there's no minimum growth or venture capital.",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "The same article says MAAP began \"when MAAP was just Smith and his co-founder Oliver Cousins, working out of the former's garage in Melbourne\" and that it is \"currently sponsoring its first WorldTour squad, Jayco AlUla\"."
+    },
     "reviewed": false
   },
   {
@@ -26691,6 +27024,38 @@
     "reviewed": false
   },
   {
+    "id": "rcu-royal-decree-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "royal-commission-for-alula",
+      "government-of-saudi-arabia"
+    ],
+    "text": "The Royal Commission for AlUla was established by royal decree in July 2017 to preserve and develop AlUla, in north-west Saudi Arabia; its website is an official government website of the Kingdom of Saudi Arabia.",
+    "source": {
+      "name": "UNESCO: Royal Commission for AlUla and UNESCO sign pioneering agreement for cultural collaboration",
+      "date": "2023-09-25",
+      "url": "https://www.unesco.org/en/articles/royal-commission-alula-and-unesco-sign-pioneering-agreement-cultural-collaboration",
+      "quote": "The Royal Commission for AlUla (RCU) was established by royal decree in July 2017 to preserve and develop AlUla, a region of outstanding natural and cultural significance in north-west Saudi Arabia.",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "Royal Commission for AlUla official website (rcu.gov.sa), site banner",
+        "date": "2026",
+        "url": "https://rcu.gov.sa/en",
+        "quote": "Official government website of the Government of the Kingdom of Saudi Arabia",
+        "checked": {
+          "on": "2026-10-01",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
     "id": "rd-congo-brand-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -26862,13 +27227,67 @@
     "ownerIds": [
       "regione-autonoma-della-sardegna"
     ],
-    "text": "The 'Sardegna' branding on the Cagliari front shirt is the tourism promotion of the Autonomous Region of Sardinia, run by its regional tourism department (Assessorato del Turismo, Artigianato e Commercio), which has repeatedly signed main-sponsor deals with the club. It is a public-law regional body. The shirt front is co-branded with Sardinian craft-beer chain Doppio Malto, a private company.",
-    "short": "The 'Sardegna' branding on the Cagliari front shirt is the tourism promotion of the Autonomous Region of Sardinia, run by its regional tourism department….",
+    "text": "The 'Sardegna' front brand on the Cagliari shirt is the tourism promotion of the Autonomous Region of Sardinia, run by its regional tourism department (Assessorato del Turismo).",
+    "short": "The 'Sardegna' front brand on the Cagliari shirt is the tourism promotion of the Autonomous Region of Sardinia….",
     "source": {
-      "name": "Regione Autonoma della Sardegna, Assessorato del turismo, artigianato e commercio",
-      "date": "2026-09",
-      "url": "https://www.regione.sardegna.it/ricerca/assessorato-del-turismo-artigianato-e-commercio-527"
+      "name": "Sporteconomy, 'Cagliari calcio rinnova il legame con la Regione Sardegna'",
+      "date": "2019-12-30",
+      "url": "https://www.sporteconomy.it/cagliari-calcio-rinnova-il-legame-con-la-regione-sardegna/",
+      "quote": "Sulla divisa ufficiale della squadra apparirà il logo \"Sardegna\"",
+      "note": "Italian. The region's tourism department (Assessorato al Turismo della Regione Sardegna) signs as main sponsor and the shirt carries the 'Sardegna' logo.",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+      }
     },
+    "additionalSources": [
+      {
+        "name": "Calcio Casteddu, 'Serie A, quanto valgono gli sponsor di maglia: Cagliari nella top ten'",
+        "date": "2026-03-11",
+        "url": "https://www.calciocasteddu.it/2026/03/11/serie-a-quanto-valgono-gli-sponsor-di-maglia-cagliari-nella-top-ten/",
+        "quote": "Il club rossoblù può contare su un doppio sponsor sulla maglia: Regione Sardegna e il marchio birrario Doppio Malto.",
+        "note": "Italian. Names 'Regione Sardegna' as one of the two shirt sponsors in 2026.",
+        "checked": {
+          "on": "2026-10-01",
+          "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "regione-sardegna-italian-republic",
+    "kind": "ownership",
+    "ownerIds": [
+      "regione-autonoma-della-sardegna",
+      "italian-republic"
+    ],
+    "text": "The Autonomous Region of Sardinia has special autonomy under article 116 of the Italian Constitution.",
+    "short": "The Autonomous Region of Sardinia has special autonomy under article 116 of the Italian Constitution.",
+    "source": {
+      "name": "Regione Autonoma della Sardegna, 'Statuto'",
+      "date": "2023-10-04",
+      "url": "https://www.regione.sardegna.it/regione/istituzione/statuto",
+      "quote": "Sin dal 1948, l´articolo 116 della Costituzione ha previsto speciali condizioni di autonomia per la nostra isola e per altre quattro regioni.",
+      "note": "Italian.",
+      "checked": {
+        "on": "2026-10-01",
+        "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "Normattiva, 'Costituzione della Repubblica Italiana, art. 116'",
+        "date": "1947-12-27",
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art116",
+        "quote": "Il Friuli Venezia Giulia, la Sardegna, la Sicilia, il Trentino-Alto Adige/Südtirol e la Valle d'Aosta/Vallee d'Aoste dispongono di forme e condizioni particolari di autonomia",
+        "note": "Italian. Article 116 of the Constitution lists Sardinia among the regions with a special statute.",
+        "checked": {
+          "on": "2026-10-01",
+          "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+        }
+      }
+    ],
     "reviewed": false
   },
   {
