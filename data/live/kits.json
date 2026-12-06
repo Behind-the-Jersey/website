@@ -8977,7 +8977,7 @@
     "clubId": "cagliari",
     "season": "2026-27",
     "kitType": "home",
-    "periodLabel": "2026-27",
+    "periodLabel": "2026/27",
     "periodFrom": "2026-27",
     "periodTo": "2026-27",
     "photos": {},
@@ -8985,16 +8985,86 @@
       {
         "sponsorId": "sardegna-turismo",
         "placement": "front",
+        "side": "front",
         "source": {
-          "name": "Calcio e Finanza",
+          "name": "Calcio e Finanza, 'I ricavi da sponsor di maglia in Serie A: il Napoli vola al quinto posto, Milan in vetta'",
           "date": "2026-07-07",
-          "url": "https://www.calcioefinanza.it/2026/07/07/ricavi-sponsor-maglia-serie-a-2026-2027-la-classifica/"
+          "url": "https://www.calcioefinanza.it/2026/07/07/ricavi-sponsor-maglia-serie-a-2026-2027-la-classifica/",
+          "quote": "10 – Cagliari – Regione Sardegna e Doppio Malto: 3,6 milioni di euro a stagione",
+          "note": "Italian. The main-sponsor ranking puts the two Cagliari front brands together at EUR 3.6m a season.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "doppio-malto",
+        "placement": "front",
+        "side": "front",
+        "source": {
+          "name": "Sporteconomy, 'Doppio Malto sul fronte maglia del Cagliari calcio nella stagione 2025/26'",
+          "date": "2025-08-01",
+          "url": "https://www.sporteconomy.it/doppio-malto-sul-fronte-maglia-del-cagliari-calcio-nella-stagione-2025-26/",
+          "quote": "Prosegue la partnership di \"Doppio Malto\", a supporto del Cagliari Calcio, come Jersey Sponsor (sul fronte maglia dopo la prima esperienza nel ruolo di back)",
+          "note": "Italian. Four-year deal to 2027/28; front-of-shirt from 2025/26, so still front in 2026/27. The club's own July 2024 announcement ('Partnership with Doppio Malto', 24/07/2024) calls it Jersey Sponsor from 2024/2025.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "banco-di-sardegna",
+        "placement": "back",
+        "side": "back",
+        "source": {
+          "name": "Banco di Sardegna (istituzionale), 'La partnership con il Cagliari Calcio: il Banco di Sardegna è Back Jersey Sponsor'",
+          "date": "2026",
+          "url": "https://istituzionale.bancosardegna.it/sostenibilita/il-nostro-impegno/sport/sponsor-cagliari-calcio",
+          "quote": "Nell'estate 2025 la collaborazione ha compiuto un passo importante: il Banco di Sardegna è diventato Back Jersey Sponsor ufficiale della prima squadra per due stagioni",
+          "note": "Italian. Bank's own page; the logo sits on the back of the match shirts.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "bet365-scores",
+        "placement": "sleeve",
+        "side": "front",
+        "source": {
+          "name": "AGIMEG, 'Calcio: Bet365 Scores rafforza la presenza in Serie A, nuovo accordo con il Cagliari…'",
+          "date": "2025-08-22",
+          "url": "https://www.agimeg.it/calcio-bet365-scores-amplia-la-rete-di-sponsorizzazioni-dopo-pisa-torino-udinese-e-napoli-arriva-anche-laccordo-con-il-cagliari-come-nuovo-sleeve-sponsor/",
+          "quote": "Il Cagliari Calcio ha ufficializzato la nuova collaborazione con Bet365 Scores, che sarà sleeve sponsor per la stagione in corso. Il logo della piattaforma comparirà sulla manica della maglia rossoblù",
+          "note": "Italian. The announcement covers the 2025/26 season ('la stagione in corso'); the club's partners page still lists bet365scores.it among its four Jersey Partners, and the club store's 2026/27 jersey photos show the 'bet365 Scores' mark on the sleeve.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "eye-sport",
+        "placement": "partner",
+        "source": {
+          "name": "Cagliari Calcio, 'Shapes of Legacy | Home Kit 2026/2027'",
+          "date": "2026-07-25",
+          "url": "https://cagliaricalcio.com/en/news/shapes-of-legacy-home-kit-2026-2027/",
+          "quote": "Cagliari Calcio presents the new 2026/27 Home jersey created by EYE Sport",
+          "note": "Kit maker. The launch says the club crest is on the heart side and the EYE Sport logo opposite, both in silicone.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+          }
         }
       }
     ],
-    "sponsorsComplete": false,
+    "sponsorsComplete": true,
     "change": null,
-    "summary": "Sardegna Turismo is the main shirt sponsor; Doppio Malto is the front-of-shirt on the kit (club announcement). Both reported as one front deal."
+    "summary": "EYE Sport home shirt: 'Sardegna' (Regione Sardegna tourism) and Doppio Malto on the front, Banco di Sardegna on the back, bet365 Scores on the sleeve. Every placement carries its own source, and the club's kit launch — which describes the shirt's other marks (crest, EYE Sport logo, Quattro Mori, hem lettering, NFC tag) — names no shirt sponsor; the club store's product photos (front, back, sleeve detail) show each sponsor in place, and the shorts carry only the crest and EYE Sport."
   },
   {
     "id": "canada-2026-home",
@@ -24968,9 +25038,15 @@
         "sponsorId": "loves-travel-stops",
         "placement": "patch",
         "source": {
-          "name": "ESPN",
-          "date": "2019-03-15",
-          "url": "https://www.espn.com/espn/print?id=26262269"
+          "name": "Oklahoma City Thunder (nba.com): Thunder, Love's Enter Multi-Year Partnership Extension",
+          "date": "2023-04-04",
+          "url": "https://www.nba.com/thunder/news/loves-partnership-230404",
+          "quote": "With the extension, the partnership will reach a longevity of 20 years – nine of which will include the Love's heart logo on Thunder jerseys.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "The patch was first announced on 15 March 2019; this 2023 extension says nine years of the partnership include the Love's heart logo patch on Thunder jerseys, running from 2019 through 2027-28 and so covering 2026-27. The page body is JavaScript-rendered, so scripts/check_sources.py cannot read the quote."
         }
       }
     ],
@@ -32796,32 +32872,230 @@
         "sponsorId": "jayco",
         "placement": "front",
         "source": {
-          "name": "Team Jayco AlUla (GreenEDGE) — Partners 2026",
-          "date": "unknown",
-          "url": "https://greenedgecycling.com/2026/2025partners/"
+          "name": "Team Jayco AlUla: GreenEDGE Cycling + MAAP show off fresh new look for 2026 (kit launch)",
+          "date": "2026-01-06",
+          "url": "https://greenedgecycling.com/2026/%F0%9F%94%A5-greenedge-cycling-maap-show-off-fresh-new-look-for-2026%F0%9F%94%A5/",
+          "quote": "Thanks to MAAP for once again dropping a fresh and unique look for the new year, our 15th season in the UCI WorldTour.",
+          "note": "The launch photos (e.g. https://greenedgecycling.com/2024/wp-content/uploads/2026/01/Y2A6061-1024x683.jpg) and the MAAP product photos for the men's GreenEDGE 26 Swap-Out Pro Air Jersey 3.0 (flat-lay https://cdn.shopify.com/s/files/1/0510/7809/files/MPMJE262726_TDPG.PROAirJersey_LP_FLATLAY.png and chest detail ..._PDP_06.jpg) show 'Jayco' in large white letters across the chest, above 'ALULA'.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
         }
       },
       {
         "sponsorId": "alula",
         "placement": "front",
         "source": {
-          "name": "Team Jayco AlUla (GreenEDGE) — Partners 2026",
-          "date": "unknown",
-          "url": "https://greenedgecycling.com/2026/2025partners/"
+          "name": "Team Jayco AlUla: GreenEDGE Cycling + MAAP show off fresh new look for 2026 (kit launch)",
+          "date": "2026-01-06",
+          "url": "https://greenedgecycling.com/2026/%F0%9F%94%A5-greenedge-cycling-maap-show-off-fresh-new-look-for-2026%F0%9F%94%A5/",
+          "quote": "It’s the day you’ve all been waiting for! – Our hot new look for 2026 is finally here.",
+          "note": "The launch photos and the MAAP product photos for the men's GreenEDGE 26 Swap-Out Pro Air Jersey 3.0 (flat-lay https://cdn.shopify.com/s/files/1/0510/7809/files/MPMJE262726_TDPG.PROAirJersey_LP_FLATLAY.png, ..._PDP_06.jpg) show the AlUla wordmark — Arabic script over 'ALULA' — across the chest, directly under Jayco.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
         }
       },
       {
         "sponsorId": "giant",
-        "placement": "partner",
+        "placement": "front",
         "source": {
-          "name": "Team Jayco AlUla (GreenEDGE) — Partners 2026",
-          "date": "unknown",
-          "url": "https://greenedgecycling.com/2026/2025partners/"
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The product photo of the men's jersey (https://cdn.shopify.com/s/files/1/0510/7809/files/MPMJE262726_TDPG.PROAirJersey_LP_FLATLAY.png and ..._PDP_06.jpg) shows 'GIANT' on the upper chest, under the UCI WorldTeam badge. The jersey's small print reads 'Team Jayco AlUla Pro Cycling Team Supported by Giant CADEX Let'sGo MAAP'. Giant also supplies the team's bikes.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "cadex",
+        "placement": "front",
+        "source": {
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The product photo of the men's jersey (https://cdn.shopify.com/s/files/1/0510/7809/files/MPMJE262726_TDPG.PROAirJersey_LP_FLATLAY.png and ..._PDP_06.jpg) shows 'CADEX' on the upper chest on the rider's right of the zip.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "maap",
+        "placement": "front",
+        "source": {
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The product photo of the men's jersey (https://cdn.shopify.com/s/files/1/0510/7809/files/MPMJE262726_TDPG.PROAirJersey_LP_FLATLAY.png and ..._PDP_06.jpg) shows three stacked green 'MAAP' marks on the upper chest on the rider's left of the zip. MAAP is also the kit's maker.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "letsgo",
+        "placement": "front",
+        "source": {
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The product photo of the men's jersey (https://cdn.shopify.com/s/files/1/0510/7809/files/MPMJE262726_TDPG.PROAirJersey_LP_FLATLAY.png and ..._PDP_06.jpg) shows the 'letsgo' mark at the collar, on the rider's left shoulder.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "giant",
+        "placement": "sleeve",
+        "source": {
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The product photos (flat-lay https://cdn.shopify.com/s/files/1/0510/7809/files/MPMJE262726_TDPG.PROAirJersey_LP_FLATLAY.png, side view ..._PDP_03.jpg) show 'GIANT' running down both sleeves.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "cadex",
+        "placement": "sleeve",
+        "source": {
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The product side view (..._PDP_03.jpg) shows 'CADEX' running down the sleeve beside 'GIANT'; the back view (..._PDP_04.jpg) shows 'CADEX' on the sleeve tops, and the team's launch photo (https://greenedgecycling.com/2024/wp-content/uploads/2026/01/Y2A5397-1024x683.jpg) shows CADEX down a sleeve in racing.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "jayco",
+        "placement": "back",
+        "source": {
+          "name": "Team Jayco AlUla: GreenEDGE Cycling + MAAP show off fresh new look for 2026 (kit launch)",
+          "date": "2026-01-06",
+          "url": "https://greenedgecycling.com/2026/%F0%9F%94%A5-greenedge-cycling-maap-show-off-fresh-new-look-for-2026%F0%9F%94%A5/",
+          "quote": "Thanks to MAAP for once again dropping a fresh and unique look for the new year, our 15th season in the UCI WorldTour.",
+          "note": "The MAAP product back view (https://cdn.shopify.com/s/files/1/0510/7809/files/MPMJE262726_TDPG.PROAirJersey_PDP_04.jpg) shows 'Jayco' in large letters across the upper back. (Review note: in the team's launch photo of riders racing away from the camera — https://greenedgecycling.com/2024/wp-content/uploads/2026/01/Y2A5397-1024x683.jpg — the race jersey's back differs: the AlUla wordmark is large across the upper back there and a smaller 'Jayco' runs down the left side of the back.)",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "alula",
+        "placement": "back",
+        "source": {
+          "name": "Team Jayco AlUla: GreenEDGE Cycling + MAAP show off fresh new look for 2026 (kit launch)",
+          "date": "2026-01-06",
+          "url": "https://greenedgecycling.com/2026/%F0%9F%94%A5-greenedge-cycling-maap-show-off-fresh-new-look-for-2026%F0%9F%94%A5/",
+          "quote": "Thanks to MAAP for once again dropping a fresh and unique look for the new year, our 15th season in the UCI WorldTour.",
+          "note": "The launch photo of the men's team riding away from the camera (https://greenedgecycling.com/2024/wp-content/uploads/2026/01/Y2A5397-1024x683.jpg) shows the AlUla wordmark (Arabic script over 'ALULA') in large letters across the upper back; the MAAP product back view (https://cdn.shopify.com/s/files/1/0510/7809/files/MPMJE262726_TDPG.PROAirJersey_PDP_04.jpg) shows it large down the left of the back, beside Jayco.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "maap",
+        "placement": "back",
+        "source": {
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The product back view (..._PDP_04.jpg) shows small 'MAAP' marks on both upper-back shoulder areas and three stacked 'MAAP' marks near the left hem.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "letsgo",
+        "placement": "back",
+        "source": {
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The product back view (..._PDP_04.jpg) shows the 'letsgo' mark below Jayco, on the lower right of the back.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "alula",
+        "placement": "shorts",
+        "source": {
+          "name": "Team Jayco AlUla: GreenEDGE Cycling + MAAP show off fresh new look for 2026 (kit launch)",
+          "date": "2026-01-06",
+          "url": "https://greenedgecycling.com/2026/%F0%9F%94%A5-greenedge-cycling-maap-show-off-fresh-new-look-for-2026%F0%9F%94%A5/",
+          "quote": "It’s the day you’ve all been waiting for! – Our hot new look for 2026 is finally here.",
+          "note": "The launch photo of the men's team riding (https://greenedgecycling.com/2024/wp-content/uploads/2026/01/Y2A5397-1024x683.jpg) shows 'ALULA' (Arabic script over Latin) across the seat of the bib shorts.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "cadex",
+        "placement": "shorts",
+        "source": {
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The MAAP product photo of the team bib (https://maap-mmds-prismic-images.b-cdn.net/maap-mmds/3IawSOqJQSMInNgh_MPMBS262126_ODWT.GreenEDGE26TeamBibEvo_LP_FLATLAY.png) shows 'CADEX' on both legs, and the launch photo of riders from the front (https://greenedgecycling.com/2024/wp-content/uploads/2026/01/Y2A6061-1024x683.jpg) shows CADEX on the riders' bib legs.",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "maap",
+        "placement": "shorts",
+        "source": {
+          "name": "MAAP: MAAP + GreenEDGE (2026 GreenEDGE Swap-Out Kit page)",
+          "date": "2026",
+          "url": "https://maap.cc/greenedge-cycling",
+          "quote": "Created for Team Jayco AlUla and Liv AlUla Jayco ahead of cycling's biggest race, the 2026 GreenEDGE Swap-Out Kit brings a fresh look to the WorldTour.",
+          "note": "The MAAP product photo of the team bib (https://maap-mmds-prismic-images.b-cdn.net/maap-mmds/3IawSOqJQSMInNgh_MPMBS262126_ODWT.GreenEDGE26TeamBibEvo_LP_FLATLAY.png) shows three stacked green 'MAAP' marks on each hip of the bib shorts; the launch photo of the men's team riding from behind (https://greenedgecycling.com/2024/wp-content/uploads/2026/01/Y2A5397-1024x683.jpg) shows the same stacked marks on the racing bibs' hips. (Review note: no Jayco mark appears anywhere on the bib shorts in the launch photos or MAAP product photos; the rear riding photo shows ALULA across the seat and on the back of the legs.)",
+          "checked": {
+            "on": "2026-10-01",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
         }
       }
     ],
-    "sponsorsComplete": false,
-    "summary": "2026 UCI WorldTeam. Team Jayco AlUla's name and jersey carry its title sponsor(s); full kit placements not yet all checked.",
+    "sponsorsComplete": true,
+    "summary": "2026 UCI WorldTeam kit by MAAP, launched 6 January 2026 in the 'Aurora' purple look with a flame motif. Jayco fills the chest, with AlUla (Arabic script over ALULA) under it; the back carries both title sponsors — the layout differs between the race jersey worn in the launch riding photos (AlUla large across the upper back, a smaller Jayco down the side) and MAAP's replica jersey product photos (Jayco large across the upper back, AlUla large down the left of the back). AlUla is also across the seat and down the back of the legs of the bib shorts. GIANT is on the upper chest and down both sleeves, CADEX is on the upper chest, the sleeves and both legs of the bibs, three stacked MAAP marks sit on the upper chest with smaller MAAP marks on the back and stacked marks on the hips of the bibs, and letsgo sits at the collar and on the lower back. Marked complete: the club's launch photos and MAAP's product photos of the jersey and bib (front, back and both sides) show no other sponsor, and no Jayco mark on the bib shorts (a Jayco bib-leg entry in an earlier revision was removed on review as unsupported). 'GreenEDGE Cycling' is the team's own wordmark, the UCI WorldTeam badge is an award and '#ExperienceAlUla' is AlUla's hashtag; none has a sponsor record. Giant also supplies the team's bikes and MAAP makes the kit.",
     "change": null
   },
   {

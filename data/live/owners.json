@@ -1642,6 +1642,13 @@
     "country": "United Kingdom"
   },
   {
+    "id": "bper-banca",
+    "name": "BPER Banca S.p.A.",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "IT"
+  },
+  {
     "id": "brainport-development-nv",
     "name": "Brainport Development N.V.",
     "type": "state",
@@ -3493,6 +3500,14 @@
     "note": "Russian bookmaker; licence held by OOO 'Fonkor', whose register founder is AO 'Klir Tsentr' (Stavka.TV, September 2026) - Klir Tsentr's owner is not identified. In April 2022 Fonbet's site named Pin-Up.ru (then newly bought by Alexander Udodov) as its owner (The Bell); whether that still holds is unconfirmed."
   },
   {
+    "id": "foodbrand-spa",
+    "name": "FoodBrand S.p.A.",
+    "type": "private-company",
+    "parentId": "giovanni-porcu",
+    "country": "IT",
+    "note": "The doppiomalto.com footer attributes the Doppio Malto brand to FoodBrand S.p.A. (P.IVA 09069350966); Il Giorno (21 Nov 2023) calls Porcu CEO of FoodBrand S.p.A., 'società all’interno della quale rientra Doppio Malto'; retail&food (14 Dec 2023) states Doppio Malto belongs 100% to Giovanni Porcu."
+  },
+  {
     "id": "ford-motor-company",
     "name": "Ford Motor Company",
     "type": "listed-company",
@@ -3773,6 +3788,14 @@
     "note": "The company named in the footer of the BetItalyPay website, based in Tricase (Lecce). Its shareholder isn't published; founder Giuseppe Pandinelli is named in press coverage of the Lecce deal (PianetaLecce, 5 Aug 2026)."
   },
   {
+    "id": "giant-manufacturing",
+    "name": "Giant Manufacturing Co., Ltd. (Giant Group)",
+    "type": "listed-company",
+    "country": "Taiwan",
+    "note": "Taiwanese bicycle group headquartered in Taichung, listed on the Taiwan stock exchange under ticker 9921 (TPE: 9921); product brands GIANT, Liv, Momentum and CADEX.",
+    "parentId": null
+  },
+  {
     "id": "gic",
     "name": "GIC Private Limited (Singapore's sovereign wealth fund)",
     "type": "state-fund",
@@ -3786,6 +3809,13 @@
     "country": "Italy",
     "parentId": null,
     "note": "Entrepreneur from Livorno, owner of Italian Gesture (founded 2009 in Quercianella), per Il Tirreno's 2025 profile of Pasquini."
+  },
+  {
+    "id": "giovanni-porcu",
+    "name": "Giovanni Porcu",
+    "type": "private-company",
+    "parentId": null,
+    "country": "IT"
   },
   {
     "id": "globalia",
@@ -4999,6 +5029,14 @@
     "note": "Largest shareholder of Enel S.p.A. with 23.6% of the share capital (Enel investor relations, data as of 31 December 2025)."
   },
   {
+    "id": "italian-republic",
+    "name": "Italian Republic (state)",
+    "type": "state",
+    "parentId": null,
+    "country": "IT",
+    "note": "The national state. Separate from italian-ministry-of-economy-finance, the ministry that holds the state's stakes in listed companies."
+  },
+  {
     "id": "ivan-savvidi",
     "name": "Ivan Savvidi",
     "type": "private-company",
@@ -5060,6 +5098,14 @@
     "type": "private-company",
     "parentId": null,
     "country": "GB"
+  },
+  {
+    "id": "jayco-corporation",
+    "name": "Jayco Corporation",
+    "type": "private-company",
+    "country": "Australia",
+    "note": "Australian RV maker founded in 1975, headquartered in Dandenong South, Victoria; it says it is a locally owned family business.",
+    "parentId": null
   },
   {
     "id": "jefferson-health-owner",
@@ -6010,6 +6056,14 @@
     "type": "private-company",
     "country": "Portugal",
     "note": "Amadora vehicle-recycling firm (NIF 513037624) behind the Centro de Reciclagem da Amadora brand. Ownership not disclosed in the sources checked.",
+    "parentId": null
+  },
+  {
+    "id": "maap-apparel",
+    "name": "MAAP",
+    "type": "private-company",
+    "country": "Australia",
+    "note": "Cycling-apparel brand founded in Melbourne in 2014 by Jarrad Smith and Oliver Cousins; its co-founder described it as a private company with no stock price.",
     "parentId": null
   },
   {
@@ -8092,7 +8146,7 @@
     "id": "regione-autonoma-della-sardegna",
     "name": "Regione Autonoma della Sardegna (Assessorato del Turismo)",
     "type": "state",
-    "parentId": null,
+    "parentId": "italian-republic",
     "country": "IT"
   },
   {
