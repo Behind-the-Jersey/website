@@ -3265,7 +3265,8 @@
     "name": "Exor N.V.",
     "type": "listed-company",
     "country": "Netherlands",
-    "parentId": null
+    "parentId": "giovanni-agnelli-bv",
+    "note": "Amsterdam-listed investment company (Euronext); its ownership-structure page names Giovanni Agnelli B.V. - a private holding of the Agnelli descendants - as its largest shareholder, with 54.94% of economic rights at 31 December 2025 (claim exor-giovanni-agnelli)."
   },
   {
     "id": "expedia-group-inc",
@@ -3803,6 +3804,14 @@
     "parentId": "government-of-singapore"
   },
   {
+    "id": "giovanni-agnelli-bv",
+    "name": "Giovanni Agnelli B.V.",
+    "type": "private-company",
+    "parentId": null,
+    "country": "Netherlands",
+    "note": "Dutch private holding whose shares are held by descendants of Giovanni Agnelli, founder of Fiat; Exor's ownership-structure page names it Exor's largest shareholder, with 54.94% of economic rights and a majority of voting rights (claim exor-giovanni-agnelli)."
+  },
+  {
     "id": "giovanni-pasquini",
     "name": "Giovanni Pasquini",
     "type": "private-company",
@@ -4311,6 +4320,14 @@
     "country": "Portugal",
     "parentId": "ncfgest",
     "note": "Private Portuguese conglomerate (telecoms, energy, industry including Vista Alegre, tourism, construction), founded in Viseu in 1980; parent of Visabeira, the brand on the front of Academico de Viseu's shirt."
+  },
+  {
+    "id": "gs-yuasa-corporation",
+    "name": "GS Yuasa Corporation",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "Japan",
+    "note": "Battery group of Kyoto behind the GS Yuasa and YUASA brands; its corporate profile states it is listed on the Prime Market of the Tokyo Stock Exchange (claims gs-yuasa-ownership, gs-yuasa-shareholders)."
   },
   {
     "id": "guangzhou-municipal-government",
@@ -6525,6 +6542,14 @@
     "note": "Operator of misli.com (App Store developer listing). Demirören Holding's site says it is a legal electronic dealer under a 2009 contract with the Spor Toto Organization and that it received an investment from Demirören Holding in 2019. Its shareholders are not in the cited sources."
   },
   {
+    "id": "mitsuba-corporation",
+    "name": "Mitsuba Corporation",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "Japan",
+    "note": "Electrical-components maker for motorcycles and automobiles; publishes major-shareholder data as at 31 March 2026 on its investor-relations site, led by Japanese trust and regional banks (claim mitsuba-shareholders). No state or state fund among them."
+  },
+  {
     "id": "mitsubishi-corporation",
     "name": "Mitsubishi Corporation",
     "type": "listed-company",
@@ -6654,6 +6679,14 @@
     "type": "private-company",
     "parentId": null,
     "country": "GB"
+  },
+  {
+    "id": "motoplastic-sa",
+    "name": "Motoplastic, S.A.",
+    "type": "private-company",
+    "parentId": null,
+    "country": "Spain",
+    "note": "Granollers company behind the Puig motorcycle-accessories brand (its legal notice names Motoplastic S.A. as owner of puighitechparts.es); described on the Honda HRC Castrol sponsors page as a family business since 1964, founded by brothers Josep and Jaume Puig (claim puig-family)."
   },
   {
     "id": "motorex-bucher-group-ag",
@@ -7873,12 +7906,20 @@
     "note": "Investment vehicle of Li Shufu; largest Polestar shareholder and 27.9% of voting power (Polestar 20-F 2025)."
   },
   {
+    "id": "pt-astra-honda-motor",
+    "name": "PT Astra Honda Motor",
+    "type": "private-company",
+    "parentId": null,
+    "country": "Indonesia",
+    "note": "Jakarta motorcycle maker; per the Honda HRC Castrol sponsors page it is a 50% : 50% joint venture of PT Astra International Tbk and Honda Motor Co., Ltd. (claim astra-honda-motor-jv)."
+  },
+  {
     "id": "pt-astra-international",
     "name": "PT Astra International Tbk",
     "type": "listed-company",
     "parentId": "jardine-cycle-carriage",
     "country": "Indonesia",
-    "note": "Diversified Indonesian group listed on the Indonesia Stock Exchange; Jardine Cycle & Carriage's Annual Report 2023 lists it as 'Astra (50.1%)'."
+    "note": "Diversified Indonesian group listed on the Indonesia Stock Exchange; Jardine Cycle & Carriage's Annual Report 2023 lists it as 'Astra (50.1%)'. 50% parent of PT Astra Honda Motor (claim astra-honda-motor-jv); its own large shareholders are not documented here."
   },
   {
     "id": "pt-astra-otoparts",
@@ -7910,6 +7951,14 @@
     "type": "listed-company",
     "parentId": null,
     "country": "United States"
+  },
+  {
+    "id": "pwr-holdings",
+    "name": "PWR Holdings Limited",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "Australia",
+    "note": "Gold Coast cooling-systems group trading as PWR Advanced Cooling Technology; its history page says PWR listed on the Australian Securities Exchange (code PWH) in November 2015 (claim pwr-shareholders)."
   },
   {
     "id": "qatar-holding-llc",
@@ -9060,6 +9109,14 @@
     "note": "Shenyang department-store retailer; per Tencent News (2026-03-17), 盛京百货 is the renamed former Shenyang No. 2 Department Store ('沈阳第二百货商店'), a Shenyang store with a 70-plus-year history. The department-store group's party secretary and chairman Jiang Yanbo described the Liaoning Tieren deal as Shengjing Assets Group implementing the city government's guidance (club's official signing report, Dongqiudi/Tencent News, 2026-01-11). Front-of-shirt sponsor of Liaoning Tieren for the 2026 CSL season."
   },
   {
+    "id": "shindengen-electric",
+    "name": "Shindengen Electric Manufacturing Co., Ltd.",
+    "type": "unknown",
+    "parentId": null,
+    "country": "Japan",
+    "note": "Tokyo power-electronics maker named on the Honda HRC Castrol sponsors page. Its English IR stock pages load shareholder tables by script, so no quotable shareholder statement was captured when checked on 2026-10-03."
+  },
+  {
     "id": "ship-healthcare-holdings",
     "name": "Ship Healthcare Holdings, Inc.",
     "type": "listed-company",
@@ -9243,6 +9300,14 @@
     "parentId": "flutter-entertainment",
     "country": "IT",
     "via": "subsidiary of Flutter Entertainment since April 2025"
+  },
+  {
+    "id": "snap-on-incorporated",
+    "name": "Snap-on Incorporated",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "United States",
+    "note": "Kenosha, Wisconsin tool maker behind the Snap-on brand (the Honda HRC Castrol sponsors page names Snap-on Incorporated); NYSE-listed; its 2026 proxy statement names Vanguard (12.4%) and BlackRock (8.0%) as the only >5% beneficial owners (claim snap-on-inc-shareholders)."
   },
   {
     "id": "snita-holding-bv",
@@ -10419,6 +10484,14 @@
     "type": "private-company",
     "parentId": null,
     "country": "US"
+  },
+  {
+    "id": "uchino-engineering",
+    "name": "Uchino Engineering Corporation",
+    "type": "unknown",
+    "parentId": null,
+    "country": "Japan",
+    "note": "Japanese precision race-gear and prototype-parts metalwork firm whose own site (uchino-ss.co.jp, linked from the Honda HRC Castrol sponsors page) names Uchino Engineering Corporation; no ownership disclosure found when checked on 2026-10-03."
   },
   {
     "id": "ucla-health-owner",

@@ -17572,12 +17572,255 @@
         "source": {
           "name": "MotoGP.com - Honda HRC Castrol reveal 2026 colours",
           "date": "2026-02-02",
-          "url": "https://www.motogp.com/en/news/2026/02/02/honda-hrc-castrol-reveal-2026-colours/827209"
+          "url": "https://www.motogp.com/en/news/2026/02/02/honda-hrc-castrol-reveal-2026-colours/827209",
+          "quote": "The design is bolstered once more by the presence of the striking appearance of title partner Castrol.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "astra-honda-motor",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "Since it was built in 1971, PT Astra Honda Motor (AHM) has become the biggest motorcycle industry in Indonesia.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "akrapovic",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "Akrapovič is a manufacturer of premium exhaust systems for motorcycles and performance cars.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "gs-yuasa",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "GS Yuasa was formed in 2004 through the merger of two companies",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "ibm",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "IBM Japan is the Japanese subsidiary of IBM, a global technology company operating in more than 175 countries.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "iveco",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "IVECO is one of the main players in the global transport sector",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "michelin",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "Motorsport has been an integral part of Michelin’s DNA ever since the company was founded.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "mitsuba",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "Through our sponsorship activities, we share dreams and excitement with our stakeholders",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "mizuno",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "Since its foundation in 1906, Mizuno Corporation has developed products and services",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "ngk",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "NGK SPARK PLUG CO., LTD., headquartered in Nagoya, Japan, is a　comprehensive ceramics processing manufacturer.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "puig",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "A family business since 1964 from Barcelona, designing, producing, and distributing high quality accessories",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "pwr",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "PWR Advanced Cooling Technology is a world leader in innovative design and manufacture of bespoke cooling solutions",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "rcb",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "Established in 1995, RCB (Racing Boy) is well known for its devoted efforts in developing aftermarket parts",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "rk",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "RK JAPAN supply Honda Racing Corporation with the chains fitted to the RC213V FACTORY machine",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "shindengen",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "Shindengen Electric Manufacturing Company’s business has centered on power electronics",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "snap-on",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "Snap-on Incorporated is a leading global innovator, manufacturer and marketer of tools",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "uchino",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "At Uchino Engineering Corporation, our principle task is metalwork manufacturing of precision race gears",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "stanley-electric",
+        "placement": "partner",
+        "source": {
+          "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing)",
+          "date": "2026",
+          "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+          "quote": "Stanley Electric's main business is the manufacturing and sale of automotive equipment, electronic components, and applied electronic products.",
+          "checked": {
+            "on": "2026-12-04",
+            "by": "BigBossRabbit"
+          }
         }
       }
     ],
     "sponsorsComplete": false,
-    "summary": null,
+    "summary": "Castrol (a BP lubricants brand) is title partner for 2026. The team's official sponsors page lists 17 further named team sponsors (above), plus logo-only 'Suppliers' and 'Hospitality Partners' groups that carry no text names; those are not included, so the list is not marked complete.",
     "change": null
   },
   {

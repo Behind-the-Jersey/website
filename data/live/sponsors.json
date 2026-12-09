@@ -2357,6 +2357,23 @@
     "note": "Rating note: front-of-shirt sponsor of Fenerbahçe Tarfin in the EuroLeague and Türkiye Ligi from September 2026. Listed, with Feridun Geçgel holding 62.68% of the votes (astor-enerji-ownership). On 28 September 2026 Astor said the Capital Markets Board's precautionary and freezing measures on the company had been lifted (Paratic, KAP notice 1668403): a financial matter, not a human-rights finding. ON HOLD: proposed 'none', waiting on a maintainer's review."
   },
   {
+    "id": "astra-honda-motor",
+    "name": "Astra Honda Motor",
+    "ownerId": "pt-astra-honda-motor",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [
+      "astra-honda-motor-jv"
+    ],
+    "aliases": [
+      "AHM",
+      "PT Astra Honda Motor"
+    ],
+    "note": "Team Sponsor of Honda HRC Castrol for the 2026 MotoGP season, named with description and a website link under 'Team Sponsors' on the team's official sponsors page (motogp.honda.racing), checked 2026-10-03. PT Astra Honda Motor is a 50/50 joint venture of PT Astra International Tbk (Jakarta-listed) and Honda Motor Co., Ltd. (astra-honda-motor-jv). Left unrated: Honda's holders are documented (honda-motor-co-ltd-record) but PT Astra International's own large shareholders are not documented with a checked source here."
+  },
+  {
     "id": "astroturf",
     "name": "ASTRO Turf",
     "ownerId": null,
@@ -11026,6 +11043,24 @@
     "note": "Barcelos IT and electronics group (megaonline.pt, megabarcelos.com, MTI Consulting, Megaxpert). Its site names the legal entity as Informática e Tecnologia Unip. Lda (NIF 514360194) and Racius confirms the single-member company form (constituted 24 March 2017), but no source checked names the sole owner, so no ownership claim and no rating yet."
   },
   {
+    "id": "gs-yuasa",
+    "name": "GS Yuasa",
+    "ownerId": "gs-yuasa-corporation",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Made by GS Yuasa Corporation, listed on the Tokyo Stock Exchange prime market. Nothing found.",
+    "claimIds": [
+      "gs-yuasa-ownership",
+      "gs-yuasa-shareholders"
+    ],
+    "aliases": [
+      "Yuasa",
+      "GS YUASA"
+    ],
+    "note": "Team Sponsor of Honda HRC Castrol for the 2026 MotoGP season, named with description and a website link under 'Team Sponsors' on the team's official sponsors page (motogp.honda.racing), checked 2026-10-03. (The page's Yuasa entries link to gs-yuasa.com.) Rating note (2026-10-03): GS Yuasa Corporation is Tokyo-listed (gs-yuasa-ownership); its principal holders are Japanese trust/custody banks, Honda (4.89%), Meiji Yasuda Life and Toyota (gs-yuasa-shareholders). No state or state-fund shareholder; no human-rights finding against the company found."
+  },
+  {
     "id": "gsa-sport",
     "name": "GSA Sport",
     "ownerId": "gepaworld-group",
@@ -16520,6 +16555,22 @@
     "note": "Official ball supplier of the Emirates FA Cup and Adobe Women's FA Cup (goal.com, Jan 2025); 'Official Ball Partner of The FA' (Yahoo/FA, Aug 2026). Mitre is owned by Pentland Brands per pentlandgroup.com/about-us."
   },
   {
+    "id": "mitsuba",
+    "name": "Mitsuba",
+    "ownerId": "mitsuba-corporation",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Made by Mitsuba Corporation, a listed Japanese electrical-components maker. Nothing found.",
+    "claimIds": [
+      "mitsuba-shareholders"
+    ],
+    "aliases": [
+      "MITSUBA"
+    ],
+    "note": "Team Sponsor of Honda HRC Castrol for the 2026 MotoGP season, named with description and a website link under 'Team Sponsors' on the team's official sponsors page (motogp.honda.racing), checked 2026-10-03. Rating note (2026-10-03): Mitsuba's major holders (31 March 2026) are Japanese trust and regional banks plus Honda Motor (3.62%); no state or state fund appears (mitsuba-shareholders). No human-rights finding against Mitsuba found."
+  },
+  {
     "id": "mitsubishi-electric",
     "name": "Mitsubishi Electric",
     "ownerId": "mitsubishi-electric-corp",
@@ -19881,6 +19932,23 @@
     "note": "Rating note for maintainer: US investing platform (team partner page: 'Official US Investing Platform'); ownership not stated on the partner page and not traced this run."
   },
   {
+    "id": "puig",
+    "name": "Puig",
+    "ownerId": "motoplastic-sa",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Puig is the brand of Motoplastic S.A. of Granollers, a family business founded in 1964 by brothers Josep and Jaume Puig. Nothing found.",
+    "claimIds": [
+      "puig-family"
+    ],
+    "aliases": [
+      "Motoplastic",
+      "Puig Hi-Tech Parts"
+    ],
+    "note": "Team Sponsor of Honda HRC Castrol for the 2026 MotoGP season, named with description and a website link under 'Team Sponsors' on the team's official sponsors page (motogp.honda.racing), checked 2026-10-03. Rating note (2026-10-03): family business of the Puig family, legal entity Motoplastic S.A. (puig-family). No human-rights finding against the company found."
+  },
+  {
     "id": "puleva",
     "name": "Puleva",
     "ownerId": "lactalis",
@@ -19970,6 +20038,23 @@
     ],
     "aliases": [],
     "note": "Rating note: nestle.com blocks direct scraping (403); the Annual Review PDF was opened via extractor. Purina is a subsidiary brand of Nestle S.A."
+  },
+  {
+    "id": "pwr",
+    "name": "PWR",
+    "ownerId": "pwr-holdings",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "PWR is PWR Holdings Limited, listed on the Australian Securities Exchange (ASX: PWH). Nothing found.",
+    "claimIds": [
+      "pwr-shareholders"
+    ],
+    "aliases": [
+      "PWR Advanced Cooling Technology",
+      "PWR Holdings"
+    ],
+    "note": "Team Sponsor of Honda HRC Castrol for the 2026 MotoGP season, named with description and a website link under 'Team Sponsors' on the team's official sponsors page (motogp.honda.racing), checked 2026-10-03. Rating note (2026-10-03): ASX-listed (PWH) since November 2015; its 20-largest-holders table (31 July 2026) is nominees/custodians plus Weel-family entities (pwr-shareholders). No state or state-fund shareholder; no human-rights finding against PWR found."
   },
   {
     "id": "pyypl",
@@ -22505,6 +22590,20 @@
     "note": "UCI World Cycling Partner."
   },
   {
+    "id": "shindengen",
+    "name": "Shindengen",
+    "ownerId": "shindengen-electric",
+    "ownership": null,
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [],
+    "aliases": [
+      "Shindengen Electric"
+    ],
+    "note": "Team Sponsor of Honda HRC Castrol for the 2026 MotoGP season, named with description and a website link under 'Team Sponsors' on the team's official sponsors page (motogp.honda.racing), checked 2026-10-03. Left unrated: the company is Shindengen Electric Manufacturing Co., Ltd. of Tokyo, but its English-language IR pages load the shareholder tables by script, so no quotable shareholder statement could be captured (checked 2026-10-03)."
+  },
+  {
     "id": "ship-healthcare",
     "name": "SHIP Healthcare",
     "ownerId": "ship-healthcare-holdings",
@@ -22972,6 +23071,22 @@
       "Snai Fun"
     ],
     "note": "App created by Snai (Snaitech S.p.A., a Flutter Entertainment subsidiary since April 2025). Atalanta's Second Shirt Sponsor from December 2025 through 2027-28."
+  },
+  {
+    "id": "snap-on",
+    "name": "Snap-on",
+    "ownerId": "snap-on-incorporated",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Snap-on is the brand of Snap-on Incorporated, NYSE-listed; only >5% holders are Vanguard and BlackRock. Nothing found.",
+    "claimIds": [
+      "snap-on-inc-shareholders"
+    ],
+    "aliases": [
+      "Snap-on Incorporated"
+    ],
+    "note": "Team Sponsor of Honda HRC Castrol for the 2026 MotoGP season, named with description and a website link under 'Team Sponsors' on the team's official sponsors page (motogp.honda.racing), checked 2026-10-03. (The entry links to snapon.co.uk, the UK arm.) Rating note (2026-10-03): Snap-on's 2026 proxy lists Vanguard (12.4%) and BlackRock (8.0%) as the only >5% beneficial owners (snap-on-inc-shareholders). No state or state-fund shareholder; no human-rights finding against Snap-on found."
   },
   {
     "id": "snapdragon",
@@ -23704,6 +23819,20 @@
       "DeWalt"
     ],
     "note": "Official Tools and Storage Partner; DEWALT branding on rear wing endplates and racesuits (2021-07-15)."
+  },
+  {
+    "id": "stanley-electric",
+    "name": "Stanley Electric",
+    "ownerId": null,
+    "ownership": null,
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [],
+    "aliases": [
+      "Stanley Electric Co., Ltd."
+    ],
+    "note": "Team Sponsor of Honda HRC Castrol for the 2026 MotoGP season, named with description and a website link under 'Team Sponsors' on the team's official sponsors page (motogp.honda.racing), checked 2026-12-04. The entry links to stanley-electric.com/jp (automotive lighting and electronic equipment). Left unrated: no ownership disclosure sourced."
   },
   {
     "id": "starbucks",
@@ -25655,6 +25784,20 @@
     ],
     "aliases": [],
     "note": "Rating note: Judgement call: the University of Colorado link is public-sector-adjacent but UCHealth is a separate 501(c)(3), so 'none'. UCHealth in Colorado also works with Select Health."
+  },
+  {
+    "id": "uchino",
+    "name": "Uchino",
+    "ownerId": "uchino-engineering",
+    "ownership": null,
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [],
+    "aliases": [
+      "Uchino Engineering"
+    ],
+    "note": "Team Sponsor of Honda HRC Castrol for the 2026 MotoGP season, named with description and a website link under 'Team Sponsors' on the team's official sponsors page (motogp.honda.racing), checked 2026-10-03. The entry links to uchino-ss.co.jp (Uchino Engineering Corporation, precision race gears). Left unrated: no ownership disclosure found for this private Japanese firm (checked 2026-10-03)."
   },
   {
     "id": "ucla-health",

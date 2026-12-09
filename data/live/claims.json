@@ -2984,6 +2984,28 @@
     "reviewed": false
   },
   {
+    "id": "astra-honda-motor-jv",
+    "kind": "ownership",
+    "ownerIds": [
+      "pt-astra-honda-motor",
+      "pt-astra-international",
+      "honda-motor-co-ltd"
+    ],
+    "text": "PT Astra Honda Motor (AHM) is a 50% : 50% joint venture of the Jakarta-listed conglomerate PT Astra International Tbk and Honda Motor Co., Ltd., as stated in its entry on the Honda HRC Castrol team's sponsors page.",
+    "short": "Astra Honda Motor is a 50/50 joint venture of Astra International and Honda Motor.",
+    "source": {
+      "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing) - Astra Honda Motor entry",
+      "date": "2026",
+      "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+      "quote": "As a joint venture company of PT Astra International Tbk and Honda Motor Co., Ltd. with the share composition of 50% : 50%",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "reviewed": false
+  },
+  {
     "id": "astra-international-jardine-50",
     "kind": "ownership",
     "ownerIds": [
@@ -11665,6 +11687,27 @@
     "reviewed": false
   },
   {
+    "id": "exor-giovanni-agnelli",
+    "kind": "ownership",
+    "ownerIds": [
+      "exor-nv",
+      "giovanni-agnelli-bv"
+    ],
+    "text": "Exor N.V., the Amsterdam-listed investment company that holds Iveco Group's largest block, reports Giovanni Agnelli B.V. as its largest shareholder with 54.94% of economic rights and 83.97% of voting rights as at 31 December 2025; Exor describes Giovanni Agnelli B.V. as a Dutch private company whose shares are held by descendants of Giovanni Agnelli, founder of Fiat.",
+    "short": "Exor is controlled by Giovanni Agnelli B.V., the Agnelli family's private holding.",
+    "source": {
+      "name": "Exor N.V. - Ownership structure (shareholders' corner)",
+      "date": "2025-12-31",
+      "url": "https://www.exor.com/pages/investors-media/shareholders-corner/ownership-structure",
+      "quote": "At 31 December 2025, Giovanni Agnelli B.V. was the largest shareholder of the company, holding 114,163,063 ordinary shares and 114,161,912 special voting shares A, representing 54.94% of the economic rights",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "reviewed": false
+  },
+  {
     "id": "exor-iveco-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -14696,6 +14739,46 @@
     "reviewed": false
   },
   {
+    "id": "gs-yuasa-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "gs-yuasa-corporation"
+    ],
+    "text": "The GS Yuasa brand on the Honda HRC Castrol bike is that of GS Yuasa Corporation of Kyoto (its sponsors-page entry links to gs-yuasa.com); GS Yuasa Corporation's own corporate profile states it is listed on the Prime Market of the Tokyo Stock Exchange.",
+    "short": "GS Yuasa is GS Yuasa Corporation of Kyoto, listed on the Tokyo Stock Exchange prime market.",
+    "source": {
+      "name": "GS Yuasa Corporation - Corporate Profile",
+      "date": "2026",
+      "url": "https://www.gs-yuasa.com/en/company/profile.php",
+      "quote": "Prime Market of the Tokyo Stock Exchange",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "gs-yuasa-shareholders",
+    "kind": "ownership",
+    "ownerIds": [
+      "gs-yuasa-corporation"
+    ],
+    "text": "GS Yuasa Corporation's principal shareholders per its IR stock-data page (read 2026-12-09; the page's table has rotated since the October check and is now headed \"As September 30, 2026\") are trust and custody banks - The Master Trust Bank of Japan (14.24%) and Custody Bank of Japan (10.50%) - with Honda Motor at 4.89%, Meiji Yasuda Life at 2.79% and Toyota Motor at 2.23%; Government of Norway (1.82%) appears among institutional holders; no state or state fund with control appears among them.",
+    "short": "GS Yuasa's largest holders are Japanese trust banks (14.24%/10.50%); Honda holds 4.89% and Toyota 2.23%.",
+    "source": {
+      "name": "GS Yuasa - Investor Relations, Stock Data (principal shareholders as at 30 September 2026)",
+      "date": "2026-09-30",
+      "url": "https://ir.gs-yuasa.com/en/ir/stockinfo/stock_data.html",
+      "quote": "The Master Trust Bank of Japan, Ltd. （Trust Account） 14,298,900 14.24",
+      "checked": {
+        "on": "2026-12-09",
+        "by": "btj-pipeline (Hermes, model glm-5.3-flash-uncensored-fp8)"
+      }
+    },
+    "reviewed": false
+  },
+  {
     "id": "gsa-sport-gepaworld-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -17408,6 +17491,28 @@
         }
       }
     ],
+    "reviewed": false
+  },
+  {
+    "id": "iveco-group-shareholders",
+    "kind": "ownership",
+    "ownerIds": [
+      "iveco-group-nv",
+      "exor-nv",
+      "giovanni-agnelli-bv"
+    ],
+    "text": "Iveco is the truck brand of Iveco Group N.V., incorporated in the Netherlands and listed on Euronext Milan. Its 2025 Annual Report's table of holders of 3% or more as at 31 December 2025 shows Giovanni Agnelli B.V. - held via Exor N.V. - with 42.49% of voting rights, Burlington Loan Management DAC with 5.02%, and Syquant Capital, BlackRock and Citigroup with about 3% each; no state or state fund appears. Iveco and Tata Motors announced on 30 July 2025 a tender offer for Iveco Group, not yet completed when checked in October 2026.",
+    "short": "Iveco Group is Euronext-listed; Giovanni Agnelli B.V. (via Exor) holds 42.49% of voting rights.",
+    "source": {
+      "name": "Iveco Group N.V. 2025 Annual Report - Major Shareholders (page 258)",
+      "date": "2026-03-04",
+      "url": "https://www.ivecogroup.com/-/media/investors/shareholder_meetings/docs/agm_2026/IVG_Annual_Report_2025.pdf?rev=63076637c5794591ae91d44f46efbd36",
+      "quote": "Giovanni Agnelli B.V. (3) 73,385,580 73,385,580.00 42.49 % 42.49 %",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
     "reviewed": false
   },
   {
@@ -21870,6 +21975,26 @@
         "note": "Same article: \"Hazar Büyüka’nın sahibi olduğu misli.com’u satın alırsa bahis oynatma yetkisine sahip olacak\"."
       }
     ],
+    "reviewed": false
+  },
+  {
+    "id": "mitsuba-shareholders",
+    "kind": "ownership",
+    "ownerIds": [
+      "mitsuba-corporation"
+    ],
+    "text": "Mitsuba Corporation, the electrical-components sponsor named on Honda HRC Castrol's sponsors page, publishes its major shareholders as at 31 March 2026: The Master Trust Bank of Japan (7.49%), The Bank of Yokohama (4.78%), a suppliers' shareholding association (4.41%), Honda Motor (3.62%) and others; no state or state fund appears among them.",
+    "short": "Mitsuba's major holders are Japanese trust banks, regional banks and Honda (3.62%); no state.",
+    "source": {
+      "name": "MITSUBA Corporation - Investor Relations, Shareholder Data (as at 31 March 2026)",
+      "date": "2026-03-31",
+      "url": "https://www.mitsuba.co.jp/en/ir/sto_bon/share.html",
+      "quote": "The Master Trust Bank of Japan, Ltd. 3,441 7.49",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
     "reviewed": false
   },
   {
@@ -26382,6 +26507,48 @@
     "reviewed": false
   },
   {
+    "id": "puig-family",
+    "kind": "ownership",
+    "ownerIds": [
+      "motoplastic-sa"
+    ],
+    "text": "The Puig motorcycle-accessories brand on Honda HRC Castrol's sponsors page is described there as a family business since 1964 from Barcelona; Puig's own history page says brothers Josep and Jaume Puig founded the company in Granollers, Spain, and its legal notice names Motoplastic S.A. of Granollers as the company behind the Puig site.",
+    "short": "Puig is a family business of the Puig family (Motoplastic S.A., Granollers), founded in 1964.",
+    "source": {
+      "name": "Honda HRC Castrol - official team site, Sponsors page (motogp.honda.racing) - Puig entry",
+      "date": "2026",
+      "url": "https://motogp.honda.racing/page/sponsors-b59460dc",
+      "quote": "A family business since 1964 from Barcelona",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "reviewed": false,
+    "additionalSources": [
+      {
+        "name": "Puig - Our History (company foundation)",
+        "date": "2026",
+        "url": "https://puighitechparts.es/en/motoplastic-puig/nuestra-historia",
+        "quote": "the brothers Josep and Jaume Puig founded the company",
+        "checked": {
+          "on": "2026-10-03",
+          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+        }
+      },
+      {
+        "name": "Puig Hi-Tech Parts - Legal advice / aviso-legal (site ownership: Motoplastic S.A., Granollers)",
+        "date": "2026",
+        "url": "https://puighitechparts.es/en/aviso-legal-eu",
+        "quote": "is owned by Motoplastic S.A, with CIF A58282492 and registered office at Passeig de la Ribera, 29, C.P 08403, Granollers",
+        "checked": {
+          "on": "2026-12-09",
+          "by": "btj-pipeline (Hermes, model glm-5.3-flash-uncensored-fp8)"
+        }
+      }
+    ]
+  },
+  {
     "id": "pulsee-axpo-italia-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -26435,6 +26602,38 @@
       }
     },
     "reviewed": false
+  },
+  {
+    "id": "pwr-shareholders",
+    "kind": "ownership",
+    "ownerIds": [
+      "pwr-holdings"
+    ],
+    "text": "PWR Advanced Cooling Technology is the trading name of PWR Holdings Limited, founded as Paul Weel Radiators by Kees Weel and his son Paul Weel and listed on the Australian Securities Exchange (code PWH) since November 2015. Its FY2026 annual report's twenty-largest-holders table (31 July 2026) is led by nominee and custodian companies, with Weel-family entities Wagon Weel Co Pty Ltd (9.94%) and KPW Property Holdings Pty Ltd (6.71%); no state or state fund appears.",
+    "short": "PWR is ASX-listed; its register is led by nominees plus Weel-family entities; no state.",
+    "source": {
+      "name": "PWR Holdings Limited Annual Report 2026 - Shareholder Information (page 140: twenty largest shareholders at 31 July 2026)",
+      "date": "2026-07-31",
+      "url": "https://onlinereports.irmau.com/2026/PWH/142/",
+      "quote": "WAGON WEEL CO PTY LTD <WAGON WEEL A/C> 10,000,000 9.94",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "reviewed": false,
+    "additionalSources": [
+      {
+        "name": "PWR Advanced Cooling Technology - Our History",
+        "date": "2026",
+        "url": "https://www.pwr.com.au/our-history/",
+        "quote": "In November 2015 PWR listed on the Australian Stock Exchange (ASX) under the code PWH",
+        "checked": {
+          "on": "2026-10-03",
+          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+        }
+      }
+    ]
   },
   {
     "id": "qatar-holding-qia-ownership",
@@ -30845,6 +31044,26 @@
       "checked": {
         "on": "2026-09-27",
         "by": "Schnitzel"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "snap-on-inc-shareholders",
+    "kind": "ownership",
+    "ownerIds": [
+      "snap-on-incorporated"
+    ],
+    "text": "The Snap-on sponsor entry on Honda HRC Castrol's sponsors page names Snap-on Incorporated, the NYSE-listed tool maker of Kenosha, Wisconsin, as the company behind the brand. Snap-on's 2026 proxy statement lists only two beneficial owners of more than 5% of its common stock: The Vanguard Group (12.4%) and BlackRock, Inc. (8.0%).",
+    "short": "Snap-on is Snap-on Incorporated, NYSE-listed; the only >5% holders are Vanguard (12.4%) and BlackRock (8.0%).",
+    "source": {
+      "name": "Snap-on Incorporated 2026 Proxy Statement (DEF 14A) - Security Ownership of Certain Beneficial Owners and Management",
+      "date": "2026-03-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/91440/000009144026000101/sna-20260311.htm",
+      "quote": "The Vanguard Group, Inc. (2) 6,430,977 12.4%",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
       }
     },
     "reviewed": false
