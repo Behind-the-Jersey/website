@@ -1834,6 +1834,27 @@
     "reviewed": false
   },
   {
+    "id": "altrad-mohed-altrad-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "altrad-group"
+    ],
+    "text": "The Altrad group is owned and chaired by Mohed Altrad, its founder: French press describes the company as 'le groupe Altrad, dont le propriétaire et président Mohed Altrad'.",
+    "short": "Altrad is owned by its founder-president Mohed Altrad",
+    "source": {
+      "name": "Rugbyrama: Top 14. Montpellier. Le groupe Altrad soupçonné de fraude fiscale : 350 à 400 millions d’euros de préjudice",
+      "date": "2026-06-23",
+      "url": "https://www.rugbyrama.fr/2026/06/23/top-14-montpellier-le-groupe-altrad-soupconne-de-fraude-fiscale-350-a-400-millions-deuros-de-prejudice-13433035.php",
+      "quote": "une enquête préliminaire pour fraude fiscale visait le groupe Altrad, dont le propriétaire et président Mohed Altrad est à la tête du Montpellier Hérault Rugby",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      },
+      "note": "English: 'the Altrad group, whose owner and president Mohed Altrad heads Montpellier Hérault Rugby'. Altrad's own governance page presents 'Mohed Altrad, Founder and President' and says he 'purchased Mefran ... This was the beginning of the Altrad group' (altrad.com/en/governance.html)."
+    },
+    "reviewed": false
+  },
+  {
     "id": "alula-rcu-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -2195,6 +2216,40 @@
         "by": "btj-researcher (OpenCode, model kimi-k3, run by @Schnitzel)"
       }
     },
+    "reviewed": false
+  },
+  {
+    "id": "ans-romanian-government-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "government-of-romania"
+    ],
+    "text": "The National Agency for Sport (Agenția Națională pentru Sport) is a Romanian public institution set up by government emergency ordinance in 2023, taking over the former Ministry of Sport.",
+    "short": "Romanian state sports agency",
+    "source": {
+      "name": "Libertatea: Funcționarea și atribuțiile Agenţiei Naţionale pentru Sport, condusă de Elisabeta Lipă, aprobată de Guvern",
+      "date": "2023-07-07",
+      "url": "https://www.libertatea.ro/stiri/functionarea-agentiei-nationale-pentru-sport-condusa-de-elisabeta-lipa-aprobata-guvern-4599210",
+      "quote": "Agenția Națională pentru Sport a înlocuit Ministerul Tineretului și Sportului și a fost înființată prin OUG adoptată în ședința de Guvern din 15 iunie",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Translation: 'The National Agency for Sport replaced the Ministry of Youth and Sport and was established by emergency ordinance adopted in the government meeting of 15 June.'"
+    },
+    "additionalSources": [
+      {
+        "name": "Sindicatul Național Sport și Tineret: Ordonanţă de urgenţă – reorganizare (text of the draft emergency ordinance)",
+        "date": "2023-06-15",
+        "url": "https://snst.ro/ordonanta-de-urgenta-reorganizare/",
+        "quote": "Se înființează Agenția Națională pentru Sport, instituție publică, cu personalitate juridică, în subordinea Guvernului și coordonarea prim-ministrului",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        },
+        "note": "Translation: 'The National Agency for Sport is established, a public institution with legal personality, under the Government and the coordination of the prime minister.' The provisions of the emergency ordinance establishing ANS, published by the sports trade union on 15 June 2023 (the day the government adopted it, as reported by Libertatea); the union's page presents the text as a draft ('proiect')."
+      }
+    ],
     "reviewed": false
   },
   {
@@ -5321,7 +5376,20 @@
         "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
       }
     },
-    "reviewed": false
+    "reviewed": false,
+    "additionalSources": [
+      {
+        "name": "Bloom Energy Corp 2026 Proxy Statement (DEF 14A, SEC EDGAR), five-percent holders table as of February 27, 2026 (via Wayback capture - sec.gov rejects the checker UA)",
+        "date": "2026-04-08",
+        "url": "http://web.archive.org/web/20260914064039/https://www.sec.gov/Archives/edgar/data/1664703/000162828026024237/be-20260408.htm",
+        "note": "Original: https://www.sec.gov/Archives/edgar/data/1664703/000162828026024237/be-20260408.htm. Footnote markers kept in the verbatim quote: (2) AFI 13G/A of 2025-10-07, (3) BlackRock 13G/A of 2026-01-21. The same table names The Vanguard Group at 19,528,801 shares, 6.9% (13G/A of 2024-02-13). No state or state-fund holder appears in the table.",
+        "quote": "Ameriprise Financial, Inc. 2 145 Ameriprise Financial Center, Minneapolis, MN 55474 30,147,240 10.7 % BlackRock, Inc. 3 50 Hudson Yards, New York, NY 10001 22,345,779 7.9 %",
+        "checked": {
+          "on": "2026-10-06",
+          "by": "BigBossRabbit"
+        }
+      }
+    ]
   },
   {
     "id": "blot-family-ownership",
@@ -10447,6 +10515,26 @@
       "checked": {
         "on": "2026-09-28",
         "by": "Schnitzel"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "ebury-santander-majority",
+    "kind": "ownership",
+    "ownerIds": [
+      "banco-santander-sa"
+    ],
+    "text": "Banco Santander, S.A. is Ebury's majority shareholder with a 55% stake, and remains so after the April 2026 funding rounds led by Centerbridge.",
+    "short": "Banco Santander keeps a 55% majority stake in Ebury.",
+    "source": {
+      "name": "Ebury: Ebury, Santander's international payments fintech, secures c.£550 million to accelerate growth and global expansion (press release)",
+      "date": "2026-04-30",
+      "url": "https://ebury.com/company/press-releases/ebury-santanders-international-payments-fintech-secures-c-ps550-million-to-accelerate-growth-and-global-expansion",
+      "quote": "Santander invest £50 million and remain Ebury's majority shareholder with a 55% stake",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
       }
     },
     "reviewed": false
@@ -18307,6 +18395,28 @@
     "reviewed": false
   },
   {
+    "id": "kaufland-schwarz-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "kaufland",
+      "schwarz-group"
+    ],
+    "text": "Kaufland is one of the two retail companies of the Schwarz Group, alongside Lidl.",
+    "short": "Kaufland is a Schwarz Group retail company",
+    "source": {
+      "name": "Schwarz Group: Who We Are (gruppe.schwarz)",
+      "date": "2026-10-04",
+      "url": "https://gruppe.schwarz/en/who-we-are",
+      "quote": "Lidl and Kaufland form the pillars of the food retail market and are an integral part of their customers’ daily lives in 33 countries.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Undated corporate page of the Schwarz Group describing its companies ('The companies of Schwarz Group are all perfectly in sync'); Kaufland is listed under its 'Business Areas' next to Lidl, Schwarz Produktion, PreZero and Schwarz Digits. Date is the day the page was opened."
+    },
+    "reviewed": false
+  },
+  {
     "id": "kddi-corporation-shareholders",
     "kind": "ownership",
     "ownerIds": [
@@ -18736,6 +18846,27 @@
       "quote": "Kontoor Brands, Inc. (NYSE: KTB) today announced that it has completed the previously announced acquisition of Helly Hansen, the global outdoor and workwear brand.",
       "checked": {
         "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "kpmg-network-structure",
+    "kind": "ownership",
+    "ownerIds": [
+      "kpmg-international-limited"
+    ],
+    "text": "The KPMG sponsorship of Spain's national rugby teams is by KPMG, S.A., a Spanish public limited company and member firm of the global KPMG organization of independent member firms affiliated with KPMG International Limited, an English private company limited by guarantee.",
+    "short": "KPMG España (KPMG, S.A.) is a member firm affiliated with KPMG International Limited, an English company limited by guarantee.",
+    "source": {
+      "name": "KPMG España: KPMG se une a la familia de la selección española de rugby (press release; legal statement in the page footer)",
+      "date": "2025-10-29",
+      "url": "https://kpmg.com/es/es/sala-prensa/notas-prensa/2025/10/kpmg-familia-del-rugby-espanol.html",
+      "note": "The statement runs in the legal footer of KPMG España's site, on this page and others: 'Spanish public limited company and member firm of the global KPMG organization of independent member firms affiliated with KPMG International Limited, an English private company limited by guarantee.'",
+      "quote": "sociedad anónima española y firma miembro de la organización global de KPMG de firmas miembro independientes afiliadas a KPMG International Limited, sociedad inglesa limitada por garantía",
+      "checked": {
+        "on": "2026-10-04",
         "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
       }
     },
@@ -22591,6 +22722,124 @@
     "reviewed": false
   },
   {
+    "id": "nedbank-group-listed",
+    "kind": "ownership",
+    "ownerIds": [
+      "nedbank-group"
+    ],
+    "text": "Nedbank Group's primary listing is on the Johannesburg Stock Exchange (JSE).",
+    "short": "Nedbank Group is listed on the JSE.",
+    "source": {
+      "name": "Nedbank Group, 2025 Integrated Report",
+      "date": "2026",
+      "url": "https://group.nedbank.co.za/content/dam/group/pdf/21_integrated-reports/2025/integrated-report/2025-integrated-report-nedbank.pdf",
+      "quote": "Our financial reporting boundary covers reporting on the primary activities and financial results of Nedbank Group, with its primary listing on the JSE",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Page 5 of the 2025 Integrated Report (year ended 31 December 2025)."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "nedbank-group-oldmutual-stake",
+    "kind": "ownership",
+    "ownerIds": [
+      "nedbank-group"
+    ],
+    "text": "Old Mutual's 52% stake in Nedbank was reduced to a 19.9% minority stake in the 2018 unbundling, held by Old Mutual Life Assurance Company South Africa Limited (OMLACSA).",
+    "short": "Old Mutual holds a 19.9% minority stake in Nedbank Group (as stated for the 2018 unbundling).",
+    "source": {
+      "name": "Old Mutual Limited, investor relations: Nedbank Unbundling",
+      "date": "2018-09-26",
+      "url": "https://www.oldmutual.com/investor-relations/old-mutual-plc/nedbank-unbundling",
+      "quote": "Old Mutual's 52% stake in the issued share capital of Nedbank has been reduced to a 19.9% minority stake, held by Old Mutual Life Assurance Company South Africa Limited (OMLACSA)",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Undated standing investor-relations page; the date is the announcement date given in the page's own text ('On 26 September 2018 Old Mutual announced the unbundling...'). The page also says 'Old Mutual is committed to being a significant minority shareholder in Nedbank with board nomination rights'. The stake is as stated for the 2018 unbundling; whether Old Mutual's holding in Nedbank Group is still 19.9% in 2026 was not separately sourced (a Businesstech article of 9 August 2025 repeats the 19.9% figure but sits behind a bot check, so it is not cited)."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "nedbank-group-pic-stake",
+    "kind": "ownership",
+    "ownerIds": [
+      "nedbank-group"
+    ],
+    "text": "Nedbank Group's largest shareholder at December 2025 was the Public Investment Corporation (SA) with a 14.9% holding. The Public Investment Corporation (PIC) is wholly owned by the South African government and manages the assets of the Government Employees Pension Fund (GEPF).",
+    "short": "South Africa's state-owned Public Investment Corporation held 14.9% of Nedbank Group at December 2025.",
+    "source": {
+      "name": "Nedbank Group, 2025 Integrated Report",
+      "date": "2026",
+      "url": "https://group.nedbank.co.za/content/dam/group/pdf/21_integrated-reports/2025/integrated-report/2025-integrated-report-nedbank.pdf",
+      "quote": "Public Investment Corporation (SA) 14.9 14.8",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-scout review (OpenCode, model kimi-k3-abliterated)"
+      },
+      "note": "Page 75 of the 2025 Integrated Report (year ended 31 December 2025), the 'Our top 10 shareholders / Shareholders/Managers Trend' table: the columns are % holding 2025 and % holding 2024, so the PIC holding was 14.9% at December 2025 and 14.8% at December 2024 (source: Vaco Ownership). Old Mutual does not appear in this top-10 table, which runs down to 2.2%."
+    },
+    "additionalSources": [
+      {
+        "name": "Government Employees Pension Fund: Who Manages Our Investments?",
+        "date": "2026",
+        "url": "https://www.gepf.co.za/who-manages-our-investments/",
+        "quote": "The PIC is wholly owned by the South African government and is the only asset manager that serves South Africa's public sector",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-scout review (OpenCode, model kimi-k3-abliterated)"
+        },
+        "note": "Standing, undated GEPF page (site footer © 2026; opened 2026-10-04). The page also says 'The Public Investment Corporation, or PIC, is the asset management company for the GEPF and invests funds onbehalf of the fund' (spacing as on the page) and 'The GEPF is the PIC's largest client'."
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "nedbank-sables-headline-sponsor",
+    "kind": "ownership",
+    "ownerIds": [
+      "nedbank-zimbabwe"
+    ],
+    "text": "Nedbank Zimbabwe is the headline sponsor of the Zimbabwe Sables, the country's national men's rugby team.",
+    "short": "Nedbank Zimbabwe is the Sables' headline sponsor.",
+    "source": {
+      "name": "GreatDykeNews24: Nedbank Strengthens Long-Term Support for National Sport After Successful Tour de Great Dyke",
+      "date": "2025-11-18",
+      "url": "https://greatdykenews24.co.zw/nedbank-strengthens-long-term-support-for-national-sport-after-successful-tour-de-great-dyke/",
+      "quote": "It is the headline sponsor of the national men's rugby team, the Sables, and has extended its support to the Junior Sables",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Nedbank Zimbabwe's own Instagram post of 26 June 2026 (https://www.instagram.com/p/DaDPdWegiO4/, opened 2026-10-04) calls the bank title sponsor of the Sables' Nations Cup 2026 campaign: 'As title sponsors we remain committed to powering their progress -on and off the field'. The caption is only readable in the page's og:title metadata, which a script's quote check cannot verify, so it is recorded here rather than as a claim source."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "nedbank-zimbabwe-group-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "nedbank-group"
+    ],
+    "text": "Nedbank Group's 2025 country-by-country reporting names Nedbank Zimbabwe Limited as its resident entity in Zimbabwe.",
+    "short": "Nedbank Zimbabwe Limited is Nedbank Group's resident entity in Zimbabwe.",
+    "source": {
+      "name": "Nedbank Group, 2025 Governance Report (Individual country analysis, tax report)",
+      "date": "2026",
+      "url": "https://group.nedbank.co.za/content/dam/group/pdf/21_integrated-reports/2025/governance-reporting/2025-governance-report.pdf",
+      "quote": "Name of resident entities Nedbank Zimbabwe Limited",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "From the 'Individual country analysis' panel for Zimbabwe in Nedbank Group's 2025 report suite (year ended 31 December 2025); the panel continues 'Nedbank Zimbabwe Limited offers a full range of commercial and consumer banking products and services'. The same group's 2025 Integrated Report (page 7, https://group.nedbank.co.za/content/dam/group/pdf/21_integrated-reports/2025/integrated-report/2025-integrated-report-nedbank.pdf, opened 2026-10-04) says: 'The group also currently operates in 5 countries in the Southern African Development Community (SADC) through subsidiaries and banks in Lesotho, Mozambique, Namibia, Eswatini and Zimbabwe'. The suite was distributed to shareholders in April 2026."
+    },
+    "reviewed": false
+  },
+  {
     "id": "neom-pif-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -24021,6 +24270,154 @@
         "on": "2026-09-27",
         "by": "Schnitzel"
       }
+    },
+    "reviewed": false
+  },
+  {
+    "id": "omv-adnoc-stake",
+    "kind": "ownership",
+    "ownerIds": [
+      "omv",
+      "adnoc"
+    ],
+    "text": "ADNOC (Abu Dhabi National Oil Company) owns 24.9% of the shares of OMV Aktiengesellschaft.",
+    "short": "ADNOC owns 24.9% of OMV",
+    "source": {
+      "name": "OMV: Shareholder structure (omv.com)",
+      "date": "2026-10-04",
+      "url": "https://www.omv.com/en/investors/omv-on-the-capital-markets/more-insights/shareholder-structure",
+      "quote": "24.9% Abu Dhabi National Oil Company (ADNOC) P.J.S.C.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Undated investor page listing OMV's shareholder base (the '1' is a footnote marker). A note on the page says ADNOC has announced its intention to transfer the 24.9% stake to XRG P.J.S.C., its wholly-owned investment company, subject to regulatory approvals. Date is the day the page was opened."
+    },
+    "additionalSources": [
+      {
+        "name": "ADNOC press release: ADNOC Closes Acquisition of 24.9% Stake in OMV",
+        "date": "2024-02-29",
+        "url": "https://www.adnoc.ae/en/news-and-media/press-releases/2023/adnoc-closes-acquisition-of-249-stake-in-omv/",
+        "quote": "Following the successful completion of the transaction, ADNOC owns 24.9% of OMV",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        },
+        "note": "ADNOC's announcement of the closing of the purchase of Mubadala's 24.9% stake in OMV, completed 28 February 2024."
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "omv-oebag-stake",
+    "kind": "ownership",
+    "ownerIds": [
+      "omv",
+      "government-of-austria"
+    ],
+    "text": "ÖBAG, the Austrian state holding company managing the investments of the Republic of Austria, holds 31.5% of OMV.",
+    "short": "Austrian state (ÖBAG) holds 31.5% of OMV",
+    "source": {
+      "name": "OMV: Shareholder structure (omv.com)",
+      "date": "2026-10-04",
+      "url": "https://www.omv.com/en/investors/omv-on-the-capital-markets/more-insights/shareholder-structure",
+      "quote": "ÖBAG (Österreichische Beteiligungs AG) is the Austrian state-owned holding company managing the investments of the Republic of Austria.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Footnote 1 of OMV's shareholder-structure page; the same page lists ÖBAG's stake at 31.5%. Date is the day the page was opened."
+    },
+    "additionalSources": [
+      {
+        "name": "ADNOC press release: ADNOC Closes Acquisition of 24.9% Stake in OMV",
+        "date": "2024-02-29",
+        "url": "https://www.adnoc.ae/en/news-and-media/press-releases/2023/adnoc-closes-acquisition-of-249-stake-in-omv/",
+        "quote": "Österreichische Beteiligungs AG (ÖBAG), an Austrian independent holding company, holds 31.5%",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        },
+        "note": "ADNOC's announcement of the completion of its purchase of 24.9% of OMV, describing the remaining shareholder structure."
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "omv-petrom-omv-majority",
+    "kind": "ownership",
+    "ownerIds": [
+      "omv-petrom-sa",
+      "omv"
+    ],
+    "text": "OMV Aktiengesellschaft holds a 51.2% stake in OMV Petrom and is its majority shareholder.",
+    "short": "OMV holds 51.2% of OMV Petrom",
+    "source": {
+      "name": "OMV Petrom: Shareholder Information (omvpetrom.com)",
+      "date": "2026-10-04",
+      "url": "https://www.omvpetrom.com/en/investors/shares-and-dividends/shareholder-information",
+      "quote": "OMV Aktiengesellschaft, one of the largest listed industrial companies in Austria, holds a 51.2% stake in OMV Petrom.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Undated investor page; the stake is stated as at end-2025. Date is the day the page was opened."
+    },
+    "additionalSources": [
+      {
+        "name": "OMV: Capital Market Story, May 2025 (PDF)",
+        "date": "2025-05",
+        "url": "https://www.omv.com/downloads/2025/05/bebaaf84-cf77-74dd-ff32-9dfa3d5ec516/OMV%20Capital%20Market%20Story_May%202025.pdf",
+        "quote": "OMV Petrom - listed on BSE, fully consolidated − OMV share 51%",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        },
+        "note": "OMV Aktiengesellschaft's own investor presentation, under 'Stock listed participations'."
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "omv-petrom-romanian-state-stake",
+    "kind": "ownership",
+    "ownerIds": [
+      "omv-petrom-sa",
+      "government-of-romania"
+    ],
+    "text": "The Romanian state, through the Ministry of Energy, held 20.7% of OMV Petrom at the end of 2025.",
+    "short": "Romanian state holds 20.7% of OMV Petrom",
+    "source": {
+      "name": "OMV Petrom: Shareholder Information (omvpetrom.com)",
+      "date": "2026-10-04",
+      "url": "https://www.omvpetrom.com/en/investors/shares-and-dividends/shareholder-information",
+      "quote": "of which the Romanian state, through the Ministry of Energy, held 20.7%",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Undated investor page; the stake is stated as at end-2025, within 'Romanian shareholders held around 45% of the shares'. Date is the day the page was opened."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "oneills-towell-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "oneills-irish-international-sports-company"
+    ],
+    "text": "O'Neills Irish International Sports Company is owned by its managing director, Anthony Towell.",
+    "short": "Owned by its managing director, Anthony Towell",
+    "source": {
+      "name": "Rugby.ro: ROMÂNIA: După o pauză de 15 ani, O’Neills va fi din nou sponsor tehnic al echipei naționale de rugby / FOTO",
+      "date": "2025-11-26",
+      "url": "https://www.rugby.ro/romania-dupa-o-pauza-de-15-ani-oneills-va-fi-din-nou-sponsor-tehnic-al-echipei-nationale-de-rugby-foto-17905.html",
+      "quote": "în prezența domnului Anthony Towell, Managing Director și proprietar al companiei",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Translation: 'in the presence of Mr Anthony Towell, Managing Director and owner of the company' — the company being O'Neills Irish Sport, at the signing of the kit partnership at its Giurgiu (Romania) factory. The same article says O'Neills was founded in 1918 and is Ireland's largest sportswear manufacturer."
     },
     "reviewed": false
   },
@@ -27438,6 +27835,27 @@
     "reviewed": false
   },
   {
+    "id": "renfe-state-owned-entity",
+    "kind": "ownership",
+    "ownerIds": [
+      "government-of-spain"
+    ],
+    "text": "Renfe (the brand on the back of Spain's rugby shirts) is Renfe-Operadora, a Spanish public business entity attached to the Ministry of Transport and Sustainable Mobility.",
+    "short": "Renfe-Operadora is a Spanish state rail entity attached to the Ministry of Transport.",
+    "source": {
+      "name": "Renfe: Nuestra web (información legal)",
+      "date": "2026",
+      "url": "https://www.renfe.com/es/es/ayuda/informacion-legal-viajeros/nuestra-web",
+      "note": "Legal notice page without a date; opened 2026-10-04. English: 'Renfe-Operadora is a public business entity, a public body under article 103 of Law 40/2015. It is attached to the Ministry of Transport and Sustainable Mobility.'",
+      "quote": "Renfe-Operadora es una entidad pública empresarial, organismo público de los previstos en el artículo 103 de la referida Ley 40/2015. Está adscrita al Ministerio de Transportes y Movilidad Sostenible",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "reviewed": false
+  },
+  {
     "id": "reuter-gruppe-record",
     "kind": "ownership",
     "ownerIds": [
@@ -30470,6 +30888,74 @@
         "by": "Schnitzel"
       }
     },
+    "reviewed": false
+  },
+  {
+    "id": "societe-generale-discrimination-2025",
+    "kind": "record",
+    "ownerIds": [
+      "societe-generale"
+    ],
+    "text": "On 10 September 2025, the Paris Court of Appeal found that an employee's stalled career and pay at Société Générale resulted from discrimination linked to her sex and her origins; the ruling is reported as the court's first recognition of 'intersectional discrimination'.",
+    "short": "2025 Paris appeal-court finding: Société Générale discriminated against an employee on sex and origin",
+    "source": {
+      "name": "France-Guyane: Discriminée parce que femme et noire — la Société Générale condamnée",
+      "date": "2025-11-07",
+      "url": "https://www.franceguyane.fr/actualite/justice/discriminee-parce-que-femme-et-noire-la-societe-generale-condamnee-1056747.php",
+      "quote": "Le 10 septembre 2025, la cour d'appel de Paris a reconnu que la stagnation professionnelle et salariale de Maeva(1) résultait d'une discrimination liée à son genre et à ses origines.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      },
+      "note": "English: 'On 10 September 2025, the Paris Court of Appeal recognised that the professional and pay stagnation of Maeva resulted from discrimination linked to her gender and her origins. A first.'"
+    },
+    "additionalSources": [
+      {
+        "name": "StreetPress: À la Société Générale, une affaire de discrimination raciale balayée par les prud’hommes",
+        "date": "2026-06-23",
+        "url": "https://www.streetpress.com/1782206105-societe-generale-affaire-discrimination-raciale-balayee-prudhommes-racise-sexiste-raciale/",
+        "quote": "la Cour d’appel de Paris condamnait la Société Générale pour discrimination « en raison de l’origine et du sexe »",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+        },
+        "note": "English: 'the Paris Court of Appeal convicted Société Générale of discrimination on grounds of origin and sex' — another employee of the bank. StreetPress links the Mediapart report (paywalled)."
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "societe-generale-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "societe-generale"
+    ],
+    "text": "Société Générale is a listed company (Euronext Paris, CAC 40) with widely held shares: its official shareholder table at 31 December 2025 shows employee share plans at 9.11% of the capital, BlackRock at 7.93%, all other named holders below 3%, and the public at 72.72%.",
+    "short": "Société Générale is a listed company with widely held shares (official table, 31 Dec 2025)",
+    "source": {
+      "name": "Société Générale Investisseurs: Actionnariat — répartition du capital au 31 décembre 2025",
+      "date": "2026",
+      "url": "https://investors.societegenerale.com/fr/informations-financieres-extra-financieres/action/actionnariat",
+      "quote": "BlackRock, Inc 7,93 % 7,13 % The Capital Group Companies, Inc 2,33 % 2,10 % Amundi 2,70 % 2,43 % Caisse des Dépôts et Consignations 2,22 % 2,67 % BNPP AM 1,43 % 1,28 % Public 72,72 % 67,13 %",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      },
+      "note": "The quote is the row of Société Générale's official 'shareholder structure at 31 December 2025' table as rendered (holder, % of capital, % of voting rights, in the table's order)."
+    },
+    "additionalSources": [
+      {
+        "name": "OpesC: Qui sont les actionnaires de la Société Générale ?",
+        "date": "2026-09-09",
+        "url": "https://www.opesc.org/actionnaires-societe-generale/",
+        "quote": "En bref : au 31 décembre 2025, le public détient 72,72 % du capital de Société Générale. Parmi les blocs identifiés, l’actionnariat salarié arrive en tête avec 9,11 %, devant BlackRock avec 7,93 %",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+        },
+        "note": "English: 'at 31 December 2025, the public holds 72.72% of Société Générale's capital; employee share ownership leads the identified blocks with 9.11%, ahead of BlackRock with 7.93%'."
+      }
+    ],
     "reviewed": false
   },
   {
@@ -36153,6 +36639,41 @@
           "on": "2026-10-03",
           "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
         }
+      }
+    ],
+    "reviewed": false
+  },
+  {
+    "id": "xp-gms-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "xp-group",
+      "gms-holdings"
+    ],
+    "text": "XP Group (formerly Expert Petroleum) is an investment managed through GMS Holdings, the family office of its board chairman Ghiath Sukhtian, who invested in the company two decades ago.",
+    "short": "Backed by the Sukhtian family's GMS Holdings; chairman Ghiath Sukhtian",
+    "source": {
+      "name": "The Diplomat Bucharest: Ghiath Sukhtian, Expert Petroleum (XP): \"XP has significant growth potential...\"",
+      "date": "2025-06-12",
+      "url": "https://www.thediplomat.ro/2025/06/12/ghiath-sukhtian-expert-petroleum-xp-xp-has-significant-growth-potential-not-only-in-europe-but-also-in-central-asia-and-the-middle-east/",
+      "quote": "Today, all our investments—spanning several continents—are managed through our family office, GMS Holdings, which oversees a diversified portfolio of nearly $1 billion in global assets.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Interview with Ghiath Munir Sukhtian. The interviewer's question asks what 'convinced you, two decades ago, to invest in Expert Petroleum—now XP Group', and the magazine identifies him as 'chairman of GMS Holdings, and of the Board of XP Group'. The ownership percentage is not stated anywhere."
+    },
+    "additionalSources": [
+      {
+        "name": "XP Group: About us — Board of directors",
+        "date": "2026-10-04",
+        "url": "https://xp-group.com/about/",
+        "quote": "Ghiath SUKHTIAN Chairman of the Board",
+        "checked": {
+          "on": "2026-10-04",
+          "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+        },
+        "note": "XP Group's own board page; his profile there names him 'Founder & Chairman of GMS Holdings'. The same page says the company was 'Founded by ex-Schlumberger managers' in 2005. Undated page; date is the day it was opened."
       }
     ],
     "reviewed": false
