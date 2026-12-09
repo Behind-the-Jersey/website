@@ -1,69 +1,84 @@
 # data/live
 
-Release `data-2026-12-04-07c8911d` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `07c8911d`, data updated 2026-12-04. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
+Release `data-2026-12-09-15e4de47` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `15e4de47`, data updated 2026-12-09. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
 
-Compared with the data it replaces (`4e3bfc46`, updated 2026-12-03):
+Compared with the data it replaces (`07c8911d`, updated 2026-12-04):
 
 | | clubs | kits | sponsors | owners | claims | deals | contacts |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| before | 594 | 574 | 1812 | 1426 | 1409 | 1188 | 230 |
-| after | 594 | 574 | 1818 | 1433 | 1424 | 1189 | 230 |
+| before | 594 | 574 | 1818 | 1433 | 1424 | 1189 | 230 |
+| after | 594 | 578 | 1826 | 1446 | 1443 | 1193 | 230 |
+
+## Club levels that change (3)
+
+- [Arizona Cardinals](https://behind-the-jersey.org/clubs/arizona-cardinals/) (NFL): Clean → **Not rated yet**
+- [Los Angeles Angels](https://behind-the-jersey.org/clubs/los-angeles-angels/) (MLB): Not rated yet → **Clean**
+- [Spain](https://behind-the-jersey.org/clubs/rugby-spain/) (World Rugby events (Men's Rugby World Cup 2027 + HSBC SVNS 2026-27)): Not rated yet → **Clean**
 
 ## Sponsor ratings that change (3)
 
-- AlUla: unrated (unrated) → **unrated** (being-rated)
-- Giant: unrated (unrated) → **unrated** (being-rated)
-- Jayco: unrated (unrated) → **none** (rated)
+- Cleveland-Cliffs: unrated (unrated) → **unrated** (being-rated)
+- Foundation Building Materials (FBM): unrated (unrated) → **none** (rated)
+- KPMG: unrated (unrated) → **none** (rated)
 
-## Sponsors added (6)
+## Sponsors added (8)
 
-- Banco di Sardegna: unrated
-- CADEX: unrated
-- Doppio Malto: unrated
-- EYE Sport: unrated
-- Let's Go Motorhomes: none
-- MAAP: none
+- Agenția Națională pentru Sport (National Agency for Sport): none
+- Ebury: none
+- Kaufland: none
+- OMV Petrom: unrated
+- O'Neills: none
+- Renfe: none
+- Société Générale: unrated
+- XP Group: none
 
-## Owners added (7)
+## Owners added (13)
 
-- BPER Banca S.p.A. (bper-banca)
-- FoodBrand S.p.A. (foodbrand-spa)
-- Giant Manufacturing Co., Ltd. (Giant Group) (giant-manufacturing)
-- Giovanni Porcu (giovanni-porcu)
-- Italian Republic (state) (italian-republic)
-- Jayco Corporation (jayco-corporation)
-- MAAP (maap-apparel)
+- GMS Holdings (gms-holdings)
+- Government of Austria (Republic of Austria) (government-of-austria)
+- Government of Romania (government-of-romania)
+- Government of Spain (government-of-spain)
+- Kaufland (kaufland)
+- KPMG International Limited (kpmg-international-limited)
+- Nedbank Group Limited (nedbank-group)
+- Nedbank Zimbabwe Limited (nedbank-zimbabwe)
+- OMV Aktiengesellschaft (omv)
+- OMV Petrom S.A. (omv-petrom-sa)
+- O'Neills Irish International Sports Company Ltd (oneills-irish-international-sports-company)
+- Société Générale (societe-generale)
+- XP Group (formerly Expert Petroleum) (xp-group)
 
-## Claims added (15)
+## Claims added (19)
 
-- alula-rcu-ownership: Experience AlUla is published by the Royal Commission for AlUla (RCU): the brand's website footer carries RCU's copyright, and the Experience AlUla mobile app lists RCU as its developer.
-- banco-di-sardegna-bper: Banco di Sardegna is part of the BPER Banca group.
-- bper-banca-shareholders: BPER Banca's shareholders page lists Unipol Assicurazioni S.p.A. (20.0%) and Fondazione di Sardegna (7.4%) among its shareholders.
-- cadex-group-brand-ownership: The CADEX cycling component brand is a product brand of Giant Group.
-- doppio-malto-foodbrand: Doppio Malto is a brand of FoodBrand S.p.A.
-- foodbrand-porcu: Giovanni Porcu is the sole shareholder, president and CEO of the Doppio Malto chain.
-- giant-group-brand-ownership: The Giant bicycle brand is a product brand of Giant Group.
-- giant-group-tpe-listing: Giant Manufacturing Co., Ltd. trades on the Taiwan Stock Exchange under ticker symbol 9921.
-- giant-manufacturing-forced-labour-wro-2025: On 24 September 2025 US Customs and Border Protection issued a Withhold Release Order detaining bicycles, bicycle parts and accessories manufactured in Taiwan by Giant Manufacturing Co. Ltd, based on information that reasonably indicates forced-labour use; CBP said its investigation identified ILO forced-labour indicators including abuse of vulnerability, abusive working and living conditions, debt bondage, withholding of wages and excessive overtime.
-- italy-migration-abuse-record: Italy's migration-control model unlawfully detained migrants and asylum seekers in punitive conditions and obstructed humanitarian rescues at sea.
-- jayco-family-owned-ownership: Jayco Corporation is Australian owned and operated, and continues to operate as a locally owned family business.
-- letsgo-jayco-acquisition-ownership: Jayco acquired the motorhome rental company Around Australia Motorhomes and rebranded it as Let's Go Motorhomes, a 2017 press release announced; Let's Go Motorhomes' own site still says it is proudly backed by Jayco, Australia's largest manufacturer of recreational vehicles.
-- maap-private-ownership: MAAP is an Australian cycling-apparel brand founded by Jarrad Smith and Oliver Cousins; co-founder Oliver Cousins said it is a private company with no stock price and no venture capital.
-- rcu-royal-decree-ownership: The Royal Commission for AlUla was established by royal decree in July 2017 to preserve and develop AlUla, in north-west Saudi Arabia; its website is an official government website of the Kingdom of Saudi Arabia.
-- regione-sardegna-italian-republic: The Autonomous Region of Sardinia has special autonomy under article 116 of the Italian Constitution.
+- altrad-mohed-altrad-ownership: The Altrad group is owned and chaired by Mohed Altrad, its founder: French press describes the company as 'le groupe Altrad, dont le propriétaire et président Mohed Altrad'.
+- ans-romanian-government-ownership: The National Agency for Sport (Agenția Națională pentru Sport) is a Romanian public institution set up by government emergency ordinance in 2023, taking over the former Ministry of Sport.
+- ebury-santander-majority: Banco Santander, S.A. is Ebury's majority shareholder with a 55% stake, and remains so after the April 2026 funding rounds led by Centerbridge.
+- kaufland-schwarz-ownership: Kaufland is one of the two retail companies of the Schwarz Group, alongside Lidl.
+- kpmg-network-structure: The KPMG sponsorship of Spain's national rugby teams is by KPMG, S.A., a Spanish public limited company and member firm of the global KPMG organization of independent member firms affiliated with KPMG International Limited, an English private company limited by guarantee.
+- nedbank-group-listed: Nedbank Group's primary listing is on the Johannesburg Stock Exchange (JSE).
+- nedbank-group-oldmutual-stake: Old Mutual's 52% stake in Nedbank was reduced to a 19.9% minority stake in the 2018 unbundling, held by Old Mutual Life Assurance Company South Africa Limited (OMLACSA).
+- nedbank-group-pic-stake: Nedbank Group's largest shareholder at December 2025 was the Public Investment Corporation (SA) with a 14.9% holding. The Public Investment Corporation (PIC) is wholly owned by the South African government and manages the assets of the Government Employees Pension Fund (GEPF).
+- nedbank-sables-headline-sponsor: Nedbank Zimbabwe is the headline sponsor of the Zimbabwe Sables, the country's national men's rugby team.
+- nedbank-zimbabwe-group-ownership: Nedbank Group's 2025 country-by-country reporting names Nedbank Zimbabwe Limited as its resident entity in Zimbabwe.
+- omv-adnoc-stake: ADNOC (Abu Dhabi National Oil Company) owns 24.9% of the shares of OMV Aktiengesellschaft.
+- omv-oebag-stake: ÖBAG, the Austrian state holding company managing the investments of the Republic of Austria, holds 31.5% of OMV.
+- omv-petrom-omv-majority: OMV Aktiengesellschaft holds a 51.2% stake in OMV Petrom and is its majority shareholder.
+- omv-petrom-romanian-state-stake: The Romanian state, through the Ministry of Energy, held 20.7% of OMV Petrom at the end of 2025.
+- oneills-towell-ownership: O'Neills Irish International Sports Company is owned by its managing director, Anthony Towell.
+- renfe-state-owned-entity: Renfe (the brand on the back of Spain's rugby shirts) is Renfe-Operadora, a Spanish public business entity attached to the Ministry of Transport and Sustainable Mobility.
+- societe-generale-discrimination-2025: On 10 September 2025, the Paris Court of Appeal found that an employee's stalled career and pay at Société Générale resulted from discrimination linked to her sex and her origins; the ruling is reported as the court's first recognition of 'intersectional discrimination'.
+- societe-generale-ownership: Société Générale is a listed company (Euronext Paris, CAC 40) with widely held shares: its official shareholder table at 31 December 2025 shows employee share plans at 9.11% of the capital, BlackRock at 7.93%, all other named holders below 3%, and the public at 72.72%.
+- xp-gms-ownership: XP Group (formerly Expert Petroleum) is an investment managed through GMS Holdings, the family office of its board chairman Ghiath Sukhtian, who invested in the company two decades ago.
 
-## Claims edited (2)
+## Clubs whose kits change (5)
 
-- loves-travel-stops-owner-record: Love's Travel Stops is the nation's leading travel stop network, family-owned and operated since 1964.
-- regione-autonoma-della-sardegna-record: The 'Sardegna' front brand on the Cagliari shirt is the tourism promotion of the Autonomous Region of Sardinia, run by its regional tourism department (Assessorato del Turismo).
+- [France](https://behind-the-jersey.org/clubs/rugby-france/)
+- [Romania](https://behind-the-jersey.org/clubs/rugby-romania/)
+- [Spain](https://behind-the-jersey.org/clubs/rugby-spain/)
+- [Zimbabwe](https://behind-the-jersey.org/clubs/rugby-zimbabwe/)
+- [Arizona Cardinals](https://behind-the-jersey.org/clubs/arizona-cardinals/)
 
-## Clubs whose kits change (3)
-
-- [Cagliari Calcio](https://behind-the-jersey.org/clubs/cagliari/)
-- [Oklahoma City Thunder](https://behind-the-jersey.org/clubs/oklahoma-city-thunder/)
-- [Team Jayco AlUla](https://behind-the-jersey.org/clubs/team-jayco-alula/)
-
-## Warnings (77)
+## Warnings (78)
 
 - sponsors/aeroflot: why text is a draft
 - sponsors/altrad: why text is a draft
@@ -105,4 +120,4 @@ Compared with the data it replaces (`4e3bfc46`, updated 2026-12-03):
 - sponsors/kroger: why text is a draft
 - sponsors/laoshan-beer: why text is a draft
 - sponsors/laoshan-cola: why text is a draft
-- … and 37 more
+- … and 38 more

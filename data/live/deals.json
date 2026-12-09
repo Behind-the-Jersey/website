@@ -1445,6 +1445,34 @@
     "note": "BWT Alpine F1 Team viagogo on the 2026 car."
   },
   {
+    "id": "altrad-rugby-france",
+    "clubId": "rugby-france",
+    "orgName": null,
+    "sponsorId": "altrad",
+    "placement": "front",
+    "from": "2024",
+    "to": "2027",
+    "value": {
+      "amount": 10,
+      "currency": "EUR",
+      "unit": "m",
+      "per": "year",
+      "upTo": false,
+      "usdApprox": null
+    },
+    "source": {
+      "name": "L'Équipe: Le sponsor maillot de l'équipe de France de rugby va-t-il changer dès cet été ?",
+      "date": "2026-06-03",
+      "url": "https://web.archive.org/web/20260705190805/https://www.lequipe.fr/Rugby/Actualites/Le-sponsor-maillot-de-l-equipe-de-france-de-rugby-va-t-il-changer-des-cet-ete/1681445",
+      "quote": "Le contrat a depuis été renouvelé et réévalué pour un montant annuel de l'ordre de 10 M€ sans les primes.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "note": "Renewal agreed in January 2024 ran to the 2026 Six Nations, then a one-year extension ('avenant') runs to 30 June 2027 (L'Équipe). Value is a press estimate ('de l'ordre de' = about), excluding bonuses; earlier contract was about €7m/season. Other outlets reported the up-front estimate differently (Rugbyrama wrote 'entre 2018 et 2023' €7m then €9m)."
+  },
+  {
     "id": "altrad-rugby-new-zealand",
     "clubId": "rugby-new-zealand",
     "orgName": null,
@@ -11341,6 +11369,28 @@
     "note": "Jersey patch. Multi-year deal; the cited article gives no deal terms."
   },
   {
+    "id": "kaufland-frr-league",
+    "clubId": null,
+    "orgName": "Federația Română de Rugby",
+    "sponsorId": "kaufland",
+    "placement": "league-partner",
+    "from": "2023",
+    "to": null,
+    "value": null,
+    "leagueId": null,
+    "source": {
+      "name": "Kaufland România newsroom: Federația Română de Rugby (FRR) și Kaufland creează Liga de Rugby Kaufland",
+      "date": "2023-12-08",
+      "url": "https://despre.kaufland.ro/presa/newsroom/2023/decembrie/federatia-romana-de-rugby-frr-si-kaufland-creeaza-liga-de-rugby-kaufland",
+      "quote": "Federația Română de Rugby (FRR) și Kaufland România anunță dezvoltarea parteneriatului deja existent și începând de la finalele Campionatului Național din acest an, lansarea Ligii de Rugby Kaufland",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Organisation-level deal: Kaufland Romania put its name on the Romanian rugby federation's national championship (Liga de Rugby Kaufland), extending a partnership begun in 2023. Kaufland remains the federation's league partner in 2026 (rugbyromania.ro). No deal value was reported."
+    }
+  },
+  {
     "id": "khl-avtovaz",
     "clubId": null,
     "orgName": "Kontinental Hockey League (KHL)",
@@ -15404,6 +15454,28 @@
     "note": "League-wide partner, attached to no single club."
   },
   {
+    "id": "nedbank-rugby-zimbabwe",
+    "clubId": "rugby-zimbabwe",
+    "orgName": null,
+    "sponsorId": "nedbank",
+    "placement": "front",
+    "from": "2021",
+    "to": null,
+    "value": null,
+    "source": {
+      "name": "Zim Sport Live (source: NewsDay): Nedbank renews headline sponsorship of the Sables",
+      "date": "2022-02-24",
+      "url": "https://zimsportlive.co.zw/nedbank-renews-headline-sponsorship-of-the-sables/",
+      "quote": "Nedbank Zimbabwe, which has been the headline sponsor of the Sables since last year, unveiled a massive US$200 000 sponsorship at glitzy ceremony in Harare on Tuesday evening",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "The package announced at the February 2022 renewal was US$200,000; no value for the current deal has been reported, so value is null. 'Since last year' dates the headline sponsorship to 2021. The Sables Trust's Instagram post of 20 August 2024 (https://www.instagram.com/p/C-QAIz7IO6q/, opened 2026-10-04) instead says the bank 'began its journey with the Zimbabwe Sables in 2022' - the two accounts disagree on the start year."
+    },
+    "note": "Nedbank's branding appears across the front of the current Sables shirt (official ZRU match-day graphic, 1 July 2026, https://zru.co.zw/2026/07/01/sables-name-match-day-23-for-nations-cup-opener-against-tonga/; USA v Zimbabwe Nations Cup match photo, Fanzone, 14 July 2026)."
+  },
+  {
     "id": "neom-neom",
     "clubId": "neom",
     "orgName": null,
@@ -16003,6 +16075,27 @@
       }
     },
     "note": "Renewed for the 2026-2029 cycle; the logo moves from the shorts to the shirt sleeve. A press report (information.tv5monde.com, 26 August 2026) mentions 'more than 5 million euros per year' but the page was unreachable (Access Denied), so the value stays null."
+  },
+  {
+    "id": "oneills-rugby-romania",
+    "clubId": "rugby-romania",
+    "orgName": null,
+    "sponsorId": "oneills",
+    "placement": "partner",
+    "from": "2026",
+    "to": "2028",
+    "value": null,
+    "source": {
+      "name": "Rugby Romania (FRR): Stejarii au un nou sponsor de echipament sportiv: O'Neills. Parteneriatul este pe trei ani și va include și Cupa Mondială de Rugby",
+      "date": "2025-11-26",
+      "url": "https://rugbyromania.ro/stejarii-au-un-nou-sponsor-de-echipament-sportiv-oneills-parteneriatul-este-pe-trei-ani-si-va-include-si-cupa-mondiala-de-rugby/",
+      "quote": "Parteneriatul tehnic încheiat cu O'Neills este valabil pentru următoarele trei sezoane, incluzând și Cupa Mondială din Australia 2027.",
+      "checked": {
+        "on": "2026-10-04",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "Three-season kit-supply partnership signed 25 November 2025 at O'Neills' Giurgiu (Romania) factory, covering the Rugby World Cup 2027. No deal value was reported."
+    }
   },
   {
     "id": "orlando-city-orlando-health-front",

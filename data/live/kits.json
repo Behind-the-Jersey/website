@@ -3974,7 +3974,7 @@
         }
       }
     ],
-    "sponsorsComplete": true,
+    "sponsorsComplete": false,
     "summary": "Practice-jersey patch: Desert Financial Credit Union.",
     "change": null
   },
@@ -29679,6 +29679,82 @@
     "shortLine": "Fiji Water on the front"
   },
   {
+    "id": "rugby-france-2026-27-home",
+    "clubId": "rugby-france",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "2026/27",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "altrad",
+        "placement": "front",
+        "source": {
+          "name": "L'Équipe: Le sponsor maillot de l'équipe de France de rugby va-t-il changer dès cet été ?",
+          "date": "2026-06-03",
+          "url": "https://web.archive.org/web/20260705190805/https://www.lequipe.fr/Rugby/Actualites/Le-sponsor-maillot-de-l-equipe-de-france-de-rugby-va-t-il-changer-des-cet-ete/1681445",
+          "quote": "la marque Altrad s'affichera sur le maillot des Bleus cet été, à l'occasion du Championnat des nations qui verra le quinze de France jouer en Nouvelle-Zélande (4 juillet), en Australie (11 juillet) et au Japon (18 juillet), et jusqu'au 30 juin 2027, ce qui inclut donc le prochain Tournoi des Six Nations",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "L'Équipe (live page 403s scripts; archived copy opened) reports the one-year extension ('avenant') keeping the Altrad name on the front of the France shirt until 30 June 2027, i.e. the whole 2026-27 season. The official FFR shop product photos of the current Adidas home shirt (replica and player-issue, opened 4 Oct 2026) show the large white ALTRAD wordmark centre chest."
+        }
+      },
+      {
+        "sponsorId": "societe-generale",
+        "placement": "back",
+        "source": {
+          "name": "Société Générale: Sponsoring du rugby — l'engagement de Société Générale",
+          "date": "2026",
+          "url": "https://www.societegenerale.com/fr/groupe/presentation/philanthropie-sponsoring/rugby",
+          "quote": "Société Générale est désormais présent au dos de tous les maillots des équipes de France.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "The bank's own site states: 'Société Générale is now on the back of all the French national teams' shirts' — the 'haut du dos de maillot' rights for all France teams came with its 2024 'partenaire premium' partnership (News Tank Sport, 4 Sep 2023: shirt-back and shorts rights for the 01/01/2024-31/12/2027 cycle). The official partner-shop photos of the current home shirt show SOCIETE GENERALE across the upper back."
+        }
+      },
+      {
+        "sponsorId": "renault",
+        "placement": "shorts",
+        "source": {
+          "name": "News Tank Sport: FFR — Société Générale et Renault, premiers sponsors dos de maillot et short des équipes de France",
+          "date": "2023-09-04",
+          "url": "https://sport.newstank.fr/article/view/298895/ffr-societe-generale-renault-premiers-sponsors-dos-maillot-short-equipes.html",
+          "quote": "vont devenir respectivement sponsor dos de maillot et sponsor short des équipes de France de rugby pour un cycle qui ira du 01/01/2024 au 31/12/2027",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "FFR president Florian Grill told News Tank that Société Générale (shirt back) and Renault Group (shorts) won the bidding for the 01/01/2024-31/12/2027 rights cycle — the current one. The match shorts carry the sponsor; the replica home shorts sold on boutique.ffr.fr and rugbyshop.com (checked 4 Oct 2026) show only the rooster crest and the Adidas mark: replicas omit the shorts sponsor."
+        }
+      },
+      {
+        "sponsorId": "adidas",
+        "placement": "partner",
+        "source": {
+          "name": "SportBusiness.Club: En attendant CMA CGM, la FFR annonce cinq nouveaux sponsors",
+          "date": "2026-10-01",
+          "url": "https://www.sportbusiness.club/en-attendant-cma-cgm-la-ffr-annonce-5-nouveaux-sponsors/",
+          "quote": "La FFR a également officialisé la prolongation de son contrat d’équipementier avec Adidas pour dix années supplémentaires, jusqu’en 2036",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "Adidas has made the France kits since November 2025; on 1 October 2026 the FFR officially extended the kit-maker contract by ten years, to 2036 (English: 'FFR ... extended its kit-supplier contract with Adidas ... until 2036'). Kit maker, listed as partner per the convention for kit suppliers."
+        }
+      }
+    ],
+    "sponsorsComplete": true,
+    "summary": "France plays the 2026-27 internationals in the Adidas home shirt launched in November 2025 (first worn 8 Nov 2025 against South Africa, still the current match shirt for the Nations Championship and Six Nations 2027). Altrad sits centre front, extended to 30 June 2027; Société Générale is on the upper back; Renault Group holds the shorts placement for the current rights cycle. Adidas makes the kit (contract extended to 2036). Official shop and partner-shop photos show plain sleeves and crest-plus-Adidas shorts: no other commercial marks. Altrad (owned by Mohed Altrad) and Société Générale both have recorded issues to weigh: a 2026 tax-fraud investigation and a 2022 first-instance corruption conviction (Mohed Altrad, appeal pending) — excluded categories under METHOD.md — and a September 2025 Paris Court of Appeal discrimination finding against Société Générale, proposed as Concern.",
+    "change": null,
+    "shortLine": "Altrad on the front, Société Générale on the back"
+  },
+  {
     "id": "rugby-georgia-2026-27-home",
     "clubId": "rugby-georgia",
     "season": "2026-27",
@@ -30030,6 +30106,97 @@
     "shortLine": "Santander on the front"
   },
   {
+    "id": "rugby-romania-2026-27-home",
+    "clubId": "rugby-romania",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "2026/27",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "kaufland",
+        "placement": "front",
+        "source": {
+          "name": "O'Neills (official FRR shop): Rugby Romania Rugby Replica Jersey",
+          "date": "2026-10-04",
+          "url": "https://www.oneills.com/us_en/rugby-romania-rugby-replica-jersey.html",
+          "quote": "Features club crest and sponsor details.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "The official replica of the Romania match jersey, sold in O'Neills' online shop, which the federation's own site links to as its 'Rugby Shop' (rugbyromania.ro footer). The official product photos on that page show the red Kaufland logo in a white square centre front, below the O'Neills hero (right chest) and the Rugby Romania crest (left chest). Kaufland is the federation's partner: FRR and Kaufland Romania created the 'Liga de Rugby Kaufland' in December 2023 (despre.kaufland.ro press release, 08.12.2023)."
+        }
+      },
+      {
+        "sponsorId": "omv-petrom",
+        "placement": "back",
+        "source": {
+          "name": "O'Neills (official FRR shop): Rugby Romania Rugby Replica Jersey — back view",
+          "date": "2026-10-04",
+          "url": "https://www.oneills.com/us_en/rugby-romania-rugby-replica-jersey.html",
+          "quote": "Features club crest and sponsor details.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "The official back-view product photo on the same page shows the white 'OMV Petrom' wordmark with the Petrom logo across the upper back, below the collar. OMV Petrom (omvpetrom.com) is also on the federation's partner bar (rugbyromania.ro footer)."
+        }
+      },
+      {
+        "sponsorId": "agentia-nationala-pentru-sport",
+        "placement": "back",
+        "source": {
+          "name": "O'Neills (official FRR shop): Rugby Romania Rugby Replica Jersey — back view (lower back)",
+          "date": "2026-10-04",
+          "url": "https://www.oneills.com/us_en/rugby-romania-rugby-replica-jersey.html",
+          "quote": "Features club crest and sponsor details.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "The official back-view product photo shows the round 'Agenția Națională pentru Sport' mark with the Romanian government crest on the lower back, next to the wordmark 'AGENTIA NATIONALA PENTRU SPORT'. The National Agency for Sport is the Romanian state sports body (sport.gov.ro, on the federation's partner bar)."
+        }
+      },
+      {
+        "sponsorId": "xp-group",
+        "placement": "sleeve",
+        "source": {
+          "name": "O'Neills (official FRR shop): Rugby Romania Rugby Replica Jersey — sleeve",
+          "date": "2026-10-04",
+          "url": "https://www.oneills.com/us_en/rugby-romania-rugby-replica-jersey.html",
+          "quote": "Features club crest and sponsor details.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "The official product photos show the white 'XP' mark with a pendulum graphic on the wearer's left sleeve (front and back views). It matches XP Group's logo ('XP — Towards Sustainable Upstream Operations'), the partner shown on the federation's partner bar linking to xp-group.com (rugbyromania.ro footer); no announcement naming the sleeve deal was found."
+        }
+      },
+      {
+        "sponsorId": "oneills",
+        "placement": "partner",
+        "source": {
+          "name": "Rugby Romania (FRR): Stejarii au un nou sponsor de echipament sportiv: O'Neills. Parteneriatul este pe trei ani și va include și Cupa Mondială de Rugby",
+          "date": "2025-11-26",
+          "url": "https://rugbyromania.ro/stejarii-au-un-nou-sponsor-de-echipament-sportiv-oneills-parteneriatul-este-pe-trei-ani-si-va-include-si-cupa-mondiala-de-rugby/",
+          "quote": "Parteneriatul tehnic încheiat cu O'Neills este valabil pentru următoarele trei sezoane, incluzând și Cupa Mondială din Australia 2027.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "Kit maker, listed as partner per the convention for kit suppliers. The federation announced on 26 November 2025 the three-season technical partnership (2026-2028) with the Irish manufacturer, signed the day before at O'Neills' Giurgiu factory; the O'Neills hero logo sits on the right chest of the shirt. Translation: 'The technical partnership concluded with O'Neills is valid for the next three seasons, including the Rugby World Cup in Australia 2027.'"
+        }
+      }
+    ],
+    "sponsorsComplete": true,
+    "summary": "Romania's current home shirt is made by O'Neills, which became the federation's technical partner for three seasons (2026-2028) in November 2025 after 15 years with other suppliers. The official product photos on O'Neills' shop (linked from rugbyromania.ro) show Kaufland centre front, OMV Petrom across the upper back, the state sports agency Agenția Națională pentru Sport on the lower back and XP Group on the left sleeve; a Rugby Europe competition patch sits on the right sleeve. The official photo of the match shorts shows only the federation crest and the O'Neills logo — no commercial sponsor. Nothing found on any sponsor; OMV Petrom's Abu Dhabi connection (~13% indirect stake via ADNOC in OMV) is proposed at concern.",
+    "change": null,
+    "shortLine": "Kaufland on the front"
+  },
+  {
     "id": "rugby-scotland-2026-27-home",
     "clubId": "rugby-scotland",
     "season": "2026-27",
@@ -30105,6 +30272,82 @@
     "summary": "Arnold Clark is on the front of the 2026/27 navy home shirt, Vodafone on the back, Halo (Halo Service Solutions) on the back of the shorts, and Macron is the kit maker. Scottish Rugby's sponsors page documents front, back and shorts; the official product photos show the national flag as the only sleeve mark and no other sponsors.",
     "change": null,
     "shortLine": "Arnold Clark on the front"
+  },
+  {
+    "id": "rugby-spain-2026-27-home",
+    "clubId": "rugby-spain",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "2026/27",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "kpmg",
+        "placement": "sleeve",
+        "source": {
+          "name": "KPMG España: KPMG se une a la familia de la selección española de rugby (press release)",
+          "date": "2025-10-29",
+          "url": "https://kpmg.com/es/es/sala-prensa/notas-prensa/2025/10/kpmg-familia-del-rugby-espanol.html",
+          "note": "Two-season deal (2025/26 and 2026/27) covering the men's and women's XV national teams. The white KPMG block logo sits on the right sleeve of the red home shirt in the RFER's official match photos of España v Suiza (Nueva Balastera, Valladolid, 14 February 2026) and of the Rugby Europe Championship bronze final v Romania (Leganés, 15 March 2026), and in Rugby Europe's official captains photo from the Madrid Finals.",
+          "quote": "el logotipo de KPMG estará presente en las equipaciones oficiales de ambos equipos nacionales",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "renfe",
+        "placement": "back",
+        "source": {
+          "name": "FERugby: Renfe, Tren Oficial de la Selección Española de Rugby",
+          "date": "2024-10-28",
+          "url": "https://ferugby.es/renfe-se-convierte-en-el-tren-oficial-de-la-seleccion-espanola-de-rugby-tras-la-renovacion-del-acuerdo-de-colaboracion-con-la-real-federacion-espanola-de-rugby-rfer-durante-los-tres-proximos-anos-e/",
+          "note": "Renfe is 'Tren Oficial' of the Spanish rugby selections for 2025-2027. Placement verified visually: the white lowercase 'renfe' wordmark sits above the back numbers on the red home shirt in the RFER's official photo of España v Suiza (Valladolid, 14 February 2026).",
+          "quote": "Este acuerdo permite hacer visible la apuesta de la Federación y las Selecciones femenina y masculina de rugby por Renfe de 2025 a 2027",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "ebury",
+        "placement": "shorts",
+        "source": {
+          "name": "2Playbook: La Real Federación Española de Rugby firma a Ebury para el pantalón de la selección hasta 2029",
+          "date": "2026-04-29",
+          "url": "https://www.2playbook.com/patrocinio/real-federacion-espanola-rugby-firma-ebury-pantalon-seleccion-hasta-2029_22195_102.html",
+          "note": "Three-year sponsorship to 2029; AS ('Ebury patrocinará a las selecciones españolas de rugby XV', 29 April 2026) confirms the same shorts placement. The Ebury logotype also appears in the RFER partner bar of its July 2026 Nations Cup lineup graphics (ferugby.es).",
+          "quote": "la fintech lucirá en el pantalón de las selecciones españolas de rugby XV",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "joma",
+        "placement": "partner",
+        "source": {
+          "name": "Joma: Federación Española de Rugby (sponsor page)",
+          "date": "2026",
+          "url": "https://www.joma-sport.com/es_ES/sponsor-federacion-espanola-rugby.html",
+          "note": "Kit supplier (technical sponsor), listed as partner per the convention for kit makers. Page without a date, opened 4 October 2026. The Joma hero logo is on the right chest and the shorts of the match shirt in the RFER photos noted above; the RFER's official store (tiendaespanarugby.com) sells the current red home game shirt ('Camiseta de juego roja', Joma ref. AR10601B5101).",
+          "quote": "Joma será el patrocinador oficial de esta selección en todas sus categorías y géneros",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      }
+    ],
+    "sponsorsComplete": true,
+    "summary": "A Joma red home shirt with no commercial sponsor across the front: KPMG on the sleeve, state-owned rail operator Renfe above the back numbers and fintech Ebury on the shorts. Placements checked against the RFER's official match photos (España v Suiza, Valladolid, 14 February 2026; REC bronze final v Romania, Leganés, 15 March 2026; Nations Cup, July 2026), Rugby Europe's official photos and the RFER store's product shots. Nothing found on any of them.",
+    "change": null,
+    "shortLine": "No front sponsor; KPMG on the sleeve"
   },
   {
     "id": "rugby-tonga-2026-27-home",
@@ -30243,6 +30486,52 @@
     "summary": "Vodafone across the front and Go.Compare across the upper back of the red Macron home shirt, both under multi-year deals from 2023 confirmed as current by Vodafone's live partnerships page and the official 2026/27 replica product photos. Sleeves, lower back and the white shorts carry only tonal dragon artwork, the WRU crest and Macron branding — checked against all eleven official replica product photos of the shirt and shorts.",
     "change": null,
     "shortLine": "Vodafone on the front"
+  },
+  {
+    "id": "rugby-zimbabwe-2026-27-home",
+    "clubId": "rugby-zimbabwe",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "2026/27",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "nedbank",
+        "placement": "front",
+        "source": {
+          "name": "Zimbabwe Rugby Union: Sables Name Match-Day 23 for Nations Cup Opener Against Tonga (official match-day squad announcement)",
+          "date": "2026-07-01",
+          "url": "https://zru.co.zw/2026/07/01/sables-name-match-day-23-for-nations-cup-opener-against-tonga/",
+          "quote": "Zimbabwe Sables head coach Pieter Benade has named his match-day 23 for the opening fixture of the Nations Cup against the TONGA at Dicks Sporting Goods Park, Denver, Colorado",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "The official match-day-23 graphic on this page (Copy-of-starting-xi.png, opened and read on 2026-10-04) shows the current home shirt: green-and-white hoops, Reebok wordmark on the right chest, the Zimbabwe Rugby Union star crest on the left chest, and the large Nedbank 'N' crest on the chest with NEDBANK lettering across the front. A strip under the squad list shows the campaign partners: CFAO Mobility, Intrachem, Dallaglio, Sable Lager, Nedbank, Caledonia Mining Corporation Plc, Alliance Health and Nyaradzo Group. Nedbank also appears across the front of the match shirt in the USA v Zimbabwe Nations Cup photo published by Fanzone (14 July 2026, https://fanzone.co.zw/sables-turn-attention-to-canada-after-battling-usa-in-nations-cup/)."
+        }
+      },
+      {
+        "sponsorId": "reebok",
+        "placement": "partner",
+        "source": {
+          "name": "Zimbabwe Rugby Union: Sables Name Match-Day 23 for Nations Cup Opener Against Tonga (official match-day squad announcement)",
+          "date": "2026-07-01",
+          "url": "https://zru.co.zw/2026/07/01/sables-name-match-day-23-for-nations-cup-opener-against-tonga/",
+          "quote": "Zimbabwe Sables head coach Pieter Benade has named his match-day 23 for the opening fixture of the Nations Cup against the TONGA at Dicks Sporting Goods Park, Denver, Colorado",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "Kit maker, not a shirt-sponsor placement; listed as partner per the convention for kit suppliers. The Reebok wordmark and Vector logo sit on the right chest of the home shirt, and on the match shorts, in the official match-day graphic on this page. Zimbabwe Rugby announced Reebok as its technical kit partner on 25 June 2026 (Kyros Sports, https://x.com/kyrossports/status/2070192199623377180 and https://www.instagram.com/p/DaBEHrjpZwd/, both opened 2026-10-04; social-media pages can't be quote-checked by a script, and the replica was reported to go on sale from August 2026). The previous 2025/26 home replica was by Umbro South Africa (umbro.co.za/collections/zimbabwe-rugby, opened 2026-10-04)."
+        }
+      }
+    ],
+    "sponsorsComplete": false,
+    "summary": "Nedbank, the Zimbabwean bank of JSE-listed Nedbank Group, across the front of the green-and-white hooped Reebok home shirt first worn at the World Rugby Nations Cup 2026 in July (kit unveiled 25-26 June 2026). The official match-day graphic shows no other commercial mark on the chest, but a sleeve sponsor (dark lettering, ending '...AMELO' on one sleeve and 'Ol...' on the other) cannot be reliably identified from the available images, and no image of the back of the shirt has been found, so the sponsor list is not yet complete.",
+    "change": null,
+    "shortLine": "Nedbank on the front"
   },
   {
     "id": "sabah-2026-27-home",

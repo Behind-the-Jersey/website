@@ -725,6 +725,24 @@
     "note": "Official Foundational Nutrition Partner of the U.S. SailGP Team (ussailgpteam.com, 14 Mar 2025). Left unrated for a maintainer: Athletic Greens is a private company founded by Chris Ashenden (ag1-athletic-greens-ownership); its share register isn't public. Its January 2022 round of US$115 million, at a valuation above US$1 billion, was led by Alpha Wave Ventures, the flagship venture fund of Alpha Wave Global, whose chairman Rick Gerson joined the board (Athletic Greens release, Business Wire, 2022-01-25, https://www.businesswire.com/news/home/20220125005425/en/Athletic-Greens-Raises-%24115M-From-Alpha-Wave-Ventures-and-Strategic-Investors-to-Accelerate-Global-Growth-and-Reach-Millions-of-New-Customers). The same day Abu Dhabi's Chimera Capital closed the US$10 billion fund Alpha Wave Ventures II, which it co-manages with Alpha Wave Global; Chimera Capital is part of Royal Group, chaired by Sheikh Tahnoon bin Zayed Al Nahyan, and the fund's investors are 'local and regional' and unnamed (Reuters via Euronews, 2022-01-25, https://www.euronews.com/next/2022/01/25/chimera-funds). Which Alpha Wave fund holds the AG1 stake, and how large it is, isn't published. Whether a company Sheikh Tahnoon controls privately is a state link is the maintainer's call (see colnago, ihc). No human-rights finding against the company found."
   },
   {
+    "id": "agentia-nationala-pentru-sport",
+    "name": "Agenția Națională pentru Sport (National Agency for Sport)",
+    "ownerId": "government-of-romania",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Romania's state sports agency, a public institution set up by government emergency ordinance in 2023. A public body of a state with no sourced record of serious abuses. Nothing found.",
+    "claimIds": [
+      "ans-romanian-government-ownership"
+    ],
+    "aliases": [
+      "ANS",
+      "National Agency for Sport"
+    ],
+    "ownerVerb": "paid for by",
+    "note": "Rating note: propose 'none'. The link: ANS is a Romanian public institution under the Government (claim ans-romanian-government-ownership, Libertatea + the ordinance text published by the sports trade union). State ownership alone is not a tier (METHOD.md), and no UN/NGO/court record of the kind METHOD.md counts was found for the Romanian state, so a public owner here rates 'none'. On the shirt: the ANS mark with the Romanian government crest sits on the lower back of Romania's current O'Neills home shirt (official product photo, O'Neills shop, linked from rugbyromania.ro); sport.gov.ro is on the federation's partner bar."
+  },
+  {
     "id": "aggreko",
     "name": "Aggreko",
     "ownerId": null,
@@ -4108,7 +4126,7 @@
       "bloom-energy-corp-ownership"
     ],
     "aliases": [],
-    "note": "Ownership is sourced (bloom-energy-corp-ownership): Bloom Energy Corp, a NYSE-listed company. Proposed tier: none (see PR)."
+    "note": "Ownership is sourced (bloom-energy-corp-ownership): Bloom Energy Corp is NYSE-listed (Form 10-K FY2025 cover page); the 2026 proxy statement's five-percent holders table names only asset managers (Ameriprise Financial 10.7%, BlackRock 7.9%, The Vanguard Group 6.9%) - no state or state-fund holder in the chain. Earlier investor SK ecoplant (South Korea) sold Class A shares during 2025: the 10-K states 'since July 10, 2025, SK ecoplant is not a related party to us' and 'As of December 31, 2025, SK ecoplant's ownership interest in us was 2.5%' - below 5%, and not a state fund. Rating held at unrated 2026-10-06 (#136): in 2013 a US District Court judge, after a Labor Department Wage and Hour Division investigation, ordered Bloom Energy Corp to pay $31,922 in back wages and an equal amount in liquidated damages to 14 welders brought in from Chihuahua, Mexico and paid about $2.66 an hour in pesos (violations 2010-2012), plus $6,160 in civil penalties for the 'willful nature of the violations found' (US DOL release whd20130204, https://www.dol.gov/newsroom/releases/whd/whd20130204; Mercury News 2013-02-05, https://www.mercurynews.com/2013/02/05/sunnyvale-energy-startup-bloom-energy-penalized-for-bringing-in-mexican-workers-paying-2-66hr-in-pesos/). The company paid and agreed to comply with the FLSA. Maintainer to decide whether this labour finding against a large tech company passes the METHOD.md company test (in the last 20 years). Prior rating removed 2026-09-25 (#279: invented ownership claim)."
   },
   {
     "id": "blot-immobilier",
@@ -5920,13 +5938,13 @@
     "ownerId": "cleveland-cliffs-owner",
     "ownership": "owned",
     "tier": "unrated",
-    "status": "unrated",
+    "status": "being-rated",
     "verdict": null,
     "claimIds": [
       "cleveland-cliffs-ownership"
     ],
     "aliases": [],
-    "note": "Rating removed 2026-09-25: its only claim was an invented ownership record (#279). Ownership traced 2026-10-01 from SEC filings: NYSE-listed (Form 10-K FY2025); the only holder above five percent named in the 2026 proxy statement is BlackRock, Inc. at 7.73%. Tier proposal: none (see pull request)."
+    "note": "Rating removed 2026-09-25: its only claim was an invented ownership record (#279). Ownership traced 2026-10-01 from SEC filings: NYSE-listed (Form 10-K FY2025); the only holder above five percent named in the 2026 proxy statement is BlackRock, Inc. at 7.73%. Tier proposal none (#1278) not accepted 2026-10-05: METHOD.md's company test is unresolved. The NTSB's report RIR-24-06 on the 2023-03-07 death of a Norfolk Southern conductor at a private highway-railroad grade crossing in the Cleveland-Cliffs steel plant in Cleveland, Ohio found: 'Contributing to the accident was the design of the intersection at the private highway-railroad grade crossing preventing adequate sight distance for the driver to be able to determine if it was safe to cross the tracks' (www.ntsb.gov/investigations/AccidentReports/Reports/RIR2406.pdf, opened 2026-10-05); the report says Cleveland-Cliffs afterwards altered the crossing's design. Separately, a Phoenix Services contractor was killed at the Cleveland-Cliffs Burns Harbor plant in August 2026, with Indiana OSHA investigating and no citation located (CBS Chicago, 2026-08-16). Whether the NTSB finding passes the company test for a rating above none is a maintainer's call."
   },
   {
     "id": "clickhouse",
@@ -8001,6 +8019,22 @@
     "note": "Rating note: Ownership is opaque - the site names no legal entity and ebpay.net was unreachable (HTTP 521) when checked 2026-09-28, so the claim rests on the site's own archived about text. No state owner appears anywhere in the site's own material."
   },
   {
+    "id": "ebury",
+    "name": "Ebury",
+    "ownerId": "banco-santander-sa",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Majority-owned (55%) by Banco Santander, S.A., the listed Spanish banking group. Nothing found.",
+    "claimIds": [
+      "ebury-santander-majority"
+    ],
+    "aliases": [
+      "Ebury Partners"
+    ],
+    "note": "Shorts sponsor of Spain's men's and women's rugby XV national teams, three-year deal from April 2026 to 2029 (2Playbook, 29 April 2026)."
+  },
+  {
     "id": "ecolab",
     "name": "Ecolab",
     "ownerId": "ecolab-inc",
@@ -9596,9 +9630,9 @@
     "name": "Foundation Building Materials (FBM)",
     "ownerId": "foundation-building-materials-owner",
     "ownership": "owned",
-    "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Lowe's Companies money - a US public-home-improvement retailer; nothing in its record raises a human-rights concern.",
     "claimIds": [
       "foundation-building-materials-lowes-ownership",
       "lowes-companies-record"
@@ -9606,7 +9640,7 @@
     "aliases": [
       "FBM"
     ],
-    "note": "Acquired by Lowe's Companies, Inc. in October 2025; previously owned by American Securities and CD&R. Tier proposed in #105: none."
+    "note": "Acquired by Lowe's Companies, Inc. in October 2025; previously owned by American Securities and CD&R. Tier proposed in #105: none. Rated none 2026-10-20 from its two checked ownership claims (issue #105)."
   },
   {
     "id": "france-toner",
@@ -13682,6 +13716,23 @@
     "note": "Rating note: Described as majority-owned by Insight Partners; no state stake or serious conduct record identified."
   },
   {
+    "id": "kaufland",
+    "name": "Kaufland",
+    "ownerId": "kaufland",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Kaufland is a retail company of the family-owned German Schwarz Group (with Lidl). No state in the chain, no human-rights finding against the company. Nothing found.",
+    "claimIds": [
+      "kaufland-schwarz-ownership"
+    ],
+    "aliases": [
+      "Kaufland România",
+      "Liga de Rugby Kaufland"
+    ],
+    "note": "Rating note: propose 'none'. The link: Kaufland is one of the two retail companies of the Schwarz Group (claim kaufland-schwarz-ownership, gruppe.schwarz). The Schwarz Group is family-owned (Dieter Schwarz, via the Schwarz Stiftung) — no state in the chain, and no human-rights finding against the company was found. On the shirt: Kaufland's red square logo is the centre-front sponsor of Romania's current O'Neills home shirt (official product photo, O'Neills shop, linked from rugbyromania.ro)."
+  },
+  {
     "id": "kawasaki-heavy-industries",
     "name": "Kawasaki Heavy Industries",
     "ownerId": "kawasaki-heavy-industries-ltd",
@@ -14060,14 +14111,18 @@
   {
     "id": "kpmg",
     "name": "KPMG",
-    "ownerId": null,
-    "ownership": null,
-    "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
-    "claimIds": [],
-    "aliases": [],
-    "note": "Official Partner of SailGP; presenting partner of the Oracle Perth Sail Grand Prix and title partner of the KPMG Sydney Sail Grand Prix (sailgp.com partners overview and 2026 calendar, fetched 2026-09-25)."
+    "ownerId": "kpmg-international-limited",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "The KPMG name belongs to the network of independent member firms affiliated with KPMG International Limited, an English private company limited by guarantee. Nothing found.",
+    "claimIds": [
+      "kpmg-network-structure"
+    ],
+    "aliases": [
+      "KPMG España"
+    ],
+    "note": "Official Partner of SailGP; presenting partner of the Oracle Perth Sail Grand Prix and title partner of the KPMG Sydney Sail Grand Prix (sailgp.com partners overview and 2026 calendar, fetched 2026-09-25). Sleeve sponsor of Spain's men's and women's rugby XV national teams for 2025/26 and 2026/27 (KPMG España press release, 29 October 2025). Rating note: the KPMG network is a structure of legally independent member firms coordinated by KPMG International Limited (limited by guarantee, no shareholders); the Spanish sponsorship is by the member firm KPMG, S.A. No state stake or human-rights finding identified."
   },
   {
     "id": "kraken",
@@ -17296,14 +17351,23 @@
   {
     "id": "nedbank",
     "name": "Nedbank",
-    "ownerId": null,
-    "ownership": null,
+    "ownerId": "nedbank-zimbabwe",
+    "ownership": "owned",
     "tier": "unrated",
     "status": "unrated",
     "verdict": null,
-    "claimIds": [],
-    "aliases": [],
-    "note": "Title sponsor of the Nedbank Golf Challenge (event name, 2026 Race to Dubai schedule). Ownership not traced here."
+    "claimIds": [
+      "nedbank-sables-headline-sponsor",
+      "nedbank-zimbabwe-group-ownership",
+      "nedbank-group-listed",
+      "nedbank-group-oldmutual-stake",
+      "nedbank-group-pic-stake"
+    ],
+    "aliases": [
+      "Nedbank Zimbabwe",
+      "Nedbank Group"
+    ],
+    "note": "Front-of-shirt sponsor of the Zimbabwe Sables, worn at the World Rugby Nations Cup 2026 (official ZRU match-day graphic, 1 July 2026). The brand on the shirt is Nedbank Zimbabwe, Nedbank Group's resident entity in Zimbabwe; Nedbank Group's primary listing is the JSE. Proposed 'none' was not kept: the group's own 2025 Integrated Report names the Public Investment Corporation (SA) - wholly owned by the South African government - as its largest shareholder at 14.9% (December 2025), above METHOD.md's 5% test. Whether that yields 'concern' depends on whether South Africa counts as a state with a record of serious abuses under METHOD.md - a maintainer's decision - so the sponsor is left unrated. Old Mutual's 19.9% stake is as stated for the 2018 unbundling; its current size was not separately sourced, and Old Mutual is not in the group's December 2025 top-10 shareholder table. No human-rights finding of the kind METHOD.md counts was found against Nedbank Zimbabwe, Nedbank Group or Old Mutual. Nedbank's brand name also titles the Nedbank Golf Challenge (event name, 2026 Race to Dubai schedule)."
   },
   {
     "id": "neoleap",
@@ -18431,6 +18495,57 @@
       "omr-automotive-group-record"
     ],
     "aliases": []
+  },
+  {
+    "id": "omv-petrom",
+    "name": "OMV Petrom",
+    "ownerId": "omv-petrom-sa",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "being-rated",
+    "verdict": "Austria's OMV holds 51.2% of OMV Petrom; the Romanian state holds 20.7%; through OMV, Abu Dhabi's ADNOC holds an indirect stake of about 12.8%. Proposed: concern.",
+    "claimIds": [
+      "uae-mass-trial-2024",
+      "adnoc-abu-dhabi-ownership",
+      "omv-petrom-omv-majority",
+      "omv-adnoc-stake",
+      "omv-petrom-romanian-state-stake",
+      "omv-oebag-stake"
+    ],
+    "aliases": [
+      "Petrom",
+      "OMV"
+    ],
+    "ownerVerb": "owned by",
+    "why": {
+      "text": "The name on the back of Romania's shirt belongs to OMV Petrom, which is majority owned by Austria's OMV. Abu Dhabi's state oil company ADNOC owns 24.9% of OMV — about 13% of OMV Petrom — and ADNOC is wholly owned by the Government of Abu Dhabi. In July 2024, a court in Abu Dhabi sentenced 43 people, including human rights defenders, to life in prison after a mass trial that human rights monitors called unfair.",
+      "claimIds": [
+        "uae-mass-trial-2024",
+        "adnoc-abu-dhabi-ownership",
+        "omv-petrom-omv-majority",
+        "omv-adnoc-stake"
+      ],
+      "messageLine": "In 2024, a court in Abu Dhabi gave 43 people, among them human rights defenders, life sentences after a mass trial monitors called unfair.",
+      "status": "draft"
+    },
+    "note": "Rating note: propose 'concern'. The link: the Government of Abu Dhabi reaches OMV Petrom with a stake of about 12.8% (ADNOC 24.9% of OMV × OMV 51.2% of OMV Petrom), above the 5% threshold but without control (claims adnoc-abu-dhabi-ownership, omv-adnoc-stake, omv-petrom-omv-majority). ÖBAG's consortium agreement with ADNOC provides for coordinated behaviour but Austria's ~16% indirect stake and Romania's direct 20.7% (Ministry of Energy) carry no sourced record of serious abuses, so they add nothing to the tier. The record: uae-mass-trial-2024 (HRW + UN experts; July 2024 mass-trial life sentences in Abu Dhabi), ownerIds include government-of-abu-dhabi and uae, both reached through the ADNOC ownership claims. A 5%+ state stake without control with a sourced record -> 'concern'. ON HOLD: proposed 'concern' in PR, pending maintainer review.\n\nOn the shirt: OMV Petrom's wordmark and Petrom logo sit across the upper back of Romania's current O'Neills home shirt (official product photo, O'Neills shop, linked from rugbyromania.ro). OMV Petrom is also on the federation's partner bar (rugbyromania.ro footer, linking omvpetrom.com)."
+  },
+  {
+    "id": "oneills",
+    "name": "O'Neills",
+    "ownerId": "oneills-irish-international-sports-company",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Irish sportswear manufacturer, founded 1918, owned by its managing director Anthony Towell. No state in the chain, no human-rights finding against the company. Nothing found.",
+    "claimIds": [
+      "oneills-towell-ownership"
+    ],
+    "aliases": [
+      "O'Neills Irish International Sports Company",
+      "O'Neills Sportswear"
+    ],
+    "note": "Rating note: propose 'none'. The link: O'Neills Irish International Sports Company Ltd is owned by its managing director Anthony Towell (claim oneills-towell-ownership, rugby.ro, at the signing of the FRR kit partnership at the company's Giurgiu factory). A private Irish company, no state in the chain; no human-rights finding against the company was found. Kit maker of Romania's national rugby team from 2026 to 2028, listed as partner per the convention for kit suppliers."
   },
   {
     "id": "open-sky-group",
@@ -20686,6 +20801,23 @@
     "note": "The French State holds 15.01% of Renault's capital and 21.92% of theoretical voting rights (renault-french-state-stake). France doesn't count as a state with a record of serious abuses under METHOD.md (the maintainers' decision, 30 September 2026), so the stake isn't a link."
   },
   {
+    "id": "renfe",
+    "name": "Renfe",
+    "ownerId": "government-of-spain",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Renfe is Renfe-Operadora, a Spanish public rail entity attached to the Ministry of Transport and Sustainable Mobility. Nothing found.",
+    "claimIds": [
+      "renfe-state-owned-entity"
+    ],
+    "aliases": [
+      "Renfe-Operadora",
+      "Grupo Renfe"
+    ],
+    "note": "'Tren Oficial' of the Spanish rugby selections for 2025-2027 (RFER announcement, 28 October 2024); wordmark above the back numbers on the match shirt."
+  },
+  {
     "id": "reuter",
     "name": "Reuter",
     "ownerId": "reuter-gruppe",
@@ -22884,6 +23016,24 @@
       "Sobha"
     ],
     "note": "ICC Global Partner for ICC Men's events from February 2025 (started with the Men's Champions Trophy 2025); privately held by the Sobha Group of founder-chairman PNC Menon, not state-linked."
+  },
+  {
+    "id": "societe-generale",
+    "name": "Société Générale",
+    "ownerId": "societe-generale",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [
+      "societe-generale-ownership",
+      "societe-generale-discrimination-2025"
+    ],
+    "aliases": [
+      "Societe Generale",
+      "SocGen"
+    ],
+    "note": "French bank listed on Euronext Paris with widely held shares (societe-generale-ownership). On the upper back of all French national rugby teams' shirts under its 2024 'partenaire premium' partnership with the FFR (shirt-back rights for the 01/01/2024-31/12/2027 cycle, News Tank Sport). A September 2025 Paris Court of Appeal finding of discrimination (sex and origin) against the bank is on file (societe-generale-discrimination-2025)."
   },
   {
     "id": "sofi",
@@ -27220,6 +27370,23 @@
       "XO Global"
     ],
     "note": "Vista's digital booking brand (flyxo.com); on car #54's rear-wing endplate and sill in 2026."
+  },
+  {
+    "id": "xp-group",
+    "name": "XP Group",
+    "ownerId": "xp-group",
+    "ownership": null,
+    "tier": "none",
+    "status": "rated",
+    "verdict": "A private oil-and-gas production-enhancement group (formerly Expert Petroleum) backed by the Sukhtian family's GMS Holdings and chaired by Ghiath Sukhtian. No state in the chain, no human-rights finding against the company. Nothing found.",
+    "claimIds": [
+      "xp-gms-ownership"
+    ],
+    "aliases": [
+      "Expert Petroleum",
+      "XP"
+    ],
+    "note": "Rating note: propose 'none'. The link: XP Group is an investment of GMS Holdings, the family office of its chairman Ghiath Sukhtian, who has invested in the company for two decades (claim xp-gms-ownership, The Diplomat Bucharest + XP Group's own board page); a private family office, no state in the chain. The company's site does not state the ownership split — the exact stake is unknown and the claim says only what the sources say. No human-rights finding against the company was found (it advertises methane-emission reduction work; climate/operational records would not count under METHOD.md anyway). On the shirt: the white 'XP' mark with the pendulum graphic on the sleeve of Romania's current O'Neills home shirt matches XP Group's logo ('XP — Towards Sustainable Upstream Operations'), and XP Group (xp-group.com) is on the federation's partner bar (rugbyromania.ro footer)."
   },
   {
     "id": "xplere",

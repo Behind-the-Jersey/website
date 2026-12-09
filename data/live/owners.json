@@ -3850,6 +3850,13 @@
     "note": "Family-owned Dubai holding company owned and managed by the Baker family (gmg.com; SGB Media). Its GMG Sports division's homegrown brands include Sun & Sand Sports."
   },
   {
+    "id": "gms-holdings",
+    "name": "GMS Holdings",
+    "type": "private-company",
+    "parentId": null,
+    "note": "Family office of Ghiath Munir Sukhtian, which he describes as managing all his group's investments, 'a diversified portfolio of nearly $1 billion in global assets' (The Diplomat Bucharest, 12 Jun 2025). Sukhtian is chairman of the board of XP Group (formerly Expert Petroleum)."
+  },
+  {
     "id": "godolphin",
     "name": "Godolphin",
     "type": "private-company",
@@ -3909,6 +3916,13 @@
     "type": "state",
     "country": "UAE",
     "parentId": "uae"
+  },
+  {
+    "id": "government-of-austria",
+    "name": "Government of Austria (Republic of Austria)",
+    "type": "state",
+    "country": "Austria",
+    "parentId": null
   },
   {
     "id": "government-of-bahrain",
@@ -4035,6 +4049,13 @@
     "country": "QA"
   },
   {
+    "id": "government-of-romania",
+    "name": "Government of Romania",
+    "type": "state",
+    "country": "Romania",
+    "parentId": null
+  },
+  {
     "id": "government-of-rwanda",
     "name": "Government of Rwanda",
     "type": "state",
@@ -4055,6 +4076,13 @@
     "name": "Government of Singapore",
     "type": "state",
     "country": "Singapore"
+  },
+  {
+    "id": "government-of-spain",
+    "name": "Government of Spain",
+    "type": "state",
+    "country": "ES",
+    "parentId": null
   },
   {
     "id": "government-of-tianjin",
@@ -5335,6 +5363,14 @@
     "country": "US"
   },
   {
+    "id": "kaufland",
+    "name": "Kaufland",
+    "type": "private-company",
+    "country": "Germany",
+    "parentId": "schwarz-group",
+    "note": "German hypermarket chain, one of the two retail pillars of the family-owned Schwarz Group (with Lidl). Kaufland România S.C.S. is its Romanian subsidiary and sponsors the Romanian rugby federation."
+  },
+  {
     "id": "kawasaki-heavy-industries-ltd",
     "name": "Kawasaki Heavy Industries, Ltd.",
     "type": "listed-company",
@@ -5540,6 +5576,14 @@
     "type": "private-company",
     "parentId": null,
     "country": "Spain"
+  },
+  {
+    "id": "kpmg-international-limited",
+    "name": "KPMG International Limited",
+    "type": "private-company",
+    "country": "United Kingdom",
+    "parentId": null,
+    "note": "English private company limited by guarantee to which the KPMG network's legally independent member firms are affiliated; the RFER sponsorship for 2025/26-2026/27 comes from the Spanish member firm, KPMG, S.A. (kpmg.com/es press release footer, 29 October 2025)."
   },
   {
     "id": "kroger-owner",
@@ -6778,6 +6822,22 @@
     "note": "Holding company through which the founder holds his stake in Grupo Visabeira; wholly owned by Fernando Campos Nunes (Visabeira Relatório & Contas 2025, p. 89 and the shareholders' annex)."
   },
   {
+    "id": "nedbank-group",
+    "name": "Nedbank Group Limited",
+    "type": "listed-company",
+    "country": "South Africa",
+    "parentId": null,
+    "note": "South African banking group with its primary listing on the JSE (2025 Integrated Report). Its largest shareholder at December 2025 was the Public Investment Corporation (SA) at 14.9% (2025 Integrated Report, 'Our top 10 shareholders' table, page 75); Old Mutual held a 19.9% minority stake through Old Mutual Life Assurance Company South Africa Limited (OMLACSA) as stated for the 2018 unbundling, its current size not separately sourced (Old Mutual does not appear in the group's December 2025 top-10 shareholder table)."
+  },
+  {
+    "id": "nedbank-zimbabwe",
+    "name": "Nedbank Zimbabwe Limited",
+    "type": "private-company",
+    "country": "Zimbabwe",
+    "parentId": "nedbank-group",
+    "note": "Nedbank Group's 2025 country-by-country reporting names Nedbank Zimbabwe Limited as its resident entity in Zimbabwe, offering commercial and consumer banking; Nedbank Group's 2025 Integrated Report says the group operates in Zimbabwe through subsidiaries and banks."
+  },
+  {
     "id": "nederlandse-loterij",
     "name": "Nederlandse Loterij B.V.",
     "type": "private-company",
@@ -7190,6 +7250,31 @@
     "parentId": null,
     "country": "Italy",
     "note": "Italian automotive components group founded 1919."
+  },
+  {
+    "id": "omv",
+    "name": "OMV Aktiengesellschaft",
+    "type": "listed-company",
+    "country": "Austria",
+    "via": "ÖBAG (Österreichische Beteiligungs AG), the Austrian state holding company, holds 31.5% of OMV; ADNOC (Abu Dhabi) holds 24.9%",
+    "parentId": "government-of-austria",
+    "note": "OMV's own shareholder-structure page: 31.5% ÖBAG, 24.9% ADNOC, ~0.5% treasury/employee shares, 43.1% free float; ÖBAG is 'the Austrian state-owned holding company managing the investments of the Republic of Austria'. ÖBAG and ADNOC have a consortium agreement providing for coordinated behaviour. Majority owner (51.2%) of OMV Petrom."
+  },
+  {
+    "id": "omv-petrom-sa",
+    "name": "OMV Petrom S.A.",
+    "type": "listed-company",
+    "country": "Romania",
+    "parentId": "omv",
+    "note": "Listed on the Bucharest Stock Exchange (SNP). OMV Aktiengesellschaft holds 51.2%; the Romanian state, through the Ministry of Energy, held 20.7% at end-2025 (OMV Petrom shareholder-information page). Through OMV, the Austrian state (ÖBAG 31.5%) holds an indirect stake of about 16% and Abu Dhabi's ADNOC (24.9% of OMV) about 12.8%."
+  },
+  {
+    "id": "oneills-irish-international-sports-company",
+    "name": "O'Neills Irish International Sports Company Ltd",
+    "type": "private-company",
+    "country": "Ireland",
+    "parentId": null,
+    "note": "Irish sportswear manufacturer founded in 1918, headquartered in Dublin, with production in Dublin and Strabane and a factory in Giurgiu, Romania. rugby.ro names Anthony Towell as Managing Director and owner ('proprietar al companiei')."
   },
   {
     "id": "opap-group",
@@ -8763,7 +8848,7 @@
     "type": "private-company",
     "country": "Germany",
     "parentId": null,
-    "note": "Parent of Lidl and PreZero."
+    "note": "Parent of Lidl, Kaufland and PreZero."
   },
   {
     "id": "scm",
@@ -9184,6 +9269,14 @@
     "country": "Portugal",
     "note": "Portuguese brewer of the Sagres brand; acquired by the Heineken Group in April 2008, which has held 100% control of the company since (SCC's own corporate pages).",
     "parentId": "heineken-nv"
+  },
+  {
+    "id": "societe-generale",
+    "name": "Société Générale",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "France",
+    "note": "French bank listed on Euronext Paris; no controlling shareholder (societe-generale-ownership)."
   },
   {
     "id": "sofi-owner",
@@ -10994,6 +11087,14 @@
     "parentId": null,
     "note": "jersey patch partner of houston-texans (2026-27).",
     "country": "US"
+  },
+  {
+    "id": "xp-group",
+    "name": "XP Group (formerly Expert Petroleum)",
+    "type": "private-company",
+    "country": "Romania",
+    "parentId": "gms-holdings",
+    "note": "Oil-and-gas production-enhancement group founded in 2005 by ex-Schlumberger managers, operating fields in Romania, Ukraine and Venezuela. Its board is chaired by Ghiath Sukhtian (GMS Holdings); The Diplomat Bucharest describes XP Group as an investment made through the Sukhtian family office. The company's site does not state the ownership split. Rebranded from Expert Petroleum to XP Group in 2025."
   },
   {
     "id": "xrg",
