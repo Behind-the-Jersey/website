@@ -1,35 +1,21 @@
 # data/live
 
-Release `data-2026-12-10-ac8744dd` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `ac8744dd`, data updated 2026-12-10. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
+Release `data-2026-12-10-ccdaf644` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `ccdaf644`, data updated 2026-12-10. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
 
-Compared with the data it replaces (`289a13b9`, updated 2026-12-09):
+Compared with the data it replaces (`ac8744dd`, updated 2026-12-10):
 
 | | clubs | kits | sponsors | owners | claims | deals | contacts |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| before | 594 | 578 | 1835 | 1455 | 1452 | 1193 | 230 |
+| before | 594 | 578 | 1838 | 1458 | 1455 | 1193 | 230 |
 | after | 594 | 578 | 1838 | 1458 | 1455 | 1193 | 230 |
 
-## Sponsors added (3)
+## Club levels that change (1)
 
-- TANECO: unrated
-- Tatneft: unrated
-- Tatneft AZS Center: unrated
-
-## Owners added (3)
-
-- TANECO (JSC) (taneco)
-- Tatneft (PJSC) (tatneft)
-- Tatneft-AZS Center (LLC) (tatneft-azs-center)
-
-## Claims added (3)
-
-- taneco-part-of-tatneft-group: TANECO is a company of the Tatneft Group: TANECO's own website describes the company as working to strengthen the Tatneft Group's competitive positions, and Tatneft's official list of group divisions and companies includes AO TANECO.
-- tatneft-azs-center-part-of-tatneft-group: Tatneft's official list of group divisions and companies includes OOO Tatneft-AZS Center.
-- tatneft-tatarstan-stake: Tatneft's own shareholder-structure page names AO Svyazinvestneftekhim as holder of 27.23% of its authorized capital (29.07% of voting shares); Svyazinvestneftekhim's own site says the Republic of Tatarstan is its sole shareholder; and Tatneft's Articles of Association state that the Republic of Tatarstan can exercise a special right ("golden share") over the company.
+- [Manchester United Women](https://behind-the-jersey.org/clubs/manchester-united-w/) (Women's Super League): Not rated yet → **Clean**
 
 ## Clubs whose kits change (1)
 
-- [Ak Bars Kazan](https://behind-the-jersey.org/clubs/ak-bars-kazan/)
+- [Manchester United Women](https://behind-the-jersey.org/clubs/manchester-united-w/)
 
 ## Warnings (79)
 
