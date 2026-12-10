@@ -9859,6 +9859,15 @@
     "via": "member of the Anritsu Group since January 2022 (takasago-ss.co.jp company profile)"
   },
   {
+    "id": "taneco",
+    "name": "TANECO (JSC)",
+    "type": "private-company",
+    "parentId": "tatneft",
+    "country": "Russia",
+    "via": "company of the Tatneft Group (TANECO's own site; Tatneft's official list of group divisions and companies)",
+    "note": "Tatneft Group's refining complex in Nizhnekamsk. Official sponsor of HC Ak Bars Kazan per the club site's live sponsor data."
+  },
+  {
     "id": "tappoo-group",
     "name": "Tappoos Group of Companies (Tappoo Pte Limited)",
     "type": "private-company",
@@ -9895,6 +9904,24 @@
     "country": "India",
     "parentId": null,
     "note": "Principal investment holding company of the Tata group. Its Annual Report 2024-25 describes the group's structure as 'largely held by philanthropic trusts'; it holds 71.76% of listed Tata Consultancy Services (claim tcs-tata-sons-ownership)."
+  },
+  {
+    "id": "tatneft",
+    "name": "Tatneft (PJSC)",
+    "type": "listed-company",
+    "parentId": "republic-of-tatarstan",
+    "country": "Russia",
+    "via": "AO Svyazinvestneftekhim (sole shareholder: the Republic of Tatarstan) holds 27.23% of charter capital (29.07% of voting shares); the Republic of Tatarstan also holds a 'golden share' over the company under its Articles of Association",
+    "note": "Listed on the Moscow Exchange. General sponsor of HC Ak Bars Kazan; the wordmark is on the front of the 2026/27 home jersey. The club is operated by LLC SKP \"Tatneft - Ak Bars\", owned by Tatneft (Stavka TV, 2026)."
+  },
+  {
+    "id": "tatneft-azs-center",
+    "name": "Tatneft-AZS Center (LLC)",
+    "type": "private-company",
+    "parentId": "tatneft",
+    "country": "Russia",
+    "via": "listed as OOO \"Tatneft-AZS Center\" in Tatneft's official list of group divisions and companies",
+    "note": "Tatneft Group filling-station business; official sponsor of HC Ak Bars Kazan per the club site's live sponsor data (link azs.tatneft.ru, which rejects scripted access with HTTP 401)."
   },
   {
     "id": "tbc-bank-group",
