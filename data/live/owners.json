@@ -429,6 +429,14 @@
     "note": "Russian businessman; in April 2022 became sole owner of Pin-Up.ru, the company named as owner on fon.bet. Ex-husband of Prime Minister Mikhail Mishustin's sister (The Bell) - a personal connection, not a state stake."
   },
   {
+    "id": "alexia-keglevich",
+    "name": "Alexia Keglevich",
+    "type": "private-company",
+    "parentId": null,
+    "country": "Argentina",
+    "note": "Argentine travel-assistance entrepreneur; founder and CEO of PAX Assistance, per the company's own About page (paxassistance.com/cl/quienes-somos). Personal/founder ownership, treated as a private owner, not a state."
+  },
+  {
     "id": "alfa-bank",
     "name": "Alfa-Bank (AO ALFA-BANK)",
     "type": "private-company",
@@ -1848,6 +1856,14 @@
     "via": "Wholly state-owned company established in the PRC, per the definitions section of Greentown China's 2026 interim report (HKEX filing)"
   },
   {
+    "id": "ccu-sa",
+    "name": "CCU S.A. (Compañía Cervecerías Unidas)",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "Chile",
+    "note": "Chilean beverage group listed on the Santiago exchange. Its Memoria Integrada 2025 lists Cervecería Kunstmann S.A. with a total participation of 50.0007% in 2025."
+  },
+  {
     "id": "cdt-equipamentos",
     "name": "CDT Equipamentos Desportivos, Lda",
     "type": "private-company",
@@ -2910,6 +2926,14 @@
     "note": "NYSE: DXC."
   },
   {
+    "id": "dynasty-sport-ltd",
+    "name": "Dynasty Sport Limited",
+    "type": "private-company",
+    "country": "New Zealand",
+    "note": "NZ company number 6940613, Takapuna, Auckland. Sole director and sole shareholder (100,000 of 100,000 shares) is Peter Anthony Rakich, per the New Zealand Companies Office. No parent.",
+    "parentId": null
+  },
+  {
     "id": "dynisma-owner",
     "name": "Dynisma Ltd",
     "type": "private-company",
@@ -3237,6 +3261,14 @@
     "country": "IL"
   },
   {
+    "id": "euronet-worldwide",
+    "name": "Euronet Worldwide, Inc.",
+    "type": "listed-company",
+    "country": "United States",
+    "note": "Listed on the Nasdaq Global Select Market (common stock, symbol EEFT); headquarters Leawood, Kansas. Payments company; its Money Transfer segment includes Ria Money Transfer, Xe and Dandelion (FY2025 Form 10-K).",
+    "parentId": null
+  },
+  {
     "id": "euronics-international",
     "name": "Euronics International",
     "type": "private-company",
@@ -3306,6 +3338,14 @@
     "note": "Amsterdam sustainable-smartphone company. Its shareholders include Invest-NL, the ABN AMRO Sustainable Impact Fund, Quadia, DALHAP, DOEN Participaties and PDENH, which invested €49 million in January 2023 (fairphone-ownership)."
   },
   {
+    "id": "falabella-sa",
+    "name": "Falabella S.A.",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "Chile",
+    "note": "Chilean retail group listed on the Santiago exchange. Its Memoria Anual 2025 lists Sodimac S.A. (Chile, RUT 96.792.430-K) among its subsidiaries with 100% ownership."
+  },
+  {
     "id": "fanatics",
     "name": "Fanatics, Inc. (private; owns Topps)",
     "type": "private-company",
@@ -3343,6 +3383,14 @@
     "country": "France",
     "note": "La Française des Jeux (FDJ United), listed on Euronext Paris since 21 November 2019. As at 30 June 2025 the French State held 21.1%; the appointment of its chairman and chief executive is subject to approval by the French budget and economy ministers.",
     "parentId": "french-state"
+  },
+  {
+    "id": "federal-pacific-group",
+    "name": "Federal Pacific Group (Federal Pacific Insurance)",
+    "type": "private-company",
+    "country": "Samoa",
+    "note": "Regional insurer founded in Apia in 1999; offices in Samoa, Tonga, Cook Islands, Timor-Leste and Vanuatu, support office in Auckland, NZ. The group describes itself as privately owned; its own site and Cook Islands News name founder Alistair Hutchison (died before July 2024) and chairman, his son Papalii Alan Hutchison. No corporate register is publicly searchable for Samoa, so shareholdings are not documented.",
+    "parentId": null
   },
   {
     "id": "federal-republic-of-germany",
@@ -4919,6 +4967,14 @@
     "note": "London-listed online trading and investments group (IGG). On 8 July 2026 it proposed establishing a new Group holding company as part of its strategic review (iggroup.com press releases)."
   },
   {
+    "id": "ih-carruthers-ltd",
+    "name": "I.H.Carruthers Ltd (Eveni Carruthers)",
+    "type": "private-company",
+    "country": "Samoa",
+    "note": "Apia department-store and apparel company founded in 1929 by Irving 'Eveni' Carruthers; per its own site it is a family company managed by the founder's fourth generation. Brands include Eveni Pacific (Elei apparel), Eveni Kids, KokoPacific, EveniSport and Eveni school uniforms. No shareholding listing is publicly searchable for Samoa.",
+    "parentId": null
+  },
+  {
     "id": "iko-industries",
     "name": "IKO Industries",
     "type": "private-company",
@@ -4942,6 +4998,14 @@
     "country": "Italy",
     "parentId": null,
     "note": "Industrial holding listed on the Milan Stock Exchange; controls the Piaggio Group (Piaggio Group FAQ, checked 2026-10-03). No state stake found."
+  },
+  {
+    "id": "inchcape-plc",
+    "name": "Inchcape plc",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "United Kingdom",
+    "note": "London-listed car distributor. In Chile it distributes GWM (Great Wall Motor) through Vehículos de Trabajo S.A., per the footer of the GWM Chile site (gwm.cl), which calls Inchcape the authorised distributor of Great Wall Motors Chile."
   },
   {
     "id": "indeed-inc",
@@ -5218,6 +5282,14 @@
     "parentId": "government-of-saudi-arabia"
   },
   {
+    "id": "johnson-health-tech",
+    "name": "Johnson Health Tech Co., Ltd.",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "Taiwan",
+    "note": "Taiwanese fitness-equipment group (Taichung); Matrix Fitness is its commercial brand, per the company's own site."
+  },
+  {
     "id": "joie-holding-co",
     "name": "Joie Holding Co. Ltd",
     "type": "private-company",
@@ -5282,7 +5354,8 @@
     "name": "Judi Health",
     "type": "private-company",
     "parentId": null,
-    "note": "jersey patch partner of charlotte-hornets (2026-27).",
+    "note": "jersey patch partner of charlotte-hornets (2026-27). Private, venture-backed US health-technology company (September 2025 valuation reported at $3.25bn by Forbes via Managed Healthcare Executive). The Capital Rx brand on NYCFC's right sleeve is its transparent-PBM offering; in July 2026 the company renamed that PBM brand Judi Rx (Judi Health press release, 2026-07-15). No state or state fund found among its disclosed investors; its named 2025 round participants were Wellington Management, General Catalyst, Generation Investment Management, Growth Equity at Goldman Sachs Alternatives, 9Yards Capital, B Capital, Edison Partners, Prime Health Investments and Transformation Capital (company release, 2025-09-23).",
+    "via": "Founded in late 2017 by CEO AJ Loiacono and CTO Ryan Kelly; rebranded from Capital Rx, Inc. to Judi Health in September 2025 after a $400 million funding round led by Wellington Management and General Catalyst",
     "country": "US"
   },
   {
@@ -7440,6 +7513,14 @@
     "note": "Ankara holding (PASİFİK HOLDİNG ANONİM ŞİRKETİ) with an IPO prospectus on its investor-relations site. Its shareholder table lists Fatih Erdoğan, Abdulkerim Fırat and Mehmet Erdoğan with 26.67% each and 19.99% in holdings below 5%; Fatih Erdoğan chairs the board."
   },
   {
+    "id": "paulmann-family",
+    "name": "Paulmann family",
+    "type": "private-company",
+    "parentId": null,
+    "country": "Chile",
+    "note": "The shopkeeper family behind Cencosud. The family's stake is held through the London-registered PK One Limited (52.15% of Cencosud S.A. at 30 June 2026, per Cencosud's own shareholder page); The Clinic reported in May 2023 that PK One was created by the Paulmanns as the new control vehicle, with Horst Paulmann and his three eldest children as its directors."
+  },
+  {
     "id": "payabl-group",
     "name": "payabl. group",
     "type": "private-company",
@@ -8085,6 +8166,14 @@
     "parentId": null,
     "note": "Named per Forbes company profile (opened 2026-10-01): privately held, headquartered in Tulsa, Oklahoma; no state or state fund in the ownership chain.",
     "country": "US"
+  },
+  {
+    "id": "quinenco-sa",
+    "name": "Quiñenco S.A.",
+    "type": "listed-company",
+    "parentId": null,
+    "country": "Chile",
+    "note": "Chilean conglomerate listed on the Santiago exchange, part of the Luksic group. Its own page states Quiñenco controls Banco de Chile through LQ Inversiones Financieras S.A. (LQIF), held 50/50 with Citigroup, and LQIF held 51.2% of the voting and economic rights in Banco de Chile at 31 December 2025."
   },
   {
     "id": "quinta-de-lemos",

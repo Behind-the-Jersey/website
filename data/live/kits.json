@@ -24326,15 +24326,50 @@
         "sponsorId": "etihad-airways",
         "placement": "front",
         "source": {
-          "name": "nycfc.com",
-          "date": "2026-07-01",
-          "url": "https://www.nycfc.com/news/the-all-nations-kit-new-york-city-fc-unveil-new-secondary-kit"
+          "name": "FOR SOCCER",
+          "date": "2026-02-17",
+          "url": "https://www.forsoccer.com/insight/2026-mls-jersey-sponsors/",
+          "quote": "New York City FC Etihad Airways Travel",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "Front-of-jersey table of For Soccer's 2026 MLS jersey-sponsor survey (checked via the Wayback capture of 2026-06-16; the live page answered slowly for scripts). The home shirt is the Excelsior Kit, unveiled 2025-02-12 and worn for the 2025 and 2026 seasons (club launch: https://www.newyorkcityfc.com/news/new-york-city-fc-launches-2025-home-jersey-celebrating-the-team-s-10th-anniversary); its launch story does not name the front sponsor."
+        }
+      },
+      {
+        "sponsorId": "capital-rx",
+        "placement": "sleeve",
+        "source": {
+          "name": "New York City FC – New York City FC and Capital Rx Announce Sleeve Partnership",
+          "date": "2024-02-06",
+          "url": "https://www.newyorkcityfc.com/news/new-york-city-fc-and-capital-rx-announce-sleeve-partnership",
+          "quote": "The Capital Rx logo will be featured on the right sleeve of NYCFC First Team kits",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          },
+          "note": "Multi-year deal announced 2024-02-06 (date per PR Newswire's release of the same announcement; the club page itself shows no date). For Soccer's 2026 MLS jersey-sponsor survey confirms Capital Rx on NYCFC's right sleeve for the 2026 season."
+        }
+      },
+      {
+        "sponsorId": "apple-tv",
+        "placement": "sleeve",
+        "source": {
+          "name": "FOR SOCCER",
+          "date": "2026-02-17",
+          "url": "https://www.forsoccer.com/insight/2026-mls-jersey-sponsors/",
+          "quote": "media partner Apple, once again, will be on the left sleeve of every jersey",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
         }
       }
     ],
-    "sponsorsComplete": false,
+    "sponsorsComplete": true,
     "change": null,
-    "summary": "All MLS clubs wear Adidas; Apple TV is on the left sleeve of every kit."
+    "summary": "All MLS clubs wear Adidas; Apple TV is on the left sleeve of every kit. Etihad Airways fronts the Excelsior Kit, with Capital Rx on the right sleeve."
   },
   {
     "id": "new-york-giants-2026-27-home",
@@ -29861,6 +29896,142 @@
     "shortLine": "PICTON Investments on the front"
   },
   {
+    "id": "rugby-chile-2026-27-home",
+    "clubId": "rugby-chile",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "2026/27",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "banco-de-chile",
+        "placement": "front",
+        "source": {
+          "name": "Rugby Chile (rugbychile.cl): Cóndores y Manque presentan nueva indumentaria de Marathon en Torre Titanium",
+          "date": "2026-06-19",
+          "url": "https://www.rugbychile.cl/2026/06/19/condores-y-manque-presentan-nueva-indumentaria-de-marathon-en-torre-titanium/",
+          "quote": "Chile Rugby realizó este jueevs en Torre Titanium la presentación oficial de la nueva indumentaria de Los Cóndores y Manque",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "Chile Rugby's kit launch; the official render on the page shows the gothic 'Banco de Chile' wordmark across the front, as do the official store's product renders ('Camiseta Los Cóndores Oficial 2026', tiendachilerugby.cl — rate-limited to scripts) and Nations Cup match photos (Agencia Uno via prensafutbol.cl, 4 July 2026). The deal continues: Banco de Chile renewed as official main sponsor in June 2024 ('hemos decidido extender nuestro vínculo'): https://www.rugbychile.cl/2024/06/12/banco-de-chile-renueva-alianza-con-la-seleccion-chilena-de-rugby-para-seguir-impulsando-este-deporte-en-el-pais/"
+        }
+      },
+      {
+        "sponsorId": "gwm",
+        "placement": "front",
+        "source": {
+          "name": "GWM Chile (gwm.cl): GWM y Chile Rugby: tres años de patrocinio y vamos por más",
+          "date": "2026-03-09",
+          "url": "https://www.gwm.cl/blog/chile-rugby-gwm/",
+          "quote": "Tras tres años de trabajo conjunto, se oficializó la renovación del acuerdo con la Federación de Rugby de Chile",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "GWM's own blog on the renewed sponsorship. The small 'GWM' badge sits at the upper chest, above the crest, in the official store product renders (tiendachilerugby.cl, 'Camiseta Los Cóndores Oficial 2026') and in Nations Cup 2026 match and warm-up photos (Agencia Uno via prensafutbol.cl, 4 July 2026; chile.rugby)."
+        }
+      },
+      {
+        "sponsorId": "pax-assistance",
+        "placement": "sleeve",
+        "source": {
+          "name": "Prensa Fútbol: Se hicieron respetar en el Estadio Nacional (photos: Ernesto Guevara / Agencia Uno)",
+          "date": "2026-07-04",
+          "url": "https://www.prensafutbol.cl/los-condores-vencieron-de-local-a-rumania/",
+          "quote": "Los Cóndores de Chile superaron por 48-31 a Rumania en la primera fecha de la Nations Cup",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "The Agencia Uno match photos (4 July 2026, Estadio Nacional) show the white 'pax assistance' mark on the right sleeve. The same mark appears on the official store renders of the shirt (tiendachilerugby.cl) and the 'pax ... WITH ASSISTANCE' logo file is hosted on the chile.rugby sponsor wall (pax-1J5-EN-ALTA-CON-ASSISTANCE.png). PAX operates in Chile as PAX Assistance Chile SpA."
+        }
+      },
+      {
+        "sponsorId": "cencosud",
+        "placement": "back",
+        "source": {
+          "name": "Rugby Chile (rugbychile.cl): Cencosud se convierte en nuevo auspiciador oficial de la Selección Nacional de Rugby",
+          "date": "2026-03-19",
+          "url": "https://www.rugbychile.cl/2026/03/19/cencosud-se-convierte-en-nuevo-auspiciador-oficial-de-la-seleccion-nacional-de-rugby/",
+          "quote": "Cencosud anunció que se convierte en el nuevo auspiciador oficial de la Selección Nacional de Rugby de Chile",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "Chile Rugby's own announcement. The June kit-launch article on rugbychile.cl adds that Cencosud is 'representados en la camiseta', and the player-version product photos ('Camiseta Los Cóndores Oficial 2026 Player', marathon.cl) show 'cencosud' above the number space on the back."
+        }
+      },
+      {
+        "sponsorId": "kunstmann",
+        "placement": "back",
+        "source": {
+          "name": "Marathon Chile (marathon.cl): Camiseta Los Cóndores Oficial 2026 Player (product photos)",
+          "date": "2026-10-04",
+          "url": "https://www.marathon.cl/marcas/otras_marcas/marathon_sports/camiseta-los-c%C3%B3ndores-oficial-2026-player/068cmc04880rmzm/11074725002.html",
+          "quote": "Camiseta Los Cóndores Oficial 2026 Player",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "Undated listing of the kit supplier; date is the day it was opened. The back product photo shows the white 'kunstmann' wordmark with 'LAGER SIN ALCOHOL' across the lower back. Agencia Uno match photos (prensafutbol.cl, 4 July 2026) show the same hem mark in play. Chile Rugby also hosts the Kunstmann logo on its site's sponsor wall (ChR_WebLogoBlanco_kunstmann.png)."
+        }
+      },
+      {
+        "sponsorId": "sodimac",
+        "placement": "shorts",
+        "source": {
+          "name": "Prensa Fútbol: Se hicieron respetar en el Estadio Nacional (photos: Ernesto Guevara / Agencia Uno)",
+          "date": "2026-07-04",
+          "url": "https://www.prensafutbol.cl/los-condores-vencieron-de-local-a-rumania/",
+          "quote": "Los Cóndores de Chile superaron por 48-31 a Rumania en la primera fecha de la Nations Cup",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "The match photos show the white Sodimac 'house' icon on the front of the shorts. The composite house + 'SODIMAC' logo is hosted on chile.rugby's sponsor wall (file 3-SODIMAC.png), identifying the icon as Sodimac."
+        }
+      },
+      {
+        "sponsorId": "matrix-fitness",
+        "placement": "shorts",
+        "source": {
+          "name": "Radio Cooperativa: Inauguraron en Chile el gimnasio de rugby más moderno de Sudamérica",
+          "date": "2026-01-22",
+          "url": "https://www.cooperativa.cl/noticias/deportes/rugby/los-condores/inauguraron-en-chile-el-gimnasio-de-rugby-mas-moderno-de-sudamerica/2026-01-22/002839.html",
+          "quote": "inauguró el Gimnasio Chile Rugby, un centro de entrenamiento más moderno de Sudamérica en el marco de la alianza entre Matrix Fitness y Chile Rugby",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "English: Chile Rugby inaugurated its gym within the Matrix Fitness-Chile Rugby alliance. 'MATRIX FITNESS' lettering appears on the front of the shorts in Agencia Uno match photos (prensafutbol.cl, 4 July 2026)."
+        }
+      },
+      {
+        "sponsorId": "marathon-sports",
+        "placement": "partner",
+        "source": {
+          "name": "Rugby Chile (rugbychile.cl): Cóndores y Manque presentan nueva indumentaria de Marathon en Torre Titanium",
+          "date": "2026-06-19",
+          "url": "https://www.rugbychile.cl/2026/06/19/condores-y-manque-presentan-nueva-indumentaria-de-marathon-en-torre-titanium/",
+          "quote": "Marathon es actualmente parte de la indumentaria oficial del rugby chileno, con líneas asociadas a Cóndores, Selknam y la colección urbana de Chile Rugby",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          },
+          "note": "Kit maker, listed as partner per the convention for kit suppliers. The official store products are branded 'Marathon' and its chest, collar and shorts marks appear in the store renders and match photos. The shirt is made in Ecuador (marathon.cl product data)."
+        }
+      }
+    ],
+    "sponsorsComplete": true,
+    "summary": "Chile's 2026 Marathon home shirt (Torres del Paine red graphic), launched 19 June 2026 and worn in the Nations Cup and the Americas Rugby Championship. Front: 'Banco de Chile' gothic wordmark, small 'GWM' badge at the upper chest, Marathon maker's mark on the right chest. Right sleeve: 'pax assistance'; the left sleeve carries the Nations Cup 2026 competition badge, which is a tournament mark, not a sponsor. Back: 'cencosud' above the number and 'kunstmann LAGER SIN ALCOHOL' at the hem, Marathon at the collar. Shorts: the white Sodimac house icon, 'MATRIX FITNESS' lettering and Marathon marks. Socks carry no legible sponsor mark in the match and product photos checked.",
+    "change": null,
+    "shortLine": "Banco de Chile on the front, GWM chest, cencosud and Kunstmann on the back"
+  },
+  {
     "id": "rugby-england-2026-27-home",
     "clubId": "rugby-england",
     "season": "2026-27",
@@ -30514,6 +30685,113 @@
     "summary": "Romania's current home shirt is made by O'Neills, which became the federation's technical partner for three seasons (2026-2028) in November 2025 after 15 years with other suppliers. The official product photos on O'Neills' shop (linked from rugbyromania.ro) show Kaufland centre front, OMV Petrom across the upper back, the state sports agency Agenția Națională pentru Sport on the lower back and XP Group on the left sleeve; a Rugby Europe competition patch sits on the right sleeve. The official photo of the match shorts shows only the federation crest and the O'Neills logo — no commercial sponsor. Nothing found on any sponsor; OMV Petrom's Abu Dhabi connection (~13% indirect stake via ADNOC in OMV) is proposed at concern.",
     "change": null,
     "shortLine": "Kaufland on the front"
+  },
+  {
+    "id": "rugby-samoa-2026-27-home",
+    "clubId": "rugby-samoa",
+    "season": "2026-27",
+    "kitType": "home",
+    "periodLabel": "2026/27",
+    "periodFrom": "2026-27",
+    "periodTo": "2026-27",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "fedpac-insurance",
+        "placement": "front",
+        "source": {
+          "name": "Samoa Observer: 'Federal Pacific commits $3M to Lakapi Samoa'",
+          "date": "2026-05-08",
+          "url": "https://www.samoaobserver.ws/category/samoa/119861",
+          "quote": "Federal Pacific Insurance Samoa has committed $3 million over the next two years as the major sponsor of Lakapi Samoa",
+          "note": "Major sponsor of Lakapi Samoa, covering Manu Samoa, from May 2026. The 'FEDPAC INSURANCE' logo sits centre-front of the 2026 home jersey, visible at full resolution on the official Dynasty Sport product images (dynastysport.co.nz/products/manu-samoa-adults-2026-replica-home-jersey, front and angled views) and in Samoa Observer Nations Cup match photos of 12 and 19 July 2026.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "ria-money-transfer",
+        "placement": "sleeve",
+        "source": {
+          "name": "Samoa Observer: 'Discipline costs Samoa as Romania claim first Nations Cup win'",
+          "date": "2026-07-19",
+          "url": "https://www.samoaobserver.ws/category/sport/121013",
+          "quote": "Romania secured its first Nations Cup win with a 38-37 result at Estadio Charrúa in Montevideo, Uruguay",
+          "note": "The match photos published with this Samoa Observer Nations Cup report (World Rugby photography) show the white 'ria Money Transfer' logo on the sleeves of the blue home jersey; the logo is also on both sleeves of the official replica images at dynastysport.co.nz/products/manu-samoa-adults-2026-replica-home-jersey (text wraps the sleeve edge). Lakapi Samoa's sponsors page (lakapisamoa.com/sponsors) lists Ria, logo file 'Ria_Secondary_Logo_Descriptor_Color_RGB.png' linking to riamoneytransfer.com.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "matniuel",
+        "placement": "back",
+        "source": {
+          "name": "Samoa Observer: 'Discipline costs Samoa as Romania claim first Nations Cup win'",
+          "date": "2026-07-19",
+          "url": "https://www.samoaobserver.ws/category/sport/121013",
+          "quote": "Romania secured its first Nations Cup win with a 38-37 result at Estadio Charrúa in Montevideo, Uruguay",
+          "note": "The match photos published with this Samoa Observer Nations Cup report (World Rugby photography) show the script logo 'Matniuel Est 2011' under the number on the upper back of the home jersey; the same logo appears on the back view of the official replica images at dynastysport.co.nz/products/manu-samoa-adults-2026-replica-home-jersey. Matniuel is a screen-printing and signs business in Apia, est. 2011, also listed on lakapisamoa.com/sponsors.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "coca-cola",
+        "placement": "shorts",
+        "source": {
+          "name": "Samoa Observer: 'Discipline costs Samoa as Romania claim first Nations Cup win'",
+          "date": "2026-07-19",
+          "url": "https://www.samoaobserver.ws/category/sport/121013",
+          "quote": "Romania secured its first Nations Cup win with a 38-37 result at Estadio Charrúa in Montevideo, Uruguay",
+          "note": "The match photos published with this Samoa Observer Nations Cup report (World Rugby photography) show the red 'Coca-Cola' script logo on the back of the left leg of the white match shorts. Coca-Cola (and Powerade) logos are also listed on lakapisamoa.com/sponsors.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "eveni-pacific",
+        "placement": "shorts",
+        "source": {
+          "name": "Samoa Observer: 'Discipline costs Samoa as Romania claim first Nations Cup win'",
+          "date": "2026-07-19",
+          "url": "https://www.samoaobserver.ws/category/sport/121013",
+          "quote": "Romania secured its first Nations Cup win with a 38-37 result at Estadio Charrúa in Montevideo, Uruguay",
+          "note": "The match photos published with this Samoa Observer Nations Cup report (World Rugby photography) show the Eveni Pacific logo (green palm frond over script 'Eveni') on the white match shorts; a small green logo in the same position is visible on the front view in the Samoa Observer's 12 July 2026 report photo of the Samoa v Georgia Siva Tau. The logo matches the 'eveni.png' logo on lakapisamoa.com/sponsors.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "dynasty-sport",
+        "placement": "partner",
+        "source": {
+          "name": "Talamua Online: 'Lakapi Samoa Launches New Kit Partnership with Dynasty Sport'",
+          "date": "2025-07-11",
+          "url": "https://talamua.com/?p=45854",
+          "quote": "Lakapi Samoa has signed a three-year partnership with Dynasty Sport, that is now the official apparel partner for Manu Samoa from 2025 to 2027",
+          "note": "Kit maker, not a shirt sponsor; listed as partner per the convention for kit suppliers. Dynasty Sport's own shop sells the 'Manu Samoa Adults 2026 Replica Home Jersey' and its August 2026 blog post '2026 Manu Samoa Range' calls Dynasty 'the Official Apparel Partner of Lakapi Samoa'.",
+          "checked": {
+            "on": "2026-10-04",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      }
+    ],
+    "sponsorsComplete": true,
+    "change": null,
+    "summary": "The 2026 home jersey (blue, made by Dynasty Sport, official apparel partner of Manu Samoa 2025-2027) carries FedPac Insurance centre-front, the Ria Money Transfer logo on both sleeves and the script logo 'Matniuel Est 2011' under the number on the upper back; the white match shorts carry Coca-Cola and Eveni Pacific leg logos and the Samoa flag patch sits at the back of the neck (not a sponsor). Every placement checked: official Dynasty Sport replica product images at full resolution (front, angled and back views) and World Rugby match photos published with the Samoa Observer's Nations Cup 2026 reports (Siva Tau front view vs Georgia, 12 July; try-celebration back view vs Romania, 19 July).",
+    "headline": "The shirt is {level}: FedPac Insurance on the front, Ria Money Transfer on the sleeves, Matniuel on the back, Coca-Cola and Eveni on the shorts. Dynasty Sport made the kit.",
+    "shortLine": "FedPac front, Ria sleeves, Matniuel back, Coca-Cola + Eveni shorts"
   },
   {
     "id": "rugby-scotland-2026-27-home",

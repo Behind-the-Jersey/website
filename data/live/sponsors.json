@@ -3145,6 +3145,20 @@
     "note": "Cooperative credit bank based in the province of Lecce (Parabita/Matino). Lecce's sleeve sponsor; its own site confirms the role for 2026/2027, and the club's 2023 release said the BPP mark appears on the sleeves of the match shirts."
   },
   {
+    "id": "banco-de-chile",
+    "name": "Banco de Chile",
+    "ownerId": "quinenco-sa",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Controlled by Quiñenco (LQIF holds 51.2% of voting and economic rights). Nothing found.",
+    "claimIds": [
+      "quinenco-banco-de-chile-ownership"
+    ],
+    "aliases": [],
+    "note": "Rating note: front-of-shirt main sponsor of Chile's national rugby team ('main sponsor' since December 2022, renewed June 2024 per rugbychile.cl). Ownership per Quiñenco's own page (claim quinenco-banco-de-chile-ownership): LQIF, held 50/50 by Quiñenco (Luksic group) and Citigroup. No state stake and no qualifying human-rights record identified for the bank or its owners."
+  },
+  {
     "id": "banco-di-sardegna",
     "name": "Banco di Sardegna",
     "ownerId": "bper-banca",
@@ -5028,6 +5042,24 @@
     "note": "Re-rated 2026-09-27 (docs/rating-review-2026-09-27.md): was concern; its record (fines, settlements, financing) is not a human-rights finding (METHOD.md)."
   },
   {
+    "id": "capital-rx",
+    "name": "Capital Rx",
+    "ownerId": "judi-health-owner",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Capital Rx is the pharmacy-benefit brand of Judi Health (formerly Capital Rx, Inc.), a private US health-technology company founded by AJ Loiacono and Ryan Kelly; its 2025 funding round was led by Wellington Management and General Catalyst. Nothing found.",
+    "claimIds": [
+      "judi-health-ownership"
+    ],
+    "aliases": [
+      "Capital Rx",
+      "Cap Rx",
+      "Judi Rx"
+    ],
+    "note": "NYCFC's Official Sleeve Partner since February 2024 (multi-year deal; logo on the right sleeve of first-team kits). The company rebranded as Judi Health in September 2025 and renamed the Capital Rx PBM brand Judi Rx in July 2026, but the 2026 jersey still carries Capital Rx (For Soccer's 2026 MLS jersey-sponsor survey and Blinkfire's April 2026 roundup). No human-rights finding against the company found (searched 4 Oct 2026); largest named investors are US and UK asset managers, no state or state fund among them."
+  },
+  {
     "id": "carlac-minerals",
     "name": "Carlac Minerals",
     "ownerId": null,
@@ -5391,6 +5423,22 @@
     ],
     "aliases": [],
     "note": "Rating note for maintainer: CELSIUS is a brand owned by Celsius Holdings, Inc. (per the Aston Martin Aramco partner page); also a 4Aces GC partner (livgolf.com/4aces-gc, fetched 2026-09-25). Shareholders checked 2026-10-03 (celsius-holdings-shareholders): the greater-than-5% holders per the 2026 proxy are private individuals, a family holding company and asset managers; no state or state-fund holder, no qualifying human-rights finding found in this run."
+  },
+  {
+    "id": "cencosud",
+    "name": "Cencosud",
+    "ownerId": "paulmann-family",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Controlled by the Paulmann family (PK One Limited, 52.15%). Nothing found.",
+    "claimIds": [
+      "cencosud-paulmann-ownership"
+    ],
+    "aliases": [
+      "Cencosud S.A."
+    ],
+    "note": "Rating note: 'cencosud' on the upper back of Chile's current rugby shirt (player-version product photos; Cencosud became official sponsor of Chile Rugby in March 2026). Ownership: Paulmann family through PK One Limited (claim cencosud-paulmann-ownership). No state stake and no qualifying human-rights record identified."
   },
   {
     "id": "cenomi",
@@ -7889,6 +7937,22 @@
     ]
   },
   {
+    "id": "dynasty-sport",
+    "name": "Dynasty Sport",
+    "ownerId": "dynasty-sport-ltd",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Owned by Dynasty Sport Limited (NZ), whose sole shareholder is Peter Anthony Rakich. Nothing found.",
+    "claimIds": [
+      "dynasty-sport-ownership"
+    ],
+    "aliases": [
+      "Dynasty Sport NZ"
+    ],
+    "note": "Kit maker of Manu Samoa (three-year apparel partnership 2025-2027, Talamua 11 July 2025); rated none in the rugby-samoa sweep (issue #725): sole director and sole shareholder Peter Anthony Rakich per the New Zealand Companies Office (dynasty-sport-ownership). No state link; no court, regulator, UN body or major-NGO human-rights finding identified."
+  },
+  {
     "id": "dynisma",
     "name": "Dynisma",
     "ownerId": "dynisma-owner",
@@ -8831,6 +8895,24 @@
     "aliases": []
   },
   {
+    "id": "eveni-pacific",
+    "name": "Eveni Pacific",
+    "ownerId": "ih-carruthers-ltd",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Brand of Eveni Carruthers (I.H.Carruthers Ltd), a Samoan family company. Nothing found.",
+    "claimIds": [
+      "eveni-carruthers-ownership"
+    ],
+    "aliases": [
+      "Eveni",
+      "Eveni Carruthers",
+      "EveniPacific"
+    ],
+    "note": "Eveni logo on the front left thigh of Manu Samoa's 2026 match shorts; Eveni (logo 'eveni.png') listed on lakapisamoa.com/sponsors. Rated none in the rugby-samoa sweep (issue #725): Eveni Pacific is a brand of Eveni Carruthers, trading name of I.H.Carruthers Ltd, per its own about page (eveni-carruthers-ownership). No state link; no court, regulator, UN body or major-NGO human-rights finding identified."
+  },
+  {
     "id": "everbank",
     "name": "EverBank",
     "ownerId": "everbank-owner",
@@ -9138,6 +9220,26 @@
     "claimIds": [],
     "aliases": [],
     "note": "Rating note: Private Company company with no significant conduct issues found Rating removed 2026-09-25: its only claim was an invented ownership record (#279)."
+  },
+  {
+    "id": "fedpac-insurance",
+    "name": "FedPac Insurance",
+    "ownerId": "federal-pacific-group",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Brand of the Federal Pacific Insurance group, which says its companies are privately owned (founder Alistair Hutchison, chairman Papalii Alan Hutchison). Nothing found.",
+    "claimIds": [
+      "federal-pacific-group-ownership"
+    ],
+    "aliases": [
+      "FEDPAC Insurance",
+      "Federal Pacific Insurance",
+      "FedPac",
+      "FedPac Group",
+      "Federal Pacific Group"
+    ],
+    "note": "Front sponsor of Manu Samoa's 2026 home jersey and Lakapi Samoa's major sponsor from May 2026 (SAT$3m over two years, Samoa Observer 8 May 2026). Rated none in the rugby-samoa sweep (issue #725): the group states its companies are privately owned; named individuals per its own site and Cook Islands News (federal-pacific-group-ownership). No state shareholder identified; no court, regulator, UN body or major-NGO human-rights finding identified."
   },
   {
     "id": "fenix",
@@ -11172,6 +11274,24 @@
       "GUYOT environnement"
     ],
     "note": "Rating note: new sponsor record for the 2026-27 home shirt (chest). The company register lists HIRU ENVIRONNEMENT (Erwan Guyot Président de SAS) as Président of GUYOT ENVIRONNEMENT; the group's governance page calls it a family, independent company. No state or fund stake found → none."
+  },
+  {
+    "id": "gwm",
+    "name": "GWM",
+    "ownerId": "inchcape-plc",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Run locally (and paid for locally) by Inchcape, the authorised GWM distributor in Chile. Nothing found.",
+    "claimIds": [
+      "inchcape-gwm-chile-ownership"
+    ],
+    "aliases": [
+      "GWM Chile",
+      "Great Wall Motor",
+      "Great Wall Motors"
+    ],
+    "note": "Rating note: chest logo on Chile's rugby shirt; GWM Chile renewed its sponsorship in March 2026 (gwm.cl). In Chile the GWM operation is Inchcape's Vehículos de Trabajo S.A., 'authorised distributor of Great Wall Motors Chile' (claim inchcape-gwm-chile-ownership). The GWM car brand belongs to Great Wall Motor Company of China; the local sponsorship operation is Inchcape's. Neither party has a qualifying human-rights record found in the searches run."
   },
   {
     "id": "h-moser-cie",
@@ -14277,6 +14397,23 @@
     "note": "Sleeve partner of Jeonbuk Hyundai for 2026 (CEO Score Daily, 2026-03-03). Rating note: on hold for a maintainer. Proposed 'serious' in the pull request for issue #533: a Chinese state body controls the sponsor (the link, claims kumho-tire-doublestar-control and qingdao-doublestar-sasac, each with a second publisher; owner chain kumho-tire, qingdao-doublestar, doublestar-group, qingdao-municipal-government, government-of-china), and China's record is on main (china-xinjiang-un-assessment). Korean creditor banks, among them Korea Development Bank (7.43%), hold about 14% (thebell, 2026-09-07). No `why` is written yet."
   },
   {
+    "id": "kunstmann",
+    "name": "Kunstmann",
+    "ownerId": "ccu-sa",
+    "ownership": "part-owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Half-owned by CCU (50.0007%), the rest with the Kunstmann family. Nothing found.",
+    "claimIds": [
+      "kunstmann-ccu-ownership"
+    ],
+    "aliases": [
+      "Cerveza Kunstmann",
+      "Kunstmann Lager Sin Alcohol"
+    ],
+    "note": "Rating note: 'kunstmann LAGER SIN ALCOHOL' on the lower back of Chile's current rugby shirt. Ownership: Cervecería Kunstmann S.A. is 50.0007% owned by CCU S.A. with the balance held by the Kunstmann family (CCU Memoria Integrada 2025; claim kunstmann-ccu-ownership). No state stake and no qualifying record identified."
+  },
+  {
     "id": "kutxabank",
     "name": "Kutxabank",
     "ownerId": "kutxabank-sa",
@@ -15860,6 +15997,22 @@
     "aliases": []
   },
   {
+    "id": "matniuel",
+    "name": "Matniuel",
+    "ownerId": null,
+    "ownership": null,
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [],
+    "aliases": [
+      "Matniuel Est 2011",
+      "Matniuel Screen Printing & Signs",
+      "Matniuel Screen & Sign Printing"
+    ],
+    "note": "Back-of-shirt sponsor of Manu Samoa's 2026 home jersey (script logo 'Matniuel Est 2011' below the number). Matniuel is a screen-printing and signage business in Apia (Sogi, Mulinu'u Rd), est. 2011 (instagram.com/matniuel.2011), also a listed sponsor on lakapisamoa.com/sponsors (logo 'matniuel.png'). Ownership not identified: Samoa's company register is not publicly searchable online and the company publishes no ownership information, so no ownership claim could be sourced."
+  },
+  {
     "id": "matrix",
     "name": "Matrix",
     "ownerId": null,
@@ -15869,6 +16022,23 @@
     "verdict": null,
     "claimIds": [],
     "aliases": []
+  },
+  {
+    "id": "matrix-fitness",
+    "name": "Matrix Fitness",
+    "ownerId": "johnson-health-tech",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "The commercial fitness brand of Johnson Health Tech (Taiwan). Nothing found.",
+    "claimIds": [
+      "matrix-johnson-ownership"
+    ],
+    "aliases": [
+      "Matrix",
+      "Matrix Fitness Chile"
+    ],
+    "note": "Rating note: 'MATRIX FITNESS' lettering appears on the shorts of Chile's current rugby kit (Nations Cup 2026 match photos); the follow-on of the January 2026 alliance under which Matrix Fitness equipped Chile Rugby's gym (Cooperativa). Ownership: Matrix is Johnson Health Tech's commercial brand (claim matrix-johnson-ownership). No state stake and no qualifying record identified."
   },
   {
     "id": "matthaei",
@@ -18956,6 +19126,23 @@
     "note": "Audi Revolut F1 Team official partner on the 2026 car (the official supplier, bringing its range of products to the sport for the first time); listed on the team's partners page. Owner traced to `schorghuber-unternehmensgruppe` with a sourced ownership claim."
   },
   {
+    "id": "pax-assistance",
+    "name": "PAX Assistance",
+    "ownerId": "alexia-keglevich",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Founded by Alexia Keglevich, its CEO. Nothing found.",
+    "claimIds": [
+      "pax-assistance-keglevich-ownership"
+    ],
+    "aliases": [
+      "PAX",
+      "PAX Assistance Chile"
+    ],
+    "note": "Rating note: sleeve logo ('pax assistance') on Chile's rugby shirt, seen in Nations Cup 2026 match photos; Chile Rugby hosts the PAX Assistance logo on its official site's sponsor wall (file pax-1J5-EN-ALTA-CON-ASSISTANCE.png on chile.rugby). Travel-assistance company of Argentine origin; founder-led (claim pax-assistance-keglevich-ownership). No state stake and no qualifying record identified."
+  },
+  {
     "id": "payabl",
     "name": "payabl.",
     "ownerId": "payabl-group",
@@ -20982,6 +21169,23 @@
     "claimIds": [],
     "aliases": [],
     "note": "Southern Guards GC partner (livgolf.com/southern-guards-gc, fetched 2026-09-25)."
+  },
+  {
+    "id": "ria-money-transfer",
+    "name": "Ria Money Transfer",
+    "ownerId": "euronet-worldwide",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Brand of Euronet Worldwide, Inc., a listed company (Nasdaq: EEFT). Nothing found.",
+    "claimIds": [
+      "ria-money-transfer-ownership",
+      "euronet-worldwide-ownership"
+    ],
+    "aliases": [
+      "Ria"
+    ],
+    "note": "Sleeve sponsor of Manu Samoa's 2026 home jersey (both sleeves) and a listed sponsor on lakapisamoa.com/sponsors. Rated none in the rugby-samoa sweep (issue #725): Euronet Worldwide's Form 10-K (FY2025) describes its Money Transfer segment as providing transfers through Ria Money Transfer, Xe and Dandelion, and shows Euronet's Nasdaq listing (EEFT). No state shareholder identified; no court, regulator, UN body or major-NGO human-rights finding meeting METHOD.md identified for Euronet."
   },
   {
     "id": "richard-mille",
@@ -23149,6 +23353,22 @@
       "SocGen"
     ],
     "note": "French bank listed on Euronext Paris with widely held shares (societe-generale-ownership). On the upper back of all French national rugby teams' shirts under its 2024 'partenaire premium' partnership with the FFR (shirt-back rights for the 01/01/2024-31/12/2027 cycle, News Tank Sport). A September 2025 Paris Court of Appeal finding of discrimination (sex and origin) against the bank is on file (societe-generale-discrimination-2025)."
+  },
+  {
+    "id": "sodimac",
+    "name": "Sodimac",
+    "ownerId": "falabella-sa",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Wholly owned by Falabella S.A. Nothing found.",
+    "claimIds": [
+      "falabella-sodimac-ownership"
+    ],
+    "aliases": [
+      "Sodimac Homecenter"
+    ],
+    "note": "Rating note: the white Sodimac 'house' icon appears on the shorts of Chile's current rugby kit (Nations Cup 2026 match photos; the same house-and-wordmark composite is hosted on chile.rugby's sponsor wall as 3-SODIMAC.png). Ownership: 100% by Falabella S.A. (claim falabella-sodimac-ownership). No state stake and no qualifying record identified."
   },
   {
     "id": "sofi",
