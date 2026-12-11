@@ -1491,6 +1491,14 @@
     "note": "Nonprofit health care organization (the club's partnership announcement describes BJC Health as one of the largest nonprofit health care organizations in the United States); Saint Luke's Health System serves its West Region. Type 'private-company' follows the Emory University precedent for nonprofit owners (schema has no nonprofit type)."
   },
   {
+    "id": "bjc-healthcare",
+    "name": "BJC HealthCare",
+    "type": "private-company",
+    "parentId": null,
+    "country": "US",
+    "note": "Self-described nonprofit health care organization serving the greater St. Louis, southern Illinois and mid-Missouri regions; the club's announcement describes it as including 14 hospitals and multiple health service organizations."
+  },
+  {
     "id": "bk-olimp",
     "name": "OOO BK Olimp (bookmaker Olimpbet)",
     "type": "private-company",
@@ -4163,6 +4171,14 @@
     "type": "state",
     "country": "Uzbekistan",
     "parentId": null
+  },
+  {
+    "id": "governo-regional-da-madeira",
+    "name": "Região Autónoma da Madeira (via Associação de Promoção da Madeira)",
+    "type": "state",
+    "parentId": null,
+    "country": "PT",
+    "note": "Madeira's destination brand 'Madeira. Tão tua!' was presented by the Associação de Promoção da Madeira (APM), the region's tourism promotion association, according to the Regional Government's tourism secretariat (claim madeira-tao-tua-apm-ownership). Portugal's state record: no sourced record of abuses of the kind METHOD.md's ratings rest on."
   },
   {
     "id": "grays-of-cambridge",
@@ -7666,7 +7682,9 @@
     "id": "pestana-group",
     "name": "Pestana Group",
     "type": "private-company",
-    "parentId": null
+    "parentId": null,
+    "country": "PT",
+    "note": "Portuguese private hospitality group (Pestana Hotel Group). Per its own site, owned and chaired by Dionísio Pestana, son of founder Manuel Pestana; the group says it bought Madeira's brewery (Empresa de Cervejas da Madeira, brewer of Coral) in the 1990s (claims pestana-group-pestana-ownership and ecm-pestana-group-ownership). No state or state-fund shareholder identified."
   },
   {
     "id": "petco-owner",

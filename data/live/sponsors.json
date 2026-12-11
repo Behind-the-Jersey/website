@@ -4028,6 +4028,22 @@
     "note": "Rating note: Bitpanda is the brand of Bitpanda Group AG. Its supervisory board (founders, Valar Ventures' James Fitzgerald, Hedosophia's Caspar Wahler and other members) has no state official or state-fund executive, and no source names a state or state-fund shareholder; the full shareholder register isn't public. No human-rights finding against the company by a court, regulator, UN body or major NGO was found. Bitpanda's BaFin/FMA licences and MiCA registration are financial-regulatory matters and do not count under METHOD.md."
   },
   {
+    "id": "bjc-healthcare",
+    "name": "BJC HealthCare",
+    "ownerId": "bjc-healthcare",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [
+      "bjc-healthcare-nonprofit"
+    ],
+    "aliases": [
+      "BJC"
+    ],
+    "note": "Jersey right-sleeve partner of St. Louis CITY SC. Nonprofit health care organization (claim bjc-healthcare-nonprofit); no sourced human-rights record against it was found. Tier proposed as none in the pull request; a maintainer sets the tier."
+  },
+  {
     "id": "bk8",
     "name": "BK8",
     "ownerId": null,
@@ -6402,15 +6418,18 @@
     "name": "Cerveja Coral",
     "ownerId": "pestana-group",
     "ownership": "owned",
-    "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
-    "claimIds": [],
+    "tier": "none",
+    "status": "rated",
+    "verdict": "Beer brand of Empresa de Cervejas da Madeira (ECM), part of the Pestana Group, owned and chaired by Dionísio Pestana. Nothing found.",
+    "claimIds": [
+      "ecm-pestana-group-ownership",
+      "pestana-group-pestana-ownership"
+    ],
     "aliases": [
       "coral beer",
       "empresa de cerveja da madeira"
     ],
-    "note": "Madeira beer brand of the Madeira Brewery (Empresa de Cerveja da Madeira), controlled since 1999 by the Pestana Group with the Miles family. Back-of-shirt sponsor at Nacional in 2026-27."
+    "note": "Madeira beer brand of the Madeira Brewery (Empresa de Cervejas da Madeira, ECM). ECM says it is part of the Pestana Group universe; the group (owner and chairman Dionísio Pestana) says it bought the Madeira brewery in the 1990s. Front-of-shirt sponsor at Nacional in 2026-27; the ECM-Nacional sponsorship was renewed in 2023 for three more years with shirt advertising (DNOTICIAS, 11 Aug 2023). Rating note (2026-10-03): private, family-owned Portuguese owners; no state or state fund in the chain and no human-rights finding against ECM or the Pestana Group found, so nothing passes the METHOD.md test."
   },
   {
     "id": "coral-climate",
@@ -15620,18 +15639,20 @@
   },
   {
     "id": "madeira-tao-tua",
-    "name": "Madeira. Tao tua",
-    "ownerId": null,
-    "ownership": null,
-    "tier": "unrated",
-    "status": "unrated",
-    "verdict": null,
-    "claimIds": [],
+    "name": "Madeira. Tão tua!",
+    "ownerId": "governo-regional-da-madeira",
+    "ownership": "owned",
+    "tier": "none",
+    "status": "rated",
+    "verdict": "'Madeira. Tão tua!' is the Madeira destination brand presented by the Associação de Promoção da Madeira (APM), per the Regional Government's tourism secretariat. Nothing found.",
+    "claimIds": [
+      "madeira-tao-tua-apm-ownership"
+    ],
     "aliases": [
       "madeira tao tua",
       "madeira promotion bureau"
     ],
-    "note": "'Madeira. Tua' destination-marketing slogan of the Madeira island authorities; appears as front-of-shirt sponsor at Maritimo and back at Nacional in 2026-27. The branding body (Madeira Promotion Bureau / regional government) not yet verified from a primary source."
+    "note": "'Madeira. Tão tua!' destination-marketing brand of the Madeira island authorities, presented by the Associação de Promoção da Madeira (APM) per the Regional Government's tourism secretariat (claim madeira-tao-tua-apm-ownership). Front of shirt at Maritimo and lower back at Nacional in 2026-27. Rating note (2026-10-03): public owner (regional government of Madeira, Portugal); Portugal has no sourced record of serious abuses of the kind METHOD.md's ratings rest on, so nothing passes the test."
   },
   {
     "id": "madonna-di-campiglio",
