@@ -32509,6 +32509,36 @@
     "change": null
   },
   {
+    "id": "shenzhen-peng-city-2026-home",
+    "clubId": "shenzhen-peng-city",
+    "season": "2026",
+    "kitType": "home",
+    "periodLabel": "2026",
+    "periodFrom": "2026",
+    "periodTo": "2026",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "etihad-airways",
+        "placement": "front",
+        "source": {
+          "name": "腾讯新闻·九五体育 (Tencent News): 三大行业，成为中超球队胸前广告的赞助商",
+          "date": "2026-03-17",
+          "url": "https://view.inews.qq.com/a/20260317A0862Q00",
+          "note": "Chinese. Translation: 'Shenzhen Peng City FC's chest advertisement is Etihad Airways'. The club announced Etihad as official top partner on 2026-02-10 and retail shirts carry the bilingual chest logo (Sohu Sports, 2026-02-10: '深圳新鹏城最新版的球衣胸前，已经印上了中英文的“阿提哈德航空（Etihad Airways）”字样', https://sports.sohu.com/a/985885822_120335451 — not script-checkable).",
+          "quote": "深圳新鹏城足球俱乐部的胸前广告是“阿提哈德航空”",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      }
+    ],
+    "sponsorsComplete": false,
+    "summary": "2026 home kit (Nike, light blue). Front sponsor Etihad Airways, announced as the club's official top partner and official airline on 2026-02-10 and confirmed on the match shirt (Sohu, 2026-02-10; Tencent News, 2026-03-17). Club chairman Tang Xigang told Shenzhen Economic Daily/Dute News on 2026-03-05 that apart from the chest, the sleeve and back positions were still vacant ('除了胸前，包括袖标、背后这些位置都还在虚位以待'). The shorts could not be verified from a source we could open, so sponsorsComplete stays false. The club's 2026 partnership system (Dute News, 2026-03-05) also names, without shirt placements: senior partners Jinjiannan (baijiu), Asahi Beer and Shenzhen New Frontier United Family Hospital, and tier-3/4 partners C'estbon (water), Yundongbao (insurance), Shenzhen Bus Group, TAILG (e-bikes) and Mindray Medical.",
+    "change": null
+  },
+  {
     "id": "sibir-novosibirsk-2026-27-home",
     "clubId": "sibir-novosibirsk",
     "season": "2026-27",
@@ -33686,6 +33716,36 @@
     ],
     "sponsorsComplete": true,
     "summary": "Nike home shirt: HYLO (URSAPHARM's eye-care brand) on the chest, Pure Steel+ (SHS - Stahl-Holding-Saar) on the sleeves. URSAPHARM has been the club's Hauptsponsor since 1990; the shirt itself carries the HYLO product brand. No back, shorts or patch sponsor named by the club.",
+    "change": null
+  },
+  {
+    "id": "sweden-2026-home",
+    "clubId": "sweden",
+    "season": "2026",
+    "kitType": "home",
+    "periodLabel": "2026",
+    "periodFrom": "2026",
+    "periodTo": "2026",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "adidas",
+        "placement": "partner",
+        "source": {
+          "name": "Football Fashion: Sweden World Cup 2026 adidas Home Kit",
+          "date": "2025-11-23",
+          "url": "https://footballfashion.org/wordpress/2025/11/23/sweden-2026-adidas-kit/",
+          "note": "Kit maker, recorded as partner per existing convention. Named-press kit launch write-up: the shirt carries only the SvFF crest and the adidas logo, 'SVERIGE' at the back collar, blue shorts and blue socks — no commercial sponsor on any placement, consistent with Football Shirt Culture's launch write-up and the SVFF shop product description. SvFF's press release (15 March 2023, via Mynewsdesk) names adidas exclusive supplier of match and training clothing to all Swedish national teams through 2030.",
+          "quote": "The Swedish FA (Svenska Fotbollförbundet, SvFF) crest appears on the chest, while the adidas logo sits opposite in matching blue tones.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
+        }
+      }
+    ],
+    "sponsorsComplete": true,
+    "summary": "adidas home kit for the 2026 international cycle. No commercial sponsors: the launch write-ups describe only the SvFF crest and adidas branding on the shirt, 'SVERIGE' at the back collar, with plain blue shorts and socks.",
     "change": null
   },
   {

@@ -1,43 +1,23 @@
 # data/live
 
-Release `data-2026-12-11-fd4dd5d7` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `fd4dd5d7`, data updated 2026-12-11. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
+Release `data-2026-12-11-7045370c` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `7045370c`, data updated 2026-12-11. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
 
-Compared with the data it replaces (`aabe86a3`, updated 2026-12-10):
+Compared with the data it replaces (`fd4dd5d7`, updated 2026-12-11):
 
 | | clubs | kits | sponsors | owners | claims | deals | contacts |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| before | 594 | 580 | 1851 | 1469 | 1468 | 1194 | 230 |
-| after | 594 | 580 | 1852 | 1471 | 1472 | 1196 | 230 |
+| before | 594 | 580 | 1852 | 1471 | 1472 | 1196 | 230 |
+| after | 594 | 582 | 1852 | 1471 | 1472 | 1196 | 230 |
 
-## Club levels that change (1)
+## Club levels that change (2)
 
-- [CD Nacional](https://behind-the-jersey.org/clubs/nacional/) (Liga Portugal Betclic (Primeira Liga)): Not rated yet → **Clean**
-
-## Sponsor ratings that change (2)
-
-- Cerveja Coral: unrated (unrated) → **none** (rated)
-- Madeira. Tão tua!: unrated (unrated) → **none** (rated)
-
-## Sponsors added (1)
-
-- BJC HealthCare: unrated
-
-## Owners added (2)
-
-- BJC HealthCare (bjc-healthcare)
-- Região Autónoma da Madeira (via Associação de Promoção da Madeira) (governo-regional-da-madeira)
-
-## Claims added (4)
-
-- bjc-healthcare-nonprofit: BJC HealthCare is one of the largest nonprofit health care organizations in the United States, delivering services to residents primarily in the greater St. Louis, southern Illinois and mid-Missouri regions.
-- ecm-pestana-group-ownership: Cerveja Coral is a brand of Empresa de Cervejas da Madeira (ECM), the Madeira brewery, which produces, sells and distributes it, and which says it is part of the Pestana Group universe.
-- madeira-tao-tua-apm-ownership: 'Madeira. Tão tua!' is the signature that, together with the new logo, forms the Madeira destination brand identity presented by the Associação de Promoção da Madeira (APM), as announced on the Regional Government's tourism secretariat website.
-- pestana-group-pestana-ownership: The Pestana Group was founded by Manuel Pestana, who with his son Dionísio Pestana, its owner and Chairman, expanded the group internationally; the group says it bought Madeira's brewery, the island's market leader in beer and soft drinks, in the 1990s.
+- [Shenzhen Peng City](https://behind-the-jersey.org/clubs/shenzhen-peng-city/) (Chinese Football Super League): Not rated yet → **Stained**
+- [Sweden](https://behind-the-jersey.org/clubs/sweden/) (FIFA World Cups): Not rated yet → **Clean**
 
 ## Clubs whose kits change (2)
 
-- [CD Nacional](https://behind-the-jersey.org/clubs/nacional/)
-- [St. Louis CITY SC](https://behind-the-jersey.org/clubs/st-louis-city/)
+- [Shenzhen Peng City](https://behind-the-jersey.org/clubs/shenzhen-peng-city/)
+- [Sweden](https://behind-the-jersey.org/clubs/sweden/)
 
 ## Warnings (79)
 
