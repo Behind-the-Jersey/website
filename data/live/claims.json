@@ -5232,6 +5232,27 @@
     "reviewed": false
   },
   {
+    "id": "bjc-healthcare-nonprofit",
+    "kind": "ownership",
+    "ownerIds": [
+      "bjc-healthcare"
+    ],
+    "text": "BJC HealthCare is one of the largest nonprofit health care organizations in the United States, delivering services to residents primarily in the greater St. Louis, southern Illinois and mid-Missouri regions.",
+    "short": "BJC HealthCare is a nonprofit health care organization.",
+    "source": {
+      "name": "St. Louis CITY SC – 'Keeping Our City Healthy: St. Louis CITY SC Welcomes BJC Healthcare and Washington University Orthopedics As Founding Sponsors'",
+      "date": "2022-09-15",
+      "url": "https://www.stlcitysc.com/news/keeping-our-city-healthy-st-louis-city-sc-welcomes-bjc-healthcare-and-washington",
+      "quote": "BJC HealthCare is one of the largest nonprofit health care organizations in the United States, delivering services to residents primarily in the greater St. Louis, southern Illinois and mid-Missouri regions.",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+      },
+      "note": "From the 'About BJC HealthCare' section of the club's sponsorship announcement. BJC's own about page (bjc.org) blocks script access (403); its 'Mission, Vision and Values' page, read via the Internet Archive, states: 'As one of the largest nonprofit health care integrated delivery organizations in the country, we are committed to improving the health and well-being of the people and communities we serve'."
+    },
+    "reviewed": false
+  },
+  {
     "id": "bk-olimp-zevs-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -10614,6 +10635,40 @@
         "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
       }
     },
+    "reviewed": false
+  },
+  {
+    "id": "ecm-pestana-group-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "pestana-group"
+    ],
+    "text": "Cerveja Coral is a brand of Empresa de Cervejas da Madeira (ECM), the Madeira brewery, which produces, sells and distributes it, and which says it is part of the Pestana Group universe.",
+    "short": "Cerveja Coral is a brand of the Madeira brewery ECM, which says it is part of the Pestana Group.",
+    "source": {
+      "name": "Empresa de Cervejas da Madeira: Atividade",
+      "date": "2026",
+      "url": "https://www.ecm.pt/empresa/",
+      "quote": "Fazendo parte do universo do Grupo Pestana, maior grupo hoteleiro português já com forte investimento internacional",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      },
+      "note": "Translation: 'Being part of the universe of the Pestana Group, the largest Portuguese hotel group with strong international investment.' The page also says ECM makes, sells and distributes its own beer, soft-drink and water brands; Coral is its flagship beer brand."
+    },
+    "additionalSources": [
+      {
+        "name": "DNOTICIAS.PT: Parceria entre ECM e Nacional renovada até 2026",
+        "date": "2023-08-11",
+        "url": "https://www.dnoticias.pt/2023/8/11/371238-parceria-entre-ecm-e-nacional-renovada-ate-2026/",
+        "quote": "A ECM que produz, vende e distribui as marcas Coral e Brisa, tem uma ligação ao CDN há mais de 30 anos",
+        "checked": {
+          "on": "2026-10-03",
+          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+        },
+        "note": "Translation: 'ECM, which produces, sells and distributes the Coral and Brisa brands, has been linked to CD Nacional for more than 30 years.' The article says ECM renewed its CD Nacional sponsorship for three more years with shirt advertising."
+      }
+    ],
     "reviewed": false
   },
   {
@@ -20822,6 +20877,27 @@
     "reviewed": false
   },
   {
+    "id": "madeira-tao-tua-apm-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "governo-regional-da-madeira"
+    ],
+    "text": "'Madeira. Tão tua!' is the signature that, together with the new logo, forms the Madeira destination brand identity presented by the Associação de Promoção da Madeira (APM), as announced on the Regional Government's tourism secretariat website.",
+    "short": "'Madeira. Tão tua!' is the Madeira destination brand presented by the Associação de Promoção da Madeira (APM).",
+    "source": {
+      "name": "Secretaria Regional de Turismo, Ambiente e Cultura (madeira.gov.pt): Nova marca apresentada: \"Madeira. Tão tua!\"",
+      "date": "2021-04-12",
+      "url": "https://www.madeira.gov.pt/sretc/GovernoRegional/OGoverno/Secretarias/Structure/SRTAC/ctl/Read/mid/6983/InformacaoId/100790/UnidadeOrganicaId/28/CatalogoId/937",
+      "quote": "“Madeira. Tão tua!” é a assinatura que, em conjunto com o novo logótipo, dá vida à nova identidade apresentada hoje pela Associação de Promoção da Madeira (APM).",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      },
+      "note": "Translation: '\"Madeira. Tão tua!\" is the signature that, together with the new logo, gives life to the new identity presented today by the Associação de Promoção da Madeira (APM).' Posted by the Secretaria Regional de Turismo, Ambiente e Cultura, the regional government's tourism secretariat. The same article says the identity 'estará presente em todos os materiais de comunicação da Região Autónoma da Madeira, dentro e fora de fronteiras' (will be present in all communication materials of the Autonomous Region of Madeira, at home and abroad)."
+    },
+    "reviewed": false
+  },
+  {
     "id": "mahle-foundation-ownership",
     "kind": "ownership",
     "ownerIds": [
@@ -25594,6 +25670,27 @@
         }
       }
     ]
+  },
+  {
+    "id": "pestana-group-pestana-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "pestana-group"
+    ],
+    "text": "The Pestana Group was founded by Manuel Pestana, who with his son Dionísio Pestana, its owner and Chairman, expanded the group internationally; the group says it bought Madeira's brewery, the island's market leader in beer and soft drinks, in the 1990s.",
+    "short": "Pestana Group: owned and chaired by Dionísio Pestana; his group says it bought the Madeira brewery (ECM) in the 1990s.",
+    "source": {
+      "name": "Pestana Group: Founders",
+      "date": "2026",
+      "url": "https://www.pestanagroup.com/en/pestana-group/founders/",
+      "quote": "together with his son, Dionísio Pestana, owner and Chairman, expanded the brand's footprint internationally",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      },
+      "note": "The same page, in the 1990s section of the timeline, says: 'In Madeira the group buys the Madeira Beer Company, the island's market leader producing beer and soft drinks.'"
+    },
+    "reviewed": false
   },
   {
     "id": "petco-owner-record",
