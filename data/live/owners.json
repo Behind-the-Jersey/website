@@ -9063,6 +9063,14 @@
     "parentId": null
   },
   {
+    "id": "seattle-childrens",
+    "name": "Seattle Children's",
+    "type": "private-company",
+    "country": "United States",
+    "note": "Non-profit children's hospital and fundraising foundation (Seattle, WA); charity beneficiary of Heart of Racing Team.",
+    "parentId": null
+  },
+  {
     "id": "securian-financial-group",
     "name": "Securian Financial Group, Inc.",
     "type": "private-company",

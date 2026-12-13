@@ -1,30 +1,39 @@
 # data/live
 
-Release `data-2026-12-11-7045370c` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `7045370c`, data updated 2026-12-11. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
+Release `data-2026-12-13-9e7700e3` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `9e7700e3`, data updated 2026-12-13. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
 
-Compared with the data it replaces (`fd4dd5d7`, updated 2026-12-11):
+Compared with the data it replaces (`7045370c`, updated 2026-12-11):
 
 | | clubs | kits | sponsors | owners | claims | deals | contacts |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| before | 594 | 580 | 1852 | 1471 | 1472 | 1196 | 230 |
-| after | 594 | 582 | 1852 | 1471 | 1472 | 1196 | 230 |
+| before | 594 | 582 | 1852 | 1471 | 1472 | 1196 | 230 |
+| after | 594 | 583 | 1854 | 1472 | 1474 | 1196 | 230 |
 
-## Club levels that change (2)
+## Sponsors added (2)
 
-- [Shenzhen Peng City](https://behind-the-jersey.org/clubs/shenzhen-peng-city/) (Chinese Football Super League): Not rated yet → **Stained**
-- [Sweden](https://behind-the-jersey.org/clubs/sweden/) (FIFA World Cups): Not rated yet → **Clean**
+- Aston Martin: unrated
+- Seattle Children's: none
 
-## Clubs whose kits change (2)
+## Owners added (1)
 
-- [Shenzhen Peng City](https://behind-the-jersey.org/clubs/shenzhen-peng-city/)
-- [Sweden](https://behind-the-jersey.org/clubs/sweden/)
+- Seattle Children's (seattle-childrens)
 
-## Warnings (79)
+## Claims added (2)
+
+- aston-martin-lagonda-brand: Aston Martin, the car brand whose wings logo and Aston Martin Racing banner appear on the Heart of Racing WEC cars, is the brand of Aston Martin Lagonda Global Holdings plc, the listed carmaker.
+- seattle-childrens-nonprofit: Seattle Children's Foundation is a nonprofit 501(c)(3) organization (federal tax ID 91-1156519).
+
+## Clubs whose kits change (1)
+
+- [Heart of Racing Team](https://behind-the-jersey.org/clubs/heart-of-racing-team/)
+
+## Warnings (80)
 
 - sponsors/aeroflot: why text is a draft
 - sponsors/altrad: why text is a draft
 - sponsors/alula: why text is a draft
 - sponsors/aramco: why text is a draft
+- sponsors/aston-martin-lagonda: why text is a draft
 - sponsors/atvos: why text is a draft
 - sponsors/audi: why text is a draft
 - sponsors/aws: why text is a draft
@@ -60,5 +69,4 @@ Compared with the data it replaces (`fd4dd5d7`, updated 2026-12-11):
 - sponsors/jumeirah: why text is a draft
 - sponsors/kroger: why text is a draft
 - sponsors/laoshan-beer: why text is a draft
-- sponsors/laoshan-cola: why text is a draft
-- … and 39 more
+- … and 40 more

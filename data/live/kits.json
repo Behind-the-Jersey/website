@@ -17528,6 +17528,51 @@
     "change": null
   },
   {
+    "id": "heart-of-racing-team-2026-home",
+    "clubId": "heart-of-racing-team",
+    "season": "2026",
+    "kitType": "home",
+    "periodLabel": "2026",
+    "periodFrom": "2026",
+    "periodTo": "2026",
+    "photos": {},
+    "sponsors": [
+      {
+        "sponsorId": "goodyear",
+        "placement": "league-partner",
+        "source": {
+          "name": "FIA WEC - Goodyear extends LMGT3 tyre partnership with long-term commitment",
+          "date": "2026-06-11",
+          "url": "https://www.fiawec.com/en/news/goodyear-extends-lmgt3-tyre-partnership-with-long-term-commitment/13610",
+          "quote": "ensuring it will continue to provide tyres to the series’ fiercely competitive LMGT3 category until at least 2029",
+          "note": "Goodyear is the championship's exclusive LMGT3 tyre supplier; its logos appear on the cars' tyres and bodywork and on driver suits.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      },
+      {
+        "sponsorId": "dhl",
+        "placement": "league-partner",
+        "source": {
+          "name": "DHL InMotion - FIA World Endurance Championship partnership page",
+          "date": "2026-10-03",
+          "url": "https://inmotion.dhl/en/wec",
+          "quote": "As Official Logistics Partner of the FIA WEC, we deliver more than cargo – we set the stage for world-class endurance racing.",
+          "note": "DHL branding appears on the car number panel, a championship-wide placement for every WEC car.",
+          "checked": {
+            "on": "2026-10-03",
+            "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+          }
+        }
+      }
+    ],
+    "sponsorsComplete": true,
+    "summary": "2026 FIA WEC season: Aston Martin Vantage LMGT3, cars #23 and #27. The team name (The Heart of Racing) sits across the suit chest and the car sides; championship-supplied Goodyear (exclusive LMGT3 tyre partner) and DHL (number-panel logistics partner) branding verified from series sources. No commercial sponsor on the suit chest or car side. Aston Martin and Seattle Children's placements were dropped pending a verifiable source (their cited team page is dead with no archive).",
+    "change": null
+  },
+  {
     "id": "henan-2026-home",
     "clubId": "henan",
     "season": "2026",
