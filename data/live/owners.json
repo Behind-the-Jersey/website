@@ -357,6 +357,14 @@
     "note": "Unlisted Slovenian manufacturer, Ivančna Gorica (identity per its own legal notice). Deeper shareholding not documented in accessible sources."
   },
   {
+    "id": "akron-holding",
+    "name": "Akron Holding (Pavel Morozov)",
+    "type": "private-company",
+    "country": "Russia",
+    "parentId": null,
+    "note": "AO Akron Holding, industrial and metallurgical holding based in Tolyatti. GTRK Samara (2024-12-20) calls Pavel Morozov its director and beneficiary."
+  },
+  {
     "id": "aktor-group",
     "name": "AKTOR Group",
     "type": "listed-company",
@@ -6886,6 +6894,14 @@
     "country": "QA",
     "via": "Government of the State of Qatar",
     "note": "Qatar Ports Management Company, described by Ship Technology as state-owned; chaired by Qatar's Minister of Transport and Communications in 2016. Holds 51% of QTerminals (qterminals-ownership)."
+  },
+  {
+    "id": "nami",
+    "name": "FSUE NAMI (Central Scientific Research Automobile and Automotive Engines Institute)",
+    "type": "state",
+    "country": "Russia",
+    "parentId": "russian-federation",
+    "note": "Federal state unitary enterprise subordinate to Russia's Ministry of Industry and Trade; consolidated control of Russia's car industry after foreign makers left in 2022 (AvtoVAZ via LADA Auto Holding since May 2023, plus ex-Nissan and ex-Toyota assets, per Interfax)."
   },
   {
     "id": "naspers",
