@@ -1134,6 +1134,27 @@
     "reviewed": false
   },
   {
+    "id": "akron-holding-morozov-beneficiary",
+    "kind": "ownership",
+    "ownerIds": [
+      "akron-holding"
+    ],
+    "text": "Pavel Morozov is the director and beneficiary of the Akron Holding industrial and metallurgical group; he founded FC Akron.",
+    "short": "Akron Holding's director and beneficiary is Pavel Morozov.",
+    "source": {
+      "name": "GTRK Samara (tvsamara.ru): «Это даже не первое место в РПЛ»: Павел Морозов рассказал о целях «Акрона» (archived copy)",
+      "date": "2024-12-20",
+      "url": "https://web.archive.org/web/20260510025506/https://www.tvsamara.ru/news/generalnyi-direktor-akrona-my-budem-borotsya-za-vysshie-mesta-rpl-i-v-nashikh-ambiciyakh/",
+      "note": "English: 'Pavel Morozov, director and beneficiary of the Akron Holding industrial and metallurgical group, created FC Akron in 2018.' The live tvsamara.ru page does not respond to scripts, so this archived copy is cited.",
+      "quote": "Павел Морозов, директор и бенефициар промышленно-металлургического объединения ГК «Акрон Холдинг», создал ФК «Акрон» в 2018 году.",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "reviewed": false
+  },
+  {
     "id": "aktor-group-blue-silk-stake",
     "kind": "ownership",
     "ownerIds": [
@@ -3622,6 +3643,40 @@
         "by": "btj-researcher (OpenCode, model deepseek-v4.1-flash-uncensored-fp8, run by @Schnitzel)"
       }
     },
+    "reviewed": false
+  },
+  {
+    "id": "avtovaz-nami-state-ownership",
+    "kind": "ownership",
+    "ownerIds": [
+      "nami"
+    ],
+    "text": "AvtoVAZ, the maker of Lada cars, is owned by LADA Auto Holding; since 5 May 2023 NAMI, a federal state unitary enterprise under Russia's Ministry of Industry and Trade, is its sole owner.",
+    "short": "AvtoVAZ (Lada) is wholly owned by state institute NAMI.",
+    "source": {
+      "name": "Interfax: «Ростех» вышел из капитала «АвтоВАЗа», 100% долей которого консолидировал НАМИ",
+      "date": "2023-05-07",
+      "url": "https://www.interfax.ru/business/900478",
+      "note": "English: 'EGRUL data shows that on 5 May NAMI became the sole owner of LADA Auto Holding LLC.' The same article states that LADA Auto Holding is AvtoVAZ's owner and calls NAMI a federal state unitary enterprise subordinate to the Ministry of Industry and Trade.",
+      "quote": "Данные ЕГРЮЛ свидетельствуют, что 5 мая НАМИ стал единственным владельцем ООО «Лада Авто Холдинг».",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
+    },
+    "additionalSources": [
+      {
+        "name": "TASS: French carmaker Renault's assets in Russia get nationalized, ministry announces",
+        "date": "2022-05-16",
+        "url": "https://tass.com/economy/1451209",
+        "note": "Covers the first step, Renault's 67.69% stake going to NAMI (a state-backed research center); Interfax documents the 2023 consolidation to 100%.",
+        "quote": "NAMI, a state-backed research center, has become the owner of Renault's stake in Avtovaz",
+        "checked": {
+          "on": "2026-10-03",
+          "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+        }
+      }
+    ],
     "reviewed": false
   },
   {
@@ -10966,6 +11021,27 @@
       "name": "Electronic Arts, investor relations",
       "date": "2026",
       "url": "https://ir.ea.com/"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "electroshield-akron-holding",
+    "kind": "ownership",
+    "ownerIds": [
+      "akron-holding"
+    ],
+    "text": "Electroshield Samara, an electrical equipment plant in Samara, is part of Akron Holding, a Tolyatti-based industrial holding.",
+    "short": "Electroshield Samara is one of Akron Holding's enterprises.",
+    "source": {
+      "name": "Akron Holding: О компании (About the company)",
+      "date": "2026-10-03",
+      "url": "https://www.akron-holding.ru/about-company/",
+      "note": "English: 'The plants Electroshield Samara, Russky Transformator and Foskhim are part of Akron Holding.' The holding's enterprise directory lists Электрощит Самара under its electrotechnical division.",
+      "quote": "В состав Акрон Холдинга входят заводы Электрощит Самара, Русский трансформатор, Фосфохим.",
+      "checked": {
+        "on": "2026-10-03",
+        "by": "btj-researcher (OpenCode, model kimi-k3-abliterated, run by @Schnitzel)"
+      }
     },
     "reviewed": false
   },

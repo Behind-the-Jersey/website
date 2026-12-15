@@ -2820,18 +2820,21 @@
   {
     "id": "avtovaz",
     "name": "AvtoVAZ (LADA)",
-    "ownerId": null,
-    "ownership": null,
+    "ownerId": "nami",
+    "ownership": "owned",
     "tier": "unrated",
     "status": "unrated",
     "verdict": null,
-    "claimIds": [],
+    "claimIds": [
+      "avtovaz-nami-state-ownership",
+      "russian-federation-record"
+    ],
     "aliases": [
       "АВТОВАЗ",
       "LADA",
       "Lada"
     ],
-    "note": "League partner; lada.ru is the title sponsor of HC Lada."
+    "note": "League partner; lada.ru is the title sponsor of HC Lada. Also sleeve sponsor on FC Akron's 2026-27 home shirt. AvtoVAZ is wholly owned via LADA Auto Holding by FSUE NAMI, a state institute under Russia's Ministry of Industry and Trade (Interfax, 2023)."
   },
   {
     "id": "aws",
@@ -8396,6 +8399,25 @@
     ],
     "aliases": [],
     "note": "Global sponsor of Nissan Formula E Team under a four-year agreement that began in Season 11 (2024/25); a Petromin business launched in 2020. Saudi-registered private company; no state ownership or human-rights finding identified."
+  },
+  {
+    "id": "electroshield-samara",
+    "name": "Electroshield Samara",
+    "ownerId": "akron-holding",
+    "ownership": "owned",
+    "tier": "unrated",
+    "status": "unrated",
+    "verdict": null,
+    "claimIds": [
+      "electroshield-akron-holding",
+      "akron-holding-morozov-beneficiary"
+    ],
+    "aliases": [
+      "Электрощит Самара",
+      "Электрощит",
+      "Electroshield"
+    ],
+    "note": "Back-of-shirt sponsor on FC Akron's 2026-27 home kit (club shop match-shirt mock-ups). Electrical equipment plant in Samara; one of Akron Holding's enterprises per the holding's own site. Akron Holding's director and beneficiary is Pavel Morozov (GTRK Samara, Dec 2024). No state stake or qualifying record found."
   },
   {
     "id": "elemis",
