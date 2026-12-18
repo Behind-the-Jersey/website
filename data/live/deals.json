@@ -3883,11 +3883,16 @@
     "to": null,
     "value": null,
     "source": {
-      "name": "Baltimore Orioles / MLB.com press release",
+      "name": "PR Newswire: Baltimore Orioles and T. Rowe Price Announce Marquee Sponsorship Agreement with Jersey Patch",
       "date": "2024-06-10",
-      "url": "https://www.mlb.com/press-release/press-release-baltimore-orioles-and-t-rowe-price-announce-marquee-sponsorship-agreement-with-jersey-patch"
+      "url": "https://www.prnewswire.com/news-releases/baltimore-orioles-and-t-rowe-price-announce-marquee-sponsorship-agreement-with-jersey-patch-302168439",
+      "quote": "The centerpiece of the deal is a T. Rowe Price-branded uniform patch that will adorn the sleeve of Orioles players' jerseys for all regular season and Postseason games, beginning tomorrow, June 11",
+      "checked": {
+        "on": "2026-10-02",
+        "by": "btj-researcher (OpenCode, model mimo-v2.6-flash-rl-uncensored-fp8, run by @Schnitzel)"
+      }
     },
-    "note": "Jersey patch."
+    "note": "Jersey patch. Announced as a multiyear partnership; in addition to the jersey patch, the agreement includes ballpark signage, media, hospitality assets, in-game activation, community programs and a brand presence at the Orioles' spring training facility."
   },
   {
     "id": "baltimore-ravens-m-and-t-bank-stadium",

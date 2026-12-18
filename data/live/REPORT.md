@@ -1,32 +1,17 @@
 # data/live
 
-Release `data-2026-12-15-369bb04e` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `369bb04e`, data updated 2026-12-15. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
+Release `data-2026-12-18-66e80b31` of [Behind-the-Jersey/data](https://github.com/Behind-the-Jersey/data), built from `66e80b31`, data updated 2026-12-18. Written by `npm run data:live`; don't edit these files by hand: fix the data repo and pull a new release.
 
-Compared with the data it replaces (`9e7700e3`, updated 2026-12-13):
+Compared with the data it replaces (`369bb04e`, updated 2026-12-15):
 
 | | clubs | kits | sponsors | owners | claims | deals | contacts |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| before | 594 | 583 | 1854 | 1472 | 1474 | 1196 | 230 |
+| before | 594 | 583 | 1855 | 1474 | 1477 | 1196 | 230 |
 | after | 594 | 583 | 1855 | 1474 | 1477 | 1196 | 230 |
-
-## Sponsors added (1)
-
-- Electroshield Samara: unrated
-
-## Owners added (2)
-
-- Akron Holding (Pavel Morozov) (akron-holding)
-- FSUE NAMI (Central Scientific Research Automobile and Automotive Engines Institute) (nami)
-
-## Claims added (3)
-
-- akron-holding-morozov-beneficiary: Pavel Morozov is the director and beneficiary of the Akron Holding industrial and metallurgical group; he founded FC Akron.
-- avtovaz-nami-state-ownership: AvtoVAZ, the maker of Lada cars, is owned by LADA Auto Holding; since 5 May 2023 NAMI, a federal state unitary enterprise under Russia's Ministry of Industry and Trade, is its sole owner.
-- electroshield-akron-holding: Electroshield Samara, an electrical equipment plant in Samara, is part of Akron Holding, a Tolyatti-based industrial holding.
 
 ## Clubs whose kits change (1)
 
-- [FC Akron Tolyatti](https://behind-the-jersey.org/clubs/akron-tolyatti/)
+- [Baltimore Orioles](https://behind-the-jersey.org/clubs/baltimore-orioles/)
 
 ## Warnings (80)
 

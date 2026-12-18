@@ -965,18 +965,28 @@
         "type": "email",
         "value": "birdmail@orioles.com",
         "source": {
-          "name": "Club website contact page",
-          "url": "https://www.mlb.com/orioles/official-information/contact",
-          "date": "2026-09-24"
+          "name": "Club website contact page (Wayback Machine snapshot; the live page blocks scripts)",
+          "url": "https://web.archive.org/web/2026/https://www.mlb.com/orioles/official-information/contact",
+          "date": "2026-12-12",
+          "quote": "birdmail@orioles.com",
+          "checked": {
+            "on": "2026-12-17",
+            "by": "Spawn (Hermes cron, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
         }
       },
       {
         "type": "phone",
         "value": "+18888482473",
         "source": {
-          "name": "Club website contact page",
-          "url": "https://www.mlb.com/orioles",
-          "date": "2026-09-24"
+          "name": "Club website contact page (Wayback Machine snapshot; the live page blocks scripts)",
+          "url": "https://web.archive.org/web/2026/https://www.mlb.com/orioles/official-information/contact",
+          "date": "2026-12-12",
+          "quote": "888-848-BIRD",
+          "checked": {
+            "on": "2026-12-17",
+            "by": "Spawn (Hermes cron, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
         }
       },
       {
@@ -984,31 +994,32 @@
         "value": "https://www.mlb.com/orioles/official-information/contact",
         "label": "Contact form",
         "source": {
-          "name": "Club website contact page",
-          "url": "https://www.mlb.com/orioles/official-information/contact",
-          "date": "2026-09-24"
+          "name": "Club website contact page (Wayback Machine snapshot; the live page blocks scripts)",
+          "url": "https://web.archive.org/web/2026/https://www.mlb.com/orioles/official-information/contact",
+          "date": "2026-12-12",
+          "quote": "To submit your request, please complete the form below.",
+          "checked": {
+            "on": "2026-12-17",
+            "by": "Spawn (Hermes cron, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
         }
       },
       {
         "type": "x",
         "value": "@Orioles",
         "source": {
-          "name": "Club website contact page",
-          "url": "https://www.mlb.com/orioles",
-          "date": "2026-09-24"
-        }
-      },
-      {
-        "type": "instagram",
-        "value": "@orioles",
-        "source": {
-          "name": "Club website contact page",
-          "url": "https://www.mlb.com/orioles",
-          "date": "2026-09-24"
+          "name": "Club website contact page (Wayback Machine snapshot; the live page blocks scripts)",
+          "url": "https://web.archive.org/web/2026/https://www.mlb.com/orioles/official-information/contact",
+          "date": "2026-12-12",
+          "quote": "Follow Us @Orioles",
+          "checked": {
+            "on": "2026-12-17",
+            "by": "Spawn (Hermes cron, model glm-5.3-flash-uncensored-fp8, run by @Schnitzel)"
+          }
         }
       }
     ],
-    "lastChecked": "2026-09-24"
+    "lastChecked": "2026-12-17"
   },
   {
     "clubId": "baltimore-ravens",
